@@ -1,0 +1,17 @@
+{
+  "asset_id": 502,
+  "asset_name": "Elmo Tradizionale +0",
+  "category": "armor",
+  "archetype": "treasure_chest",
+  "model_file": "prop_502.glb",
+  "client_path": "game_client\\assets\\models\\prop_502.glb",
+  "vertex_count": 72,
+  "triangle_count": 36,
+  "base_color": [
+    0.256,
+    0.276,
+    0.326
+  ],
+  "prompt": "horned iron kabuto helmet with crimson tassels, oriental protector helm icon",
+  "status": "EXPORTED_GLB_READY"
+}

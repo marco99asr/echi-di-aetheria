@@ -1,0 +1,17 @@
+{
+  "asset_id": 503,
+  "asset_name": "Scudo da Battaglia +0",
+  "category": "armor",
+  "archetype": "treasure_chest",
+  "model_file": "prop_503.glb",
+  "client_path": "game_client\\assets\\models\\prop_503.glb",
+  "vertex_count": 72,
+  "triangle_count": 36,
+  "base_color": [
+    0.944,
+    0.629,
+    0.885
+  ],
+  "prompt": "circular reinforced steel buckler with dragon motif, battle shield icon",
+  "status": "EXPORTED_GLB_READY"
+}

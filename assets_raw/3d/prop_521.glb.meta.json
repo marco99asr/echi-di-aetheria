@@ -1,0 +1,17 @@
+{
+  "asset_id": 521,
+  "asset_name": "Corazza dell'Anima Eterna",
+  "category": "armor",
+  "archetype": "treasure_chest",
+  "model_file": "prop_521.glb",
+  "client_path": "game_client\\assets\\models\\prop_521.glb",
+  "vertex_count": 72,
+  "triangle_count": 36,
+  "base_color": [
+    0.444,
+    0.415,
+    0.356
+  ],
+  "prompt": "dark oriental fantasy armor, glowing runes, ethereal energy",
+  "status": "EXPORTED_GLB_READY"
+}

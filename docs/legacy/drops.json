@@ -1,0 +1,873 @@
+{
+  "tables": {
+    "mob_101": [
+      {
+        "item_id": 551,
+        "chance": 0.35,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_102": [
+      {
+        "item_id": 552,
+        "chance": 0.35,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_103": [
+      {
+        "item_id": 553,
+        "chance": 0.35,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_104": [
+      {
+        "item_id": 554,
+        "chance": 0.35,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 557,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_105": [
+      {
+        "item_id": 555,
+        "chance": 0.45,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 10,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_9001": [
+      {
+        "item_id": 540,
+        "chance": 0.45,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 543,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_106": [
+      {
+        "item_id": 556,
+        "chance": 0.45,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 20,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_107": [
+      {
+        "item_id": 557,
+        "chance": 0.45,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 401,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_108": [
+      {
+        "item_id": 10,
+        "chance": 0.35,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 402,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_109": [
+      {
+        "item_id": 20,
+        "chance": 0.45,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 505,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_110": [
+      {
+        "item_id": 401,
+        "chance": 0.35,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 506,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_111": [
+      {
+        "item_id": 402,
+        "chance": 0.35,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 507,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_112": [
+      {
+        "item_id": 505,
+        "chance": 0.45,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 508,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_113": [
+      {
+        "item_id": 506,
+        "chance": 0.45,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 509,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_114": [
+      {
+        "item_id": 507,
+        "chance": 0.45,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 510,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_115": [
+      {
+        "item_id": 508,
+        "chance": 0.45,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 511,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_116": [
+      {
+        "item_id": 509,
+        "chance": 0.45,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 512,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_117": [
+      {
+        "item_id": 510,
+        "chance": 0.45,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 513,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_118": [
+      {
+        "item_id": 511,
+        "chance": 0.45,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 514,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_119": [
+      {
+        "item_id": 512,
+        "chance": 0.45,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 515,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_120": [
+      {
+        "item_id": 513,
+        "chance": 0.45,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 517,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_121": [
+      {
+        "item_id": 514,
+        "chance": 0.35,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 518,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_122": [
+      {
+        "item_id": 515,
+        "chance": 0.45,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 519,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_123": [
+      {
+        "item_id": 517,
+        "chance": 0.45,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 520,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_124": [
+      {
+        "item_id": 518,
+        "chance": 0.45,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 522,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_125": [
+      {
+        "item_id": 519,
+        "chance": 0.35,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 523,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_126": [
+      {
+        "item_id": 520,
+        "chance": 0.45,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 524,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_127": [
+      {
+        "item_id": 522,
+        "chance": 0.45,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 525,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_128": [
+      {
+        "item_id": 523,
+        "chance": 0.45,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 526,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_129": [
+      {
+        "item_id": 524,
+        "chance": 0.45,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 527,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_130": [
+      {
+        "item_id": 525,
+        "chance": 0.45,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 528,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_131": [
+      {
+        "item_id": 526,
+        "chance": 0.35,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 529,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_132": [
+      {
+        "item_id": 527,
+        "chance": 0.45,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 530,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_133": [
+      {
+        "item_id": 528,
+        "chance": 0.35,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 531,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_134": [
+      {
+        "item_id": 529,
+        "chance": 0.45,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 532,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_135": [
+      {
+        "item_id": 530,
+        "chance": 0.45,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 533,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_136": [
+      {
+        "item_id": 531,
+        "chance": 0.45,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 534,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_137": [
+      {
+        "item_id": 532,
+        "chance": 0.45,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 535,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_138": [
+      {
+        "item_id": 533,
+        "chance": 0.35,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 536,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_139": [
+      {
+        "item_id": 534,
+        "chance": 0.35,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 537,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_140": [
+      {
+        "item_id": 535,
+        "chance": 0.45,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 538,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_141": [
+      {
+        "item_id": 536,
+        "chance": 0.35,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 539,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_142": [
+      {
+        "item_id": 537,
+        "chance": 0.45,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 540,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_143": [
+      {
+        "item_id": 538,
+        "chance": 0.35,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 541,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_144": [
+      {
+        "item_id": 539,
+        "chance": 0.35,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 542,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_145": [
+      {
+        "item_id": 540,
+        "chance": 0.45,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 543,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_146": [
+      {
+        "item_id": 541,
+        "chance": 0.45,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 544,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_147": [
+      {
+        "item_id": 542,
+        "chance": 0.35,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 545,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_148": [
+      {
+        "item_id": 543,
+        "chance": 0.45,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 546,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_149": [
+      {
+        "item_id": 544,
+        "chance": 0.35,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 547,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_150": [
+      {
+        "item_id": 545,
+        "chance": 0.45,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 548,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_151": [
+      {
+        "item_id": 546,
+        "chance": 0.45,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 550,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_152": [
+      {
+        "item_id": 547,
+        "chance": 0.45,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 551,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_153": [
+      {
+        "item_id": 548,
+        "chance": 0.45,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 552,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_154": [
+      {
+        "item_id": 550,
+        "chance": 0.35,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 553,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_155": [
+      {
+        "item_id": 551,
+        "chance": 0.45,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 554,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_156": [
+      {
+        "item_id": 552,
+        "chance": 0.35,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 555,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_157": [
+      {
+        "item_id": 553,
+        "chance": 0.45,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 556,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_158": [
+      {
+        "item_id": 554,
+        "chance": 0.45,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 557,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_159": [
+      {
+        "item_id": 553,
+        "chance": 0.35,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 556,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 558,
+        "chance": 0.18,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_160": [
+      {
+        "item_id": 552,
+        "chance": 0.35,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 555,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 559,
+        "chance": 0.18,
+        "min": 1,
+        "max": 1
+      }
+    ],
+    "mob_161": [
+      {
+        "item_id": 553,
+        "chance": 0.45,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 556,
+        "chance": 0.12,
+        "min": 1,
+        "max": 1
+      },
+      {
+        "item_id": 560,
+        "chance": 0.3,
+        "min": 1,
+        "max": 1
+      }
+    ]
+  },
+  "version": 1
+}

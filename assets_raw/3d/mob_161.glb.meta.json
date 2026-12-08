@@ -1,0 +1,17 @@
+{
+  "asset_id": 161,
+  "asset_name": "Guardiano di bonus statistici di cuccioli di boss e Cavalcat",
+  "category": "boss",
+  "archetype": "humanoid_warrior",
+  "model_file": "mob_161.glb",
+  "client_path": "game_client\\assets\\models\\mob_161.glb",
+  "vertex_count": 240,
+  "triangle_count": 120,
+  "base_color": [
+    0.667,
+    0.216,
+    0.255
+  ],
+  "prompt": "dark oriental fantasy guardian of bonus statistici di cuccioli di boss e Cavalcatu, game model",
+  "status": "EXPORTED_GLB_READY"
+}

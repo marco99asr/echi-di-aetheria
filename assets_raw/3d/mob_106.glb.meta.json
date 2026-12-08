@@ -1,0 +1,17 @@
+{
+  "asset_id": 106,
+  "asset_name": "Guardiano Astrale (7.1)",
+  "category": "monster",
+  "archetype": "humanoid_warrior",
+  "model_file": "mob_106.glb",
+  "client_path": "game_client\\assets\\models\\mob_106.glb",
+  "vertex_count": 240,
+  "triangle_count": 120,
+  "base_color": [
+    0.597,
+    0.479,
+    0.771
+  ],
+  "prompt": "dark oriental fantasy armored guardian with glowing runes",
+  "status": "EXPORTED_GLB_READY"
+}

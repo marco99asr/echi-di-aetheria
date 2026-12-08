@@ -1,0 +1,17 @@
+{
+  "asset_id": 512,
+  "asset_name": "Sigillo del Duellante",
+  "category": "consumable",
+  "archetype": "relic_crystal",
+  "model_file": "prop_512.glb",
+  "client_path": "game_client\\assets\\models\\prop_512.glb",
+  "vertex_count": 72,
+  "triangle_count": 36,
+  "base_color": [
+    0.324,
+    0.329,
+    0.576
+  ],
+  "prompt": "dark oriental fantasy icon of a seal with glowing runes, game icon",
+  "status": "EXPORTED_GLB_READY"
+}

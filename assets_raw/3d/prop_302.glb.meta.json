@@ -1,0 +1,17 @@
+{
+  "asset_id": 302,
+  "asset_name": "Pietra della Perforazione +3",
+  "category": "spirit_stone",
+  "archetype": "humanoid_warrior",
+  "model_file": "prop_302.glb",
+  "client_path": "game_client\\assets\\models\\prop_302.glb",
+  "vertex_count": 240,
+  "triangle_count": 120,
+  "base_color": [
+    0.235,
+    0.4,
+    0.726
+  ],
+  "prompt": "sharp azure quartz gem surrounded by piercing sonic needles, spirit stone icon",
+  "status": "EXPORTED_GLB_READY"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_id": 114,
+  "asset_name": "Custode del Drago Alchemico",
+  "category": "monster",
+  "archetype": "humanoid_warrior",
+  "model_file": "mob_114.glb",
+  "client_path": "game_client\\assets\\models\\mob_114.glb",
+  "vertex_count": 240,
+  "triangle_count": 120,
+  "base_color": [
+    0.424,
+    0.679,
+    0.609
+  ],
+  "prompt": "dark oriental fantasy creature with alchemical symbols and dragon scales, wielding a staff",
+  "status": "EXPORTED_GLB_READY"
+}

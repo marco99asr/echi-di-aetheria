@@ -1,0 +1,17 @@
+{
+  "asset_id": 534,
+  "asset_name": "Talismano dell'Anima Incandescente",
+  "category": "consumable",
+  "archetype": "relic_crystal",
+  "model_file": "prop_534.glb",
+  "client_path": "game_client\\assets\\models\\prop_534.glb",
+  "vertex_count": 72,
+  "triangle_count": 36,
+  "base_color": [
+    0.941,
+    0.706,
+    0.392
+  ],
+  "prompt": "dark oriental fantasy icon of a glowing rune, surrounded by swirling flames, game icon",
+  "status": "EXPORTED_GLB_READY"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_id": 127,
+  "asset_name": "Cucciolo di Dragone Oscuro",
+  "category": "monster",
+  "archetype": "humanoid_warrior",
+  "model_file": "mob_127.glb",
+  "client_path": "game_client\\assets\\models\\mob_127.glb",
+  "vertex_count": 240,
+  "triangle_count": 120,
+  "base_color": [
+    0.212,
+    0.347,
+    0.385
+  ],
+  "prompt": "dark oriental fantasy creature or guardian, small black dragon with glowing red eyes",
+  "status": "EXPORTED_GLB_READY"
+}

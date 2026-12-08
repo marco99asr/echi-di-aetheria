@@ -1,0 +1,17 @@
+{
+  "asset_id": 545,
+  "asset_name": "Vaso di Aetheria",
+  "category": "consumable",
+  "archetype": "treasure_chest",
+  "model_file": "prop_545.glb",
+  "client_path": "game_client\\assets\\models\\prop_545.glb",
+  "vertex_count": 72,
+  "triangle_count": 36,
+  "base_color": [
+    0.588,
+    0.392,
+    0.196
+  ],
+  "prompt": "dark oriental fantasy icon of a glowing vase with swirling runes, game icon",
+  "status": "EXPORTED_GLB_READY"
+}

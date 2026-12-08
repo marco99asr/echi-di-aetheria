@@ -1,0 +1,17 @@
+{
+  "asset_id": 122,
+  "asset_name": "Guardia dell'Aether Oscuro",
+  "category": "monster",
+  "archetype": "humanoid_warrior",
+  "model_file": "mob_122.glb",
+  "client_path": "game_client\\assets\\models\\mob_122.glb",
+  "vertex_count": 240,
+  "triangle_count": 120,
+  "base_color": [
+    0.779,
+    0.315,
+    0.368
+  ],
+  "prompt": "dark oriental fantasy creature, ethereal armor, glowing runes",
+  "status": "EXPORTED_GLB_READY"
+}

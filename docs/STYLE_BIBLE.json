@@ -1,0 +1,105 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "project_name": "Metin Clone (Vertical Slice)",
+  "art_direction": {
+    "genre": "Dark Oriental Medieval Fantasy",
+    "visual_tone": "Desaturated, gritty, warm directional sunlight, sharp atmospheric shadows",
+    "inspiration": "met1n2 classical 2004 aesthetic reimagined in clean stylized PBR low-poly",
+    "color_palette": {
+      "primary_environment": [
+        "#3B443B",
+        "#6E6047",
+        "#8C7B65",
+        "#4A5D4E"
+      ],
+      "accent_metin_crystals": [
+        "#361B4D",
+        "#7A2E99",
+        "#A644D9",
+        "#E1B0FF"
+      ],
+      "kingdom_shinsoo_red": [
+        "#8A1C14",
+        "#B82E23"
+      ],
+      "kingdom_chunjo_yellow": [
+        "#C49A21",
+        "#E5B834"
+      ],
+      "kingdom_jinno_blue": [
+        "#1B3F73",
+        "#2A64B2"
+      ],
+      "ui_accents": [
+        "#1A1612",
+        "#D4AF37",
+        "#8C1D1D",
+        "#23496D"
+      ]
+    }
+  },
+  "2d_assets": {
+    "icons": {
+      "resolution": [
+        256,
+        256
+      ],
+      "format": "PNG",
+      "background": "Solid dark neutral gradient #181818 or transparent",
+      "prompt_prefix": "isolated game item icon, dark oriental medieval fantasy, hand-painted texture, isometric view, centered, clean background, sharp details",
+      "prompt_suffix": "high quality, 8k, game asset, masterpiece, no text, no watermark, no frame",
+      "negative_prompt": "photorealistic, modern, sci-fi, blurry, low resolution, multiple items, cropped, text, signature"
+    },
+    "ui": {
+      "theme": "Ornamental dark brass and oriental filigree borders",
+      "font_family": "Trajan / Cinzel / Medieval serif",
+      "health_orb_color": "#B81D13",
+      "mana_orb_color": "#1C5BB8",
+      "exp_bubble_color": "#E5A823"
+    }
+  },
+  "3d_assets": {
+    "engine_scale": {
+      "units": "Godot 4 3D units",
+      "conversion": "1 Godot Unit = 1.0 Meter",
+      "human_height": 1.80,
+      "character_pivot": "Centered between feet at origin (0.0, 0.0, 0.0)",
+      "forward_axis": "-Z",
+      "up_axis": "+Y"
+    },
+    "polygon_budgets": {
+      "character_player": {
+        "max_triangles": 8000,
+        "texture_res": "1024x1024"
+      },
+      "monster_basic": {
+        "max_triangles": 3500,
+        "texture_res": "512x512"
+      },
+      "metin_stone": {
+        "max_triangles": 4000,
+        "texture_res": "1024x1024"
+      },
+      "weapon_handheld": {
+        "max_triangles": 1200,
+        "texture_res": "512x512"
+      },
+      "drop_ground_prop": {
+        "max_triangles": 400,
+        "texture_res": "256x256"
+      }
+    },
+    "3d_generation_prompts": {
+      "weapon_sword_full_moon": "oriental curved silver broadsword, runic engravings along blade, dark leather grip, brass guard, hand-painted stylized fantasy weapon, single mesh, 3d game prop",
+      "mob_wild_dog": "vicious rabid wolf-like wild dog, dark ragged fur, snarling teeth, predatory stance, stylized low poly game character, oriental fantasy creature",
+      "metin_stone": "ominous jagged dark obsidian monolith crystal embedded in craggy rock base, glowing violet cracks and arcane runes, floating shards, dark cosmic corruption"
+    },
+    "blender_headless_rules": {
+      "auto_decimation_target": 0.5,
+      "recenter_origin_to_bottom": true,
+      "apply_transforms": true,
+      "export_format": "GLB",
+      "include_materials": true
+    }
+  }
+}

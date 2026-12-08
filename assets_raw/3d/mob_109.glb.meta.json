@@ -1,0 +1,17 @@
+{
+  "asset_id": 109,
+  "asset_name": "Guardiano del Vuoto",
+  "category": "monster",
+  "archetype": "humanoid_warrior",
+  "model_file": "mob_109.glb",
+  "client_path": "game_client\\assets\\models\\mob_109.glb",
+  "vertex_count": 240,
+  "triangle_count": 120,
+  "base_color": [
+    0.238,
+    0.774,
+    0.812
+  ],
+  "prompt": "dark oriental fantasy creature with ethereal wings and glowing eyes, wielding a staff",
+  "status": "EXPORTED_GLB_READY"
+}

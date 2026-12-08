@@ -1,0 +1,17 @@
+{
+  "asset_id": 146,
+  "asset_name": "Guardiano del Giardino Lunare",
+  "category": "monster",
+  "archetype": "crystal_monolith",
+  "model_file": "mob_146.glb",
+  "client_path": "game_client\\assets\\models\\mob_146.glb",
+  "vertex_count": 168,
+  "triangle_count": 84,
+  "base_color": [
+    0.784,
+    0.784,
+    1.0
+  ],
+  "prompt": "dark oriental fantasy creature with glowing lunar markings, wielding a staff of crystal",
+  "status": "EXPORTED_GLB_READY"
+}

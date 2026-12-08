@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "zones": [
+    {
+      "id": "village_solaris_1",
+      "name": "Villaggio dell'Alba (Solaris)",
+      "world": "aetheria",
+      "minLevel": 1,
+      "maxLevel": 20,
+      "kingdom": "solaris",
+      "pvpMode": "SAFE",
+      "channels": 4,
+      "sizeMeters": 512,
+      "safeSpawn": { "x": 0, "y": 0, "z": 0 },
+      "monolithSpawns": [
+        { "x": 38, "y": 0, "z": -30 },
+        { "x": -42, "y": 0, "z": -38 },
+        { "x": 46, "y": 0, "z": 28 }
+      ],
+      "travelStones": [
+        { "id": "ts_solaris_square", "name": "Piazza del Fabbro", "pos": { "x": 0, "y": 0, "z": 4 } },
+        { "id": "ts_solaris_north_gate", "name": "Porta Nord dei Monoliti", "pos": { "x": 0, "y": 0, "z": -24 } }
+      ]
+    },
+    {
+      "id": "village_kharun_1",
+      "name": "Bastione di Giada (Kharun)",
+      "world": "aetheria",
+      "minLevel": 1,
+      "maxLevel": 20,
+      "kingdom": "kharun",
+      "pvpMode": "SAFE",
+      "channels": 4,
+      "sizeMeters": 512,
+      "safeSpawn": { "x": 0, "y": 0, "z": 0 },
+      "monolithSpawns": [
+        { "x": 34, "y": 0, "z": -34 },
+        { "x": -36, "y": 0, "z": -26 }
+      ],
+      "travelStones": [
+        { "id": "ts_kharun_citadel", "name": "Cortile del Bastione", "pos": { "x": 0, "y": 0, "z": 2 } }
+      ]
+    },
+    {
+      "id": "village_lunaris_1",
+      "name": "Santuario della Luna (Lunaris)",
+      "world": "aetheria",
+      "minLevel": 1,
+      "maxLevel": 20,
+      "kingdom": "lunaris",
+      "pvpMode": "SAFE",
+      "channels": 4,
+      "sizeMeters": 512,
+      "safeSpawn": { "x": 0, "y": 0, "z": 0 },
+      "monolithSpawns": [
+        { "x": 30, "y": 0, "z": -40 },
+        { "x": -44, "y": 0, "z": -20 }
+      ],
+      "travelStones": [
+        { "id": "ts_lunaris_lantern", "name": "Terrazza delle Lanterne", "pos": { "x": 0, "y": 0, "z": 3 } }
+      ]
+    },
+    {
+      "id": "valley_serpents",
+      "name": "Valle dei Serpenti",
+      "world": "aetheria",
+      "minLevel": 25,
+      "maxLevel": 50,
+      "kingdom": "neutral",
+      "pvpMode": "OPT_IN",
+      "channels": 4,
+      "sizeMeters": 1024,
+      "safeSpawn": { "x": 0, "y": 0, "z": 120 },
+      "monolithSpawns": [
+        { "x": -90, "y": 0, "z": 10 },
+        { "x": 85, "y": 0, "z": -40 },
+        { "x": 0, "y": 0, "z": -110 }
+      ],
+      "travelStones": [
+        { "id": "ts_valley_bridge", "name": "Ponte degli Antichi", "pos": { "x": 0, "y": 0, "z": 115 } }
+      ]
+    },
+    {
+      "id": "desert_redsand",
+      "name": "Deserto di Sabbiarossa",
+      "world": "aetheria",
+      "minLevel": 50,
+      "maxLevel": 85,
+      "kingdom": "neutral",
+      "pvpMode": "OPT_IN",
+      "channels": 3,
+      "sizeMeters": 1280,
+      "safeSpawn": { "x": 0, "y": 0, "z": 180 },
+      "monolithSpawns": [
+        { "x": -120, "y": 0, "z": -20 },
+        { "x": 140, "y": 0, "z": -60 }
+      ],
+      "travelStones": [
+        { "id": "ts_desert_oasis", "name": "Oasi dei Mercanti", "pos": { "x": 0, "y": 0, "z": 175 } }
+      ]
+    },
+    {
+      "id": "rift_corridor",
+      "name": "La Fenditura - Corridoio dei Bastioni",
+      "world": "rift",
+      "minLevel": 50,
+      "maxLevel": 150,
+      "kingdom": "neutral",
+      "pvpMode": "FACTION_WAR",
+      "channels": 2,
+      "sizeMeters": 1536,
+      "safeSpawn": { "x": 0, "y": 0, "z": 240 },
+      "monolithSpawns": [
+        { "x": 0, "y": 0, "z": 0 },
+        { "x": -160, "y": 0, "z": -80 },
+        { "x": 160, "y": 0, "z": -80 }
+      ],
+      "travelStones": [
+        { "id": "ts_rift_outpost", "name": "Avamposto della Fenditura", "pos": { "x": 0, "y": 0, "z": 235 } }
+      ]
+    }
+  ]
+}

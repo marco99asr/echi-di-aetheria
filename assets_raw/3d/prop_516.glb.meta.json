@@ -1,0 +1,17 @@
+{
+  "asset_id": 516,
+  "asset_name": "Forbici di Argento",
+  "category": "tool",
+  "archetype": "relic_crystal",
+  "model_file": "prop_516.glb",
+  "client_path": "game_client\\assets\\models\\prop_516.glb",
+  "vertex_count": 72,
+  "triangle_count": 36,
+  "base_color": [
+    0.394,
+    0.765,
+    0.3
+  ],
+  "prompt": "dark oriental fantasy icon of silver scissors, glowing runes, game icon",
+  "status": "EXPORTED_GLB_READY"
+}

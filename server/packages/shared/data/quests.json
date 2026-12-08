@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "quests": [
+    {
+      "id": "q_village_beasts",
+      "title": "Difesa del Villaggio dell'Alba",
+      "minLevel": 1,
+      "objectiveType": "KILL_MOB",
+      "targetId": "wild_dog",
+      "requiredCount": 5,
+      "rewardXp": 320,
+      "rewardYang": 450,
+      "rewardItemDefId": "potion_red_l"
+    },
+    {
+      "id": "q_bandit_trouble",
+      "title": "Fasti dei Banditi",
+      "minLevel": 2,
+      "objectiveType": "KILL_MOB",
+      "targetId": "bandit_recruit",
+      "requiredCount": 6,
+      "rewardXp": 420,
+      "rewardYang": 600,
+      "rewardItemDefId": "potion_red_l"
+    },
+    {
+      "id": "q_shatter_monolith",
+      "title": "Distruggi il Monolito del Dolore",
+      "minLevel": 5,
+      "objectiveType": "DESTROY_MONOLITH",
+      "targetId": "metin_sorrow",
+      "requiredCount": 1,
+      "rewardXp": 900,
+      "rewardYang": 1200,
+      "rewardItemDefId": "scroll_blessed"
+    },
+    {
+      "id": "q_kestrel_plumes",
+      "title": "Penne dal Cielo",
+      "minLevel": 4,
+      "objectiveType": "KILL_MOB",
+      "targetId": "steppe_kestrel",
+      "requiredCount": 4,
+      "rewardXp": 520,
+      "rewardYang": 700,
+      "rewardItemDefId": "potion_blue_s"
+    },
+    {
+      "id": "q_wisp_dust",
+      "title": "Ricetta dell'Alchimista",
+      "minLevel": 5,
+      "objectiveType": "COLLECT_ITEM",
+      "targetId": "mat_wisp_dust",
+      "requiredCount": 5,
+      "rewardXp": 600,
+      "rewardYang": 850,
+      "rewardItemDefId": "mat_shadow_essence"
+    },
+    {
+      "id": "q_shadow_cull",
+      "title": "Caccia all'Ombra",
+      "minLevel": 10,
+      "objectiveType": "KILL_MOB",
+      "targetId": "shadow_hound",
+      "requiredCount": 3,
+      "rewardXp": 1100,
+      "rewardYang": 1500,
+      "rewardItemDefId": "scroll_blessed"
+    },
+    {
+      "id": "q_ember_hunt",
+      "title": "Brace da Estinguere",
+      "minLevel": 10,
+      "objectiveType": "KILL_MOB",
+      "targetId": "ember_wolf",
+      "requiredCount": 3,
+      "rewardXp": 1150,
+      "rewardYang": 1500,
+      "rewardItemDefId": "mat_white_pearl"
+    }
+  ]
+}

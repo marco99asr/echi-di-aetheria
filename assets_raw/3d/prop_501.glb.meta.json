@@ -1,0 +1,17 @@
+{
+  "asset_id": 501,
+  "asset_name": "Corazza di Ferro +0",
+  "category": "armor",
+  "archetype": "humanoid_warrior",
+  "model_file": "prop_501.glb",
+  "client_path": "game_client\\assets\\models\\prop_501.glb",
+  "vertex_count": 240,
+  "triangle_count": 120,
+  "base_color": [
+    0.888,
+    0.912,
+    0.444
+  ],
+  "prompt": "heavy wrought iron breastplate with lion head engraving, oriental warrior cuirass icon",
+  "status": "EXPORTED_GLB_READY"
+}

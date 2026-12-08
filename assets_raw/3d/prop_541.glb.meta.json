@@ -1,0 +1,17 @@
+{
+  "asset_id": 541,
+  "asset_name": "Ruota Alchemica del Drago",
+  "category": "consumable",
+  "archetype": "relic_crystal",
+  "model_file": "prop_541.glb",
+  "client_path": "game_client\\assets\\models\\prop_541.glb",
+  "vertex_count": 72,
+  "triangle_count": 36,
+  "base_color": [
+    1.0,
+    0.784,
+    0.392
+  ],
+  "prompt": "dark oriental fantasy icon of a spinning wheel with glowing runes, surrounded by swirling energy",
+  "status": "EXPORTED_GLB_READY"
+}

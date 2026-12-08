@@ -1,0 +1,37 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: aetheria-db
+    environment:
+      POSTGRES_DB: aetheria
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: aetheria2024
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    restart: unless-stopped
+
+  server:
+    build: .
+    container_name: aetheria-server
+    depends_on:
+      - postgres
+    environment:
+      DB_HOST: postgres
+      DB_PORT: 5432
+      DB_NAME: aetheria
+      DB_USER: postgres
+      DB_PASSWORD: aetheria2024
+      SERVER_PORT: 3000
+      WS_PORT: 3001
+      JWT_SECRET: aetheria-super-secret-key-production
+      NODE_ENV: production
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
+
+volumes:
+  postgres_data:

@@ -1,0 +1,17 @@
+{
+  "upgrade_rules": {
+    "+0_to_+1": { "success_chance": 100, "yang_cost": 1000, "materials": [] },
+    "+1_to_+2": { "success_chance": 100, "yang_cost": 2000, "materials": [] },
+    "+2_to_+3": { "success_chance": 100, "yang_cost": 4000, "materials": [] },
+    "+3_to_+4": { "success_chance": 90, "yang_cost": 8000, "materials": [] },
+    "+4_to_+5": { "success_chance": 80, "yang_cost": 15000, "materials": ["Zampa d'Orso"] },
+    "+5_to_+6": { "success_chance": 70, "yang_cost": 30000, "materials": ["Pezzo di Pietra Preziosa"] },
+    "+6_to_+7": { "success_chance": 50, "yang_cost": 65000, "materials": ["Perla Bianca", "Pelliccia di Lupo"] },
+    "+7_to_+8": { "success_chance": 35, "yang_cost": 120000, "materials": ["Perla Blu", "Coda di Serpente"] },
+    "+8_to_+9": { "success_chance": 20, "yang_cost": 250000, "materials": ["Perla Rossa", "Papiro della Rovina"] }
+  },
+  "blessed_scroll_rules": {
+    "item_name": "Papiro Consacrato",
+    "on_failure": "Downgrade 1 level (es. +7 -> +6) instead of destroying the item."
+  }
+}

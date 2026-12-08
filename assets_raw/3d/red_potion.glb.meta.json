@@ -1,0 +1,17 @@
+{
+  "asset_id": 10,
+  "asset_name": "Elisir di Vitalita (P)",
+  "category": "consumable",
+  "archetype": "relic_crystal",
+  "model_file": "red_potion.glb",
+  "client_path": "game_client\\assets\\models\\red_potion.glb",
+  "vertex_count": 72,
+  "triangle_count": 36,
+  "base_color": [
+    0.626,
+    0.6,
+    0.206
+  ],
+  "prompt": "glass vial with glowing crimson red restorative elixir, dark brass stopper, health potion icon",
+  "status": "EXPORTED_GLB_READY"
+}

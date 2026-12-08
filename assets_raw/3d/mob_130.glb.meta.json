@@ -1,0 +1,17 @@
+{
+  "asset_id": 130,
+  "asset_name": "Guardiano della Sfida",
+  "category": "monster",
+  "archetype": "humanoid_warrior",
+  "model_file": "mob_130.glb",
+  "client_path": "game_client\\assets\\models\\mob_130.glb",
+  "vertex_count": 240,
+  "triangle_count": 120,
+  "base_color": [
+    0.95,
+    0.712,
+    0.209
+  ],
+  "prompt": "dark oriental fantasy creature with glowing runes, wielding a staff",
+  "status": "EXPORTED_GLB_READY"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_id": 399,
+  "asset_name": "Scheggia di Pietra",
+  "category": "broken_shard",
+  "archetype": "relic_crystal",
+  "model_file": "prop_399.glb",
+  "client_path": "game_client\\assets\\models\\prop_399.glb",
+  "vertex_count": 72,
+  "triangle_count": 36,
+  "base_color": [
+    0.591,
+    0.571,
+    0.871
+  ],
+  "prompt": "cracked smoky stone fragment emitting gray soot, ruined socket filler icon",
+  "status": "EXPORTED_GLB_READY"
+}

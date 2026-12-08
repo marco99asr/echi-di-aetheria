@@ -1,0 +1,17 @@
+{
+  "asset_id": 128,
+  "asset_name": "Cucciolo di Ignisdrago",
+  "category": "monster",
+  "archetype": "humanoid_warrior",
+  "model_file": "mob_128.glb",
+  "client_path": "game_client\\assets\\models\\mob_128.glb",
+  "vertex_count": 240,
+  "triangle_count": 120,
+  "base_color": [
+    0.582,
+    0.585,
+    0.788
+  ],
+  "prompt": "dark oriental fantasy creature, a small, fiery dragon with glowing red eyes and a powerful tail",
+  "status": "EXPORTED_GLB_READY"
+}

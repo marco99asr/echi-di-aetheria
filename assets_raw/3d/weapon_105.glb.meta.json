@@ -1,0 +1,17 @@
+{
+  "asset_id": 105,
+  "asset_name": "Lama Mezzaluna d'Argento +0",
+  "category": "weapon",
+  "archetype": "weapon_blade",
+  "model_file": "weapon_105.glb",
+  "client_path": "game_client\\assets\\models\\weapon_105.glb",
+  "vertex_count": 120,
+  "triangle_count": 60,
+  "base_color": [
+    0.691,
+    0.429,
+    0.909
+  ],
+  "prompt": "masterpiece curved silver scimitar blade with glowing runic lunar inscriptions, legendary oriental broadsword icon",
+  "status": "EXPORTED_GLB_READY"
+}

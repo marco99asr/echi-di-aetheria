@@ -1,0 +1,17 @@
+{
+  "asset_id": 525,
+  "asset_name": "Coda di Drago Eterico",
+  "category": "consumable",
+  "archetype": "relic_crystal",
+  "model_file": "prop_525.glb",
+  "client_path": "game_client\\assets\\models\\prop_525.glb",
+  "vertex_count": 72,
+  "triangle_count": 36,
+  "base_color": [
+    0.518,
+    0.288,
+    0.582
+  ],
+  "prompt": "dark oriental fantasy icon of a glowing dragon tail, swirling energy, game icon",
+  "status": "EXPORTED_GLB_READY"
+}

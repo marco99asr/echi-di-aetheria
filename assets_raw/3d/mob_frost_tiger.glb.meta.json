@@ -1,0 +1,17 @@
+{
+  "asset_id": 104,
+  "asset_name": "Tigre delle Nevi",
+  "category": "monster",
+  "archetype": "quadruped_beast",
+  "model_file": "mob_frost_tiger.glb",
+  "client_path": "game_client\\assets\\models\\mob_frost_tiger.glb",
+  "vertex_count": 240,
+  "triangle_count": 120,
+  "base_color": [
+    0.226,
+    0.759,
+    0.474
+  ],
+  "prompt": "swift white Bengal tiger with frost aura and glowing icy blue stripes",
+  "status": "EXPORTED_GLB_READY"
+}

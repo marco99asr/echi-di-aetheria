@@ -1,0 +1,17 @@
+{
+  "asset_id": 517,
+  "asset_name": "Cofanetto di Erbe Sacre",
+  "category": "consumable",
+  "archetype": "humanoid_warrior",
+  "model_file": "prop_517.glb",
+  "client_path": "game_client\\assets\\models\\prop_517.glb",
+  "vertex_count": 240,
+  "triangle_count": 120,
+  "base_color": [
+    0.294,
+    0.244,
+    0.226
+  ],
+  "prompt": "dark oriental fantasy icon of a wooden box with glowing runes, containing various herbs and flowers",
+  "status": "EXPORTED_GLB_READY"
+}

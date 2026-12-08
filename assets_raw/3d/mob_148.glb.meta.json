@@ -1,0 +1,17 @@
+{
+  "asset_id": 148,
+  "asset_name": "Guardiano del Silenzio",
+  "category": "monster",
+  "archetype": "crystal_monolith",
+  "model_file": "mob_148.glb",
+  "client_path": "game_client\\assets\\models\\mob_148.glb",
+  "vertex_count": 168,
+  "triangle_count": 84,
+  "base_color": [
+    0.392,
+    0.588,
+    1.0
+  ],
+  "prompt": "dark oriental fantasy creature with a dark aura and glowing runes, wielding a staff that emits a silencing wave",
+  "status": "EXPORTED_GLB_READY"
+}

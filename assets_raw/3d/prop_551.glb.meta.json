@@ -1,0 +1,17 @@
+{
+  "asset_id": 551,
+  "asset_name": "Aegis di Azrael",
+  "category": "consumable",
+  "archetype": "relic_crystal",
+  "model_file": "prop_551.glb",
+  "client_path": "game_client\\assets\\models\\prop_551.glb",
+  "vertex_count": 72,
+  "triangle_count": 36,
+  "base_color": [
+    1.0,
+    0.784,
+    0.392
+  ],
+  "prompt": "dark oriental fantasy icon of a glowing azrael's eye encased in a black shield, game icon",
+  "status": "EXPORTED_GLB_READY"
+}

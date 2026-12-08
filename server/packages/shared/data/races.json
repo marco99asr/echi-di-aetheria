@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "races": [
+    {
+      "id": "hanren",
+      "name": "Hanren",
+      "heightScale": 1.0,
+      "shoulderScale": 1.0,
+      "passiveId": "hanren_diplomacy",
+      "passiveDesc": "+3% XP ottenuta dalle missioni e -2% tasse al Mercato.",
+      "passiveBonus": { "quest_xp_pct": 0.03, "market_tax_reduction_pct": 0.02 },
+      "releasePhase": "launch"
+    },
+    {
+      "id": "sylvae",
+      "name": "Sylvae",
+      "heightScale": 1.04,
+      "shoulderScale": 0.94,
+      "passiveId": "sylvae_swiftness",
+      "passiveDesc": "+3% velocita di movimento fuori combattimento e +2% schivata base.",
+      "passiveBonus": { "ooc_move_speed_pct": 0.03, "evasion_pct": 0.02 },
+      "releasePhase": "launch"
+    },
+    {
+      "id": "ryuujin",
+      "name": "Ryuujin",
+      "heightScale": 1.08,
+      "shoulderScale": 1.1,
+      "passiveId": "ryuujin_scales",
+      "passiveDesc": "+3% HP massimi e +4% resistenza al fuoco elementale.",
+      "passiveBonus": { "max_hp_pct": 0.03, "fire_res_pct": 0.04 },
+      "releasePhase": "launch"
+    },
+    {
+      "id": "kitsune",
+      "name": "Kitsune",
+      "heightScale": 0.96,
+      "shoulderScale": 0.92,
+      "passiveId": "kitsune_fortune",
+      "passiveDesc": "+3% rigenerazione MP e +2% fortuna nei drop di materiali.",
+      "passiveBonus": { "mp_regen_pct": 0.03, "material_drop_pct": 0.02 },
+      "releasePhase": "expansion"
+    }
+  ]
+}

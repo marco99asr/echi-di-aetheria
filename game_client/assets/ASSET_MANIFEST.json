@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-08T14:13:00+01:00",
+  "owner": "ANTIGRAVITY",
+  "godotVersion": "4.7.2-stable",
+  "headlessGate": "4/4 PASSED (tests/test_godot_runtime.py)",
+  "gdExtensions": [],
+  "assets": [
+    {
+      "path": "game_client/assets/shaders/solo_gate_bg.gdshader",
+      "type": "shader_2d",
+      "contract": "LoginScreen / LoadingScreen Aether Gate backdrop",
+      "status": "verified"
+    },
+    {
+      "path": "game_client/assets/shaders/gate_portal_vortex.gdshader",
+      "type": "shader_3d",
+      "contract": "GateDefinition (BLUE_NORMAL | RED_CHAOS | PURPLE_MONARCH, uniform instability)",
+      "status": "verified"
+    },
+    {
+      "path": "game_client/assets/shaders/liquid_orb.gdshader",
+      "type": "shader_2d",
+      "contract": "LiquidOrbWidget HP/MP orb with low-HP pulse & mana caustics",
+      "status": "verified"
+    },
+    {
+      "path": "game_client/assets/shaders/slash_ribbon.gdshader",
+      "type": "shader_3d",
+      "contract": "CombatVFXBuilder melee & whirlwind slash trails",
+      "status": "verified"
+    },
+    {
+      "path": "game_client/assets/shaders/weapon_upgrade_aura.gdshader",
+      "type": "shader_3d",
+      "contract": "Weapon +4..+9 upgrade aura (+7 Cyan, +8 Monarch Violet, +9 Sovereign Gold)",
+      "status": "verified"
+    },
+    {
+      "path": "game_client/assets/shaders/metin_magma_rock.gdshader",
+      "type": "shader_3d",
+      "contract": "Monolith fracture shader with alone leveling Aether Fresnel rim",
+      "status": "verified"
+    },
+    {
+      "path": "game_client/assets/models/metin_stone_8001.glb",
+      "type": "model_3d_glb",
+      "sizeBytes": 18732,
+      "contract": "Monolith Magma variant sculpted mesh + 4 orbiting shards",
+      "status": "verified"
+    },
+    {
+      "path": "game_client/assets/models/metin_stone_8002.glb",
+      "type": "model_3d_glb",
+      "sizeBytes": 18724,
+      "contract": "Monolith Aether Cyan variant sculpted mesh + 4 orbiting shards",
+      "status": "verified"
+    },
+    {
+      "path": "game_client/assets/models/metin_stone_8003.glb",
+      "type": "model_3d_glb",
+      "sizeBytes": 18732,
+      "contract": "Monolith Monarch Violet variant sculpted mesh + 4 orbiting shards",
+      "status": "verified"
+    },
+    {
+      "path": "game_client/assets/models/chest_metin.glb",
+      "type": "model_3d_glb",
+      "sizeBytes": 11496,
+      "contract": "Imperial Treasure Chest sculpted PBR mesh",
+      "status": "verified"
+    },
+    {
+      "path": "game_client/assets/models/blue_potion.glb",
+      "type": "model_3d_glb",
+      "sizeBytes": 7264,
+      "contract": "Faceted Mana Potion sculpted PBR mesh",
+      "status": "verified"
+    },
+    {
+      "path": "game_client/scenes/Loading.tscn",
+      "type": "scene",
+      "contract": "LoadingScreen threaded transition scene",
+      "status": "verified"
+    },
+    {
+      "path": "game_client/src/world/ZoneBreachAtmosphereFX.gd",
+      "type": "vfx_controller",
+      "contract": "Sprint 12 G1: apply_breach_state + spawn_breach_origin_vfx + clear_breach_origin_vfx",
+      "status": "verified"
+    },
+    {
+      "path": "game_client/src/combat/ShadowSoldierVisualRig.gd",
+      "type": "vfx_3d_animator",
+      "contract": "Sprint 12 G2: procedural idle/walk animation for Shadow Soldier pet followers (1-3)",
+      "status": "verified"
+    },
+    {
+      "path": "game_client/src/ui/HunterRankBadgeUI.gd",
+      "type": "ui_widget",
+      "contract": "Sprint 12 G3: HunterRankBadgeUI.set_rank(rank) consuming additive T3 rank (E..S+)",
+      "status": "verified"
+    },
+    {
+      "path": "game_client/assets/ui/login_splash_aetheria.png",
+      "type": "splash_art_comfyui",
+      "resolution": "1024x576",
+      "format": "PNG",
+      "status": "generating_comfyui"
+    },
+    {
+      "path": "game_client/assets/ui/loading_splash_aetheria.png",
+      "type": "splash_art_comfyui",
+      "resolution": "1024x576",
+      "format": "PNG",
+      "status": "generating_comfyui"
+    },
+    {
+      "path": "game_client/assets/textures/tex_dirt_albedo.png",
+      "type": "pbr_texture_set_comfyui",
+      "resolution": "512x512",
+      "format": "PNG (albedo + normal + roughness)",
+      "status": "generating_comfyui"
+    },
+    {
+      "path": "game_client/assets/textures/tex_plaster_albedo.png",
+      "type": "pbr_texture_set_comfyui",
+      "resolution": "512x512",
+      "format": "PNG (albedo + normal + roughness)",
+      "status": "generating_comfyui"
+    },
+    {
+      "path": "game_client/assets/textures/tex_wood_bark_albedo.png",
+      "type": "pbr_texture_set_comfyui",
+      "resolution": "512x512",
+      "format": "PNG (albedo + normal + roughness)",
+      "status": "generating_comfyui"
+    }
+  ]
+}

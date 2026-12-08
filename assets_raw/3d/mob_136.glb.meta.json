@@ -1,0 +1,17 @@
+{
+  "asset_id": 136,
+  "asset_name": "Guardiano del Runo Elementale",
+  "category": "monster",
+  "archetype": "humanoid_warrior",
+  "model_file": "mob_136.glb",
+  "client_path": "game_client\\assets\\models\\mob_136.glb",
+  "vertex_count": 240,
+  "triangle_count": 120,
+  "base_color": [
+    0.392,
+    0.588,
+    1.0
+  ],
+  "prompt": "dark oriental fantasy creature with glowing runes, wielding a staff of elemental energy",
+  "status": "EXPORTED_GLB_READY"
+}

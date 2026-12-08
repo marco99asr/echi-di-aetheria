@@ -1,0 +1,17 @@
+{
+  "asset_id": 550,
+  "asset_name": "Aegis dell'Eroe Oscuro",
+  "category": "consumable",
+  "archetype": "relic_crystal",
+  "model_file": "prop_550.glb",
+  "client_path": "game_client\\assets\\models\\prop_550.glb",
+  "vertex_count": 72,
+  "triangle_count": 36,
+  "base_color": [
+    0.588,
+    0.392,
+    0.784
+  ],
+  "prompt": "dark oriental fantasy icon of a glowing, obsidian shield with runes, game icon",
+  "status": "EXPORTED_GLB_READY"
+}

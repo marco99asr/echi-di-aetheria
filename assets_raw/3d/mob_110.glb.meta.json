@@ -1,0 +1,17 @@
+{
+  "asset_id": 110,
+  "asset_name": "Sentinella dell'Aether (9.1)",
+  "category": "monster",
+  "archetype": "humanoid_warrior",
+  "model_file": "mob_110.glb",
+  "client_path": "game_client\\assets\\models\\mob_110.glb",
+  "vertex_count": 240,
+  "triangle_count": 120,
+  "base_color": [
+    0.765,
+    0.45,
+    0.835
+  ],
+  "prompt": "dark oriental fantasy monster warrior",
+  "status": "EXPORTED_GLB_READY"
+}

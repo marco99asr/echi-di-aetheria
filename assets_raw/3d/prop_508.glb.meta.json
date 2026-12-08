@@ -1,0 +1,17 @@
+{
+  "asset_id": 508,
+  "asset_name": "Rete del Drago Celeste",
+  "category": "consumable",
+  "archetype": "relic_crystal",
+  "model_file": "prop_508.glb",
+  "client_path": "game_client\\assets\\models\\prop_508.glb",
+  "vertex_count": 72,
+  "triangle_count": 36,
+  "base_color": [
+    0.629,
+    0.306,
+    0.662
+  ],
+  "prompt": "dark oriental fantasy icon of a glowing net with celestial runes, game icon",
+  "status": "EXPORTED_GLB_READY"
+}

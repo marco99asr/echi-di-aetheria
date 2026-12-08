@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "gates": [
+    {
+      "id": "gate_solaris_e_01",
+      "rank": "E",
+      "variant": "RED_CHAOS",
+      "seed": 1042188,
+      "stabilityTimer": 1800,
+      "biomeTag": "village_solaris_1",
+      "position": [18.0, 0.0, 46.0]
+    }
+  ]
+}

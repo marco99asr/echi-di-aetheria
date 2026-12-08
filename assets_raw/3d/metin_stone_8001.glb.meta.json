@@ -1,0 +1,17 @@
+{
+  "asset_id": 8001,
+  "asset_name": "Monolito del Dolore",
+  "category": "monolith",
+  "archetype": "crystal_monolith",
+  "model_file": "metin_stone_8001.glb",
+  "client_path": "game_client\\assets\\models\\metin_stone_8001.glb",
+  "vertex_count": 168,
+  "triangle_count": 84,
+  "base_color": [
+    0.385,
+    0.853,
+    0.591
+  ],
+  "prompt": "monumental jagged black obsidian obelisk embedded in cracked scorched stone, pulsing violet aether cracks and celestial runes",
+  "status": "EXPORTED_GLB_READY"
+}

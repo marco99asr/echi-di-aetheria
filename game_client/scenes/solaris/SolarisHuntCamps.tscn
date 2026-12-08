@@ -1,0 +1,59 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="PackedScene" path="res://assets/solaris/hunt_camp.glb" id="1_camp_glb"]
+
+[node name="SolarisHuntCamps" type="Node3D"]
+
+[node name="NorthBoars" type="Marker3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20, 0, -45)
+
+[node name="CampVisual" type="Node3D" parent="NorthBoars"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.5, 0, 2)
+
+[node name="HuntCampKit" parent="NorthBoars/CampVisual" instance=ExtResource("1_camp_glb")]
+transform = Transform3D(0.906308, 0, 0.422618, 0, 1, 0, -0.422618, 0, 0.906308, 0, 0, 0)
+
+[node name="CampLabel" type="Label3D" parent="NorthBoars/CampVisual"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.4, 0)
+billboard = 1
+modulate = Color(0.96, 0.86, 0.56, 1)
+outline_modulate = Color(0.05, 0.04, 0.03, 1)
+text = "Cinghiali del Nord"
+font_size = 42
+outline_size = 10
+
+[node name="EastBandits" type="Marker3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 45, 0, -8)
+
+[node name="CampVisual" type="Node3D" parent="EastBandits"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.8, 0, -4.2)
+
+[node name="HuntCampKit" parent="EastBandits/CampVisual" instance=ExtResource("1_camp_glb")]
+transform = Transform3D(-0.422618, 0, -0.906308, 0, 1, 0, 0.906308, 0, -0.422618, 0, 0, 0)
+
+[node name="CampLabel" type="Label3D" parent="EastBandits/CampVisual"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.4, 0)
+billboard = 1
+modulate = Color(1, 0.62, 0.46, 1)
+outline_modulate = Color(0.05, 0.04, 0.03, 1)
+text = "Banditi dell'Est"
+font_size = 42
+outline_size = 10
+
+[node name="SouthWolves" type="Marker3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 0, 50)
+
+[node name="CampVisual" type="Node3D" parent="SouthWolves"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.6, 0, -4.5)
+
+[node name="HuntCampKit" parent="SouthWolves/CampVisual" instance=ExtResource("1_camp_glb")]
+transform = Transform3D(-0.819152, 0, 0.573576, 0, 1, 0, -0.573576, 0, -0.819152, 0, 0, 0)
+
+[node name="CampLabel" type="Label3D" parent="SouthWolves/CampVisual"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.4, 0)
+billboard = 1
+modulate = Color(0.62, 0.88, 1, 1)
+outline_modulate = Color(0.05, 0.04, 0.03, 1)
+text = "Lupi del Sud"
+font_size = 42
+outline_size = 10

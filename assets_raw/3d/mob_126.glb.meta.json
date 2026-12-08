@@ -1,0 +1,17 @@
+{
+  "asset_id": 126,
+  "asset_name": "Guardiano del Segreto Antico",
+  "category": "monster",
+  "archetype": "humanoid_warrior",
+  "model_file": "mob_126.glb",
+  "client_path": "game_client\\assets\\models\\mob_126.glb",
+  "vertex_count": 240,
+  "triangle_count": 120,
+  "base_color": [
+    0.274,
+    0.55,
+    0.326
+  ],
+  "prompt": "dark oriental fantasy creature with ancient runes glowing on its body, wielding a staff, game icon",
+  "status": "EXPORTED_GLB_READY"
+}

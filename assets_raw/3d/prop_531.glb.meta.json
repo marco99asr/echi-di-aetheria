@@ -1,0 +1,17 @@
+{
+  "asset_id": 531,
+  "asset_name": "Sigillo del Santuario Oscuro",
+  "category": "consumable",
+  "archetype": "crystal_monolith",
+  "model_file": "prop_531.glb",
+  "client_path": "game_client\\assets\\models\\prop_531.glb",
+  "vertex_count": 168,
+  "triangle_count": 84,
+  "base_color": [
+    0.459,
+    0.574,
+    0.771
+  ],
+  "prompt": "dark oriental fantasy icon of a glowing sigil with runes, game icon",
+  "status": "EXPORTED_GLB_READY"
+}

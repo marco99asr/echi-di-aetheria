@@ -1,0 +1,17 @@
+{
+  "asset_id": 1,
+  "asset_name": "Moneta Aether (Yang)",
+  "category": "currency",
+  "archetype": "quadruped_beast",
+  "model_file": "yang_pile.glb",
+  "client_path": "game_client\\assets\\models\\yang_pile.glb",
+  "vertex_count": 240,
+  "triangle_count": 120,
+  "base_color": [
+    0.897,
+    0.459,
+    0.65
+  ],
+  "prompt": "pile of glowing oriental bronze and gold coins engraved with arcane sun symbols, sparkling currency icon",
+  "status": "EXPORTED_GLB_READY"
+}

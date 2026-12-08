@@ -1,0 +1,17 @@
+{
+  "asset_id": 555,
+  "asset_name": "Manufatto di Aetheria (23.1)",
+  "category": "consumable",
+  "archetype": "relic_crystal",
+  "model_file": "prop_555.glb",
+  "client_path": "game_client\\assets\\models\\prop_555.glb",
+  "vertex_count": 72,
+  "triangle_count": 36,
+  "base_color": [
+    0.863,
+    0.686,
+    0.216
+  ],
+  "prompt": "mystical oriental fantasy relic icon, dark medieval style",
+  "status": "EXPORTED_GLB_READY"
+}

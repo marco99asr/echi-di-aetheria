@@ -1,0 +1,35 @@
+{
+  "name": "aetheria-server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "lint": "eslint \"packages/*/src/**/*.ts\" \"apps/*/src/**/*.ts\" \"tools/**/*.ts\"",
+    "format:check": "prettier --check \"packages/*/src/**/*.ts\" \"apps/*/src/**/*.ts\" \"tools/**/*.ts\"",
+    "export:godot": "tsx tools/export_godot.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "dev:gateway": "npm run dev --workspace=@aetheria/gateway",
+    "dev:zone": "npm run dev --workspace=@aetheria/zone",
+    "dev:services": "npm run dev --workspace=@aetheria/services",
+    "dev:all": "tsx tools/dev_all.ts"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.25.0",
+    "@types/node": "^22.15.0",
+    "@types/pg": "^8.11.14",
+    "@types/ws": "^8.18.1",
+    "eslint": "^9.25.0",
+    "prettier": "^3.5.3",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.30.1",
+    "vitest": "^3.1.2"
+  }
+}

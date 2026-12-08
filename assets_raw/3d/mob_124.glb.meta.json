@@ -1,0 +1,17 @@
+{
+  "asset_id": 124,
+  "asset_name": "Guardiano della Terra",
+  "category": "monster",
+  "archetype": "humanoid_warrior",
+  "model_file": "mob_124.glb",
+  "client_path": "game_client\\assets\\models\\mob_124.glb",
+  "vertex_count": 240,
+  "triangle_count": 120,
+  "base_color": [
+    0.794,
+    0.75,
+    0.538
+  ],
+  "prompt": "dark oriental fantasy creature, a hulking earth elemental with glowing runes on its body, wielding a massive stone club",
+  "status": "EXPORTED_GLB_READY"
+}

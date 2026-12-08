@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "controls": {
+    "primaryMovement": "CLICK_TO_MOVE",
+    "allowWasdMovement": false,
+    "allowArrowKeys": true,
+    "skillHotkeys": ["1", "2", "3", "4", "Q", "W", "E", "R"],
+    "quickbarHotkeys": ["F1", "F2", "F3", "F4"],
+    "cameraOrbitButton": "RIGHT_MOUSE"
+  },
+  "combat": {
+    "tickHz": 20,
+    "gcdSec": 0.8,
+    "inputQueueMs": 250,
+    "comboMultipliers": [1.0, 1.0, 1.15, 1.4],
+    "finisherKnockbackM": 3.4,
+    "finisherStaggerSec": 0.35,
+    "maxActiveAttackersPerPlayer": 4,
+    "pvpDamageMultiplier": 0.45,
+    "pvpHealMultiplier": 0.65
+  },
+  "progression": {
+    "maxLevel": 150,
+    "fastPhaseCap": 50,
+    "maxXpBonusMultiplier": 3.0,
+    "statPointsByTier": {
+      "lvl1to50": 3,
+      "lvl51to100": 2,
+      "lvl101to150": 1
+    }
+  },
+  "economy": {
+    "marketSaleTaxRate": 0.05,
+    "premiumTradeTaxRate": 0.03,
+    "lootOwnershipSec": 45,
+    "shopAllowsCombatStats": false
+  }
+}

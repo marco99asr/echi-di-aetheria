@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "classes": [
+    {
+      "id": "warrior",
+      "name": "Guerriero",
+      "armorClass": "heavy",
+      "weaponTypes": ["sword_1h", "greatsword_2h"],
+      "secondaryResource": "fury",
+      "baseStats": {
+        "vit": 12,
+        "intel": 5,
+        "str": 14,
+        "dex": 7,
+        "baseHp": 680,
+        "baseMp": 220
+      },
+      "specs": [
+        { "id": "warrior_body", "name": "Corpo", "role": "Melee Bruiser / Cleave" },
+        { "id": "warrior_mental", "name": "Mentale", "role": "Tank / Anti-Knockback" }
+      ],
+      "releasePhase": "launch"
+    },
+    {
+      "id": "ninja",
+      "name": "Assassino",
+      "armorClass": "medium",
+      "weaponTypes": ["daggers", "bow"],
+      "secondaryResource": "focus",
+      "baseStats": {
+        "vit": 9,
+        "intel": 6,
+        "str": 10,
+        "dex": 15,
+        "baseHp": 540,
+        "baseMp": 260
+      },
+      "specs": [
+        { "id": "ninja_blade", "name": "Lama d'Ombra", "role": "Burst Melee / Crit" },
+        { "id": "ninja_bow", "name": "Arco del Vento", "role": "Ranged DPS / Mobility" }
+      ],
+      "releasePhase": "launch"
+    },
+    {
+      "id": "sura",
+      "name": "Sura",
+      "armorClass": "medium",
+      "weaponTypes": ["runic_sword"],
+      "secondaryResource": "ether",
+      "baseStats": {
+        "vit": 10,
+        "intel": 14,
+        "str": 9,
+        "dex": 7,
+        "baseHp": 590,
+        "baseMp": 360
+      },
+      "specs": [
+        { "id": "sura_weaponry", "name": "Armi Magiche", "role": "PvE Farming / Drain" },
+        { "id": "sura_eclipse", "name": "Magia dell'Eclissi", "role": "Control / PvP Burst" }
+      ],
+      "releasePhase": "launch"
+    },
+    {
+      "id": "shaman",
+      "name": "Sciamano",
+      "armorClass": "light",
+      "weaponTypes": ["fan", "bell"],
+      "secondaryResource": "spirit",
+      "baseStats": {
+        "vit": 9,
+        "intel": 15,
+        "str": 6,
+        "dex": 8,
+        "baseHp": 520,
+        "baseMp": 420
+      },
+      "specs": [
+        { "id": "shaman_dragon", "name": "Fiamma del Drago", "role": "Buff / AoE Fire" },
+        { "id": "shaman_storm", "name": "Tempesta Curativa", "role": "Healer / Utility" }
+      ],
+      "releasePhase": "launch"
+    },
+    {
+      "id": "wind_lancer",
+      "name": "Lanciere del Vento",
+      "armorClass": "medium",
+      "weaponTypes": ["halberd", "spear"],
+      "secondaryResource": "gale",
+      "baseStats": {
+        "vit": 11,
+        "intel": 7,
+        "str": 13,
+        "dex": 11,
+        "baseHp": 620,
+        "baseMp": 260
+      },
+      "specs": [
+        { "id": "lancer_tempest", "name": "Tempesta", "role": "Mid-Range Cleave" },
+        { "id": "lancer_sentinel", "name": "Sentinella", "role": "Off-Tank / Zone Control" }
+      ],
+      "releasePhase": "expansion"
+    }
+  ]
+}

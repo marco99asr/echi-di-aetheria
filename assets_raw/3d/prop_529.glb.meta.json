@@ -1,0 +1,17 @@
+{
+  "asset_id": 529,
+  "asset_name": "Cristallo di Evocazione",
+  "category": "consumable",
+  "archetype": "relic_crystal",
+  "model_file": "prop_529.glb",
+  "client_path": "game_client\\assets\\models\\prop_529.glb",
+  "vertex_count": 72,
+  "triangle_count": 36,
+  "base_color": [
+    0.341,
+    0.812,
+    0.247
+  ],
+  "prompt": "dark oriental fantasy icon of a crystal with glowing runes, game icon",
+  "status": "EXPORTED_GLB_READY"
+}

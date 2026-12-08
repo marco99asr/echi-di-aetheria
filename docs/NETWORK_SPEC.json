@@ -1,0 +1,1291 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "protocol_version": "1.0.0",
+  "transport": "WebSocket JSON",
+  "tick_rate": 20,
+  "opcodes": {
+    "C2S_LOGIN": 1,
+    "S2C_LOGIN_RESPONSE": 2,
+    "C2S_MOVE": 3,
+    "S2C_ENTITY_MOVE": 4,
+    "C2S_SELECT_TARGET": 5,
+    "S2C_TARGET_SELECTED": 6,
+    "C2S_ATTACK": 7,
+    "S2C_COMBAT_ACTION": 8,
+    "S2C_ENTITY_SPAWN": 9,
+    "S2C_ENTITY_DESPAWN": 10,
+    "S2C_SPAWN_WAVE": 11,
+    "S2C_ITEM_DROP": 12,
+    "C2S_PICKUP_ITEM": 13,
+    "S2C_INVENTORY_UPDATE": 14,
+    "C2S_CHAT": 15,
+    "S2C_CHAT_BROADCAST": 16,
+    "S2C_PLAYER_STATS": 17,
+    "C2S_PING": 18,
+    "S2C_PONG": 19,
+    "C2S_USE_SKILL": 20,
+    "S2C_SKILL_CAST": 21,
+    "C2S_UPGRADE_ITEM": 22,
+    "S2C_UPGRADE_RESULT": 23,
+    "S2C_BUFF_UPDATE": 24,
+    "C2S_INSERT_STONE": 25,
+    "S2C_STONE_RESULT": 26,
+    "C2S_EQUIP_ITEM": 27,
+    "C2S_UNEQUIP_ITEM": 28,
+    "S2C_EQUIPMENT_UPDATE": 29,
+    "C2S_ENTER_DUNGEON": 30,
+    "S2C_DUNGEON_EVENT": 31,
+    "C2S_FEATURE_ACTION": 32,
+    "S2C_FEATURE_EVENT": 33,
+    "S2C_PLAYER_DEATH": 34,
+    "S2C_PLAYER_RESPAWN": 35,
+    "C2S_USE_ITEM": 36,
+    "C2S_SELL_ITEM": 37,
+    "S2C_SELL_RESULT": 38
+  },
+  "packets": {
+    "C2S_LOGIN": {
+      "opcode": 1,
+      "description": "Client requests authentication and enters the game world",
+      "fields": {
+        "username": "string",
+        "character_name": "string"
+      }
+    },
+    "S2C_LOGIN_RESPONSE": {
+      "opcode": 2,
+      "description": "Server acknowledges login and provides player initial state and world entities",
+      "fields": {
+        "success": "boolean",
+        "player_id": "integer",
+        "character_name": "string",
+        "spawn_position": {
+          "x": "float",
+          "y": "float",
+          "z": "float"
+        },
+        "stats": {
+          "level": "integer",
+          "hp": "integer",
+          "max_hp": "integer",
+          "mp": "integer",
+          "max_mp": "integer",
+          "exp": "integer",
+          "max_exp": "integer",
+          "yang": "integer"
+        },
+        "inventory": "array",
+        "error_message": "string (optional)"
+      }
+    },
+    "C2S_MOVE": {
+      "opcode": 3,
+      "description": "Client reports requested movement direction and current estimated position",
+      "fields": {
+        "x": "float",
+        "y": "float",
+        "z": "float",
+        "rotation_y": "float",
+        "is_moving": "boolean"
+      }
+    },
+    "S2C_ENTITY_MOVE": {
+      "opcode": 4,
+      "description": "Authoritative position broadcast for players and monsters",
+      "fields": {
+        "entity_id": "integer",
+        "entity_type": "string (player | mob | metin)",
+        "x": "float",
+        "y": "float",
+        "z": "float",
+        "rotation_y": "float",
+        "is_moving": "boolean"
+      }
+    },
+    "C2S_SELECT_TARGET": {
+      "opcode": 5,
+      "description": "Player selects a target via TAB or mouse click",
+      "fields": {
+        "target_entity_id": "integer"
+      }
+    },
+    "S2C_TARGET_SELECTED": {
+      "opcode": 6,
+      "description": "Server confirms target selection and sends current target status",
+      "fields": {
+        "target_entity_id": "integer",
+        "name": "string",
+        "level": "integer",
+        "current_hp": "integer",
+        "max_hp": "integer"
+      }
+    },
+    "C2S_ATTACK": {
+      "opcode": 7,
+      "description": "Player executes a normal attack combo swing targeting an entity",
+      "fields": {
+        "target_entity_id": "integer"
+      }
+    },
+    "S2C_COMBAT_ACTION": {
+      "opcode": 8,
+      "description": "Server broadcasts an attack resolution, damage dealt, critical status, and remaining HP",
+      "fields": {
+        "attacker_id": "integer",
+        "target_id": "integer",
+        "damage": "integer",
+        "is_critical": "boolean",
+        "is_pierce": "boolean",
+        "target_remaining_hp": "integer",
+        "is_dead": "boolean"
+      }
+    },
+    "S2C_ENTITY_SPAWN": {
+      "opcode": 9,
+      "description": "Server notifies clients that an entity (Player, Mob, or Metin) has spawned",
+      "fields": {
+        "entity_id": "integer",
+        "entity_type": "string (player | mob | metin)",
+        "template_id": "integer",
+        "name": "string",
+        "level": "integer",
+        "hp": "integer",
+        "max_hp": "integer",
+        "position": {
+          "x": "float",
+          "y": "float",
+          "z": "float"
+        },
+        "rotation_y": "float"
+      }
+    },
+    "S2C_ENTITY_DESPAWN": {
+      "opcode": 10,
+      "description": "Server notifies clients that an entity died or despawned",
+      "fields": {
+        "entity_id": "integer",
+        "reason": "string (death | logout | out_of_range)"
+      }
+    },
+    "S2C_SPAWN_WAVE": {
+      "opcode": 11,
+      "description": "Special notification when a Metin stone reaches an HP threshold (75%, 50%, 25%) and spawns a wave",
+      "fields": {
+        "metin_id": "integer",
+        "wave_index": "integer",
+        "mob_count": "integer",
+        "message": "string"
+      }
+    },
+    "S2C_ITEM_DROP": {
+      "opcode": 12,
+      "description": "Server spawns a ground loot drop item",
+      "fields": {
+        "drop_id": "integer",
+        "item_id": "integer",
+        "item_name": "string",
+        "count": "integer",
+        "position": {
+          "x": "float",
+          "y": "float",
+          "z": "float"
+        },
+        "owner_player_id": "integer",
+        "despawn_seconds": "float"
+      }
+    },
+    "C2S_PICKUP_ITEM": {
+      "opcode": 13,
+      "description": "Player attempts to pick up a ground item (Z key or click)",
+      "fields": {
+        "drop_id": "integer"
+      }
+    },
+    "S2C_INVENTORY_UPDATE": {
+      "opcode": 14,
+      "description": "Server updates player's inventory items or Yang count",
+      "fields": {
+        "slot_index": "integer",
+        "item_id": "integer",
+        "item_name": "string",
+        "count": "integer",
+        "yang": "integer"
+      }
+    },
+    "C2S_CHAT": {
+      "opcode": 15,
+      "description": "Player sends a chat message",
+      "fields": {
+        "channel": "string (global | local | whisper)",
+        "message": "string"
+      }
+    },
+    "S2C_CHAT_BROADCAST": {
+      "opcode": 16,
+      "description": "Server broadcasts chat message",
+      "fields": {
+        "sender_name": "string",
+        "channel": "string",
+        "message": "string"
+      }
+    },
+    "S2C_PLAYER_STATS": {
+      "opcode": 17,
+      "description": "Server syncs updated player stats (after exp gain, potion use, level up)",
+      "fields": {
+        "level": "integer",
+        "hp": "integer",
+        "max_hp": "integer",
+        "mp": "integer",
+        "max_mp": "integer",
+        "exp": "integer",
+        "max_exp": "integer",
+        "yang": "integer"
+      }
+    },
+    "C2S_USE_SKILL": {
+      "opcode": 20,
+      "description": "Player triggers an active skill from hotbar (1-4)",
+      "fields": {
+        "skill_id": "integer",
+        "target_entity_id": "integer"
+      }
+    },
+    "S2C_SKILL_CAST": {
+      "opcode": 21,
+      "description": "Server broadcasts skill animation, affected entities, and damage/buff effects",
+      "fields": {
+        "caster_id": "integer",
+        "skill_id": "integer",
+        "target_id": "integer",
+        "total_damage": "integer",
+        "affected_targets": "array",
+        "is_critical": "boolean"
+      }
+    },
+    "C2S_UPGRADE_ITEM": {
+      "opcode": 22,
+      "description": "Player requests Blacksmith upgrade (+0 to +9) for item in slot",
+      "fields": {
+        "slot_index": "integer",
+        "use_blessed_scroll": "boolean"
+      }
+    },
+    "S2C_UPGRADE_RESULT": {
+      "opcode": 23,
+      "description": "Server returns forging outcome (SUCCESS, FAILED_DOWNGRADE, FAILED_DESTROYED)",
+      "fields": {
+        "status": "string (SUCCESS | FAILED_DOWNGRADE | FAILED_DESTROYED)",
+        "slot_index": "integer",
+        "item_id": "integer",
+        "item_name": "string",
+        "new_level": "integer",
+        "remaining_yang": "integer"
+      }
+    },
+    "S2C_BUFF_UPDATE": {
+      "opcode": 24,
+      "description": "Server informs client of active buff timers (Aura of Sword, Strong Body)",
+      "fields": {
+        "buff_name": "string",
+        "duration_remaining": "float",
+        "bonus_stat": "string",
+        "bonus_amount": "integer"
+      }
+    },
+    "C2S_INSERT_STONE": {
+      "opcode": 25,
+      "description": "Client attempts to socket a Spirit Stone into a weapon or armor",
+      "fields": {
+        "slot_index": "integer",
+        "stone_slot_index": "integer",
+        "force_roll": "float (optional)"
+      }
+    },
+    "S2C_STONE_RESULT": {
+      "opcode": 26,
+      "description": "Server reports result of spirit stone socket attempt (SUCCESS, BROKEN)",
+      "fields": {
+        "success": "boolean",
+        "status": "string (SUCCESS | BROKEN)",
+        "socket_index": "integer",
+        "stone_name": "string",
+        "sockets": "array"
+      }
+    },
+    "C2S_EQUIP_ITEM": {
+      "opcode": 27,
+      "description": "Client requests equipping an item from inventory",
+      "fields": {
+        "slot_index": "integer"
+      }
+    },
+    "C2S_UNEQUIP_ITEM": {
+      "opcode": 28,
+      "description": "Client requests unequipping an item from gear slot back to inventory",
+      "fields": {
+        "slot_name": "string (weapon | armor | helmet | shield | shoes)"
+      }
+    },
+    "S2C_EQUIPMENT_UPDATE": {
+      "opcode": 29,
+      "description": "Server broadcasts updated gear and recalculated combat stats",
+      "fields": {
+        "action": "string (equip | unequip)",
+        "slot": "string",
+        "equipment": "object",
+        "stats": "object"
+      }
+    },
+    "C2S_ENTER_DUNGEON": {
+      "opcode": 30,
+      "description": "Player requests to enter an instanced dungeon (e.g. demon_tower)",
+      "fields": {
+        "dungeon_type": "string"
+      }
+    },
+    "S2C_DUNGEON_EVENT": {
+      "opcode": 31,
+      "description": "Server transmits dungeon floor progress, objectives, or completion events",
+      "fields": {
+        "event": "string (DUNGEON_ENTERED | FLOOR_ADVANCED | DUNGEON_COMPLETED)",
+        "instance_id": "integer",
+        "floor": "integer",
+        "floor_name": "string",
+        "objective": "string"
+      }
+    },
+    "C2S_FEATURE_ACTION": {
+      "opcode": 32,
+      "description": "Client invokes an action on a dynamically developed game feature module",
+      "fields": {
+        "feature_id": "string",
+        "action": "string",
+        "payload": "object"
+      }
+    },
+    "S2C_FEATURE_EVENT": {
+      "opcode": 33,
+      "description": "Server returns authoritative result of a feature module action",
+      "fields": {
+        "success": "boolean",
+        "feature_id": "string",
+        "status": "string",
+        "message": "string"
+      }
+    },
+    "S2C_PLAYER_DEATH": {
+      "opcode": 34,
+      "description": "Broadcast when a player reaches 0 HP; the avatar is frozen until respawn",
+      "fields": {
+        "entity_id": "integer",
+        "killer_id": "integer",
+        "killer_name": "string",
+        "respawn_in": "integer (seconds)"
+      }
+    },
+    "S2C_PLAYER_RESPAWN": {
+      "opcode": 35,
+      "description": "Broadcast when a dead player is revived in the Solaris safe plaza",
+      "fields": {
+        "entity_id": "integer",
+        "position": "object {x, y, z}",
+        "hp": "integer",
+        "max_hp": "integer"
+      }
+    },
+    "C2S_USE_ITEM": {
+      "opcode": 36,
+      "description": "Consumes a health or mana elixir from the inventory",
+      "fields": {
+        "item_id": "integer"
+      }
+    },
+    "C2S_SELL_ITEM": {
+      "opcode": 37,
+      "description": "Sells an inventory item to the Solaris merchant (requires proximity)",
+      "fields": {
+        "item_id": "integer",
+        "count": "integer (optional; defaults to whole stack for materials, 1 for equipment)"
+      }
+    },
+    "S2C_SELL_RESULT": {
+      "opcode": 38,
+      "description": "Authoritative result of a merchant sale",
+      "fields": {
+        "success": "boolean",
+        "item_id": "integer",
+        "item_name": "string",
+        "count_sold": "integer",
+        "unit_price": "integer",
+        "yang_gained": "integer",
+        "yang_total": "integer",
+        "remaining": "integer",
+        "reason": "string (on failure)"
+      }
+    }
+  },
+  "feature_protocols": {
+    "feature_7_1": {
+      "task_id": "7.1",
+      "title": "Evocazione Cavallo Principiante, Medio e Militare (+Velocità Movimento)",
+      "epic": "Epic 7: Sistema di Cavalcature & Combattimento a Cavallo",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "ACTION_7_1",
+      "request_fields": {
+        "slot_or_target": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "status": "string"
+      }
+    },
+    "feature_7_2": {
+      "task_id": "7.2",
+      "title": "Combattimento e Cleave da Sella con Portata Aumentata",
+      "epic": "Epic 7: Sistema di Cavalcature & Combattimento a Cavallo",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "EXECUTE_7_2",
+      "request_fields": {
+        "character_id": "integer",
+        "target_id": "integer",
+        "parameter": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "bonus_applied": "integer",
+        "message": "string"
+      }
+    },
+    "feature_9_1": {
+      "task_id": "9.1",
+      "title": "Sistema Party con Condivisione Esperienza e Barre Vita Alleati",
+      "epic": "Epic 9: Gruppi & Guerre tra Gilde",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "ACTION_9_1",
+      "request_fields": {
+        "slot_or_target": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "status": "string"
+      }
+    },
+    "feature_9_2": {
+      "task_id": "9.2",
+      "title": "Fondazione Gilde e Battaglie ad Arena",
+      "epic": "Epic 9: Gruppi & Guerre tra Gilde",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "ACTION_9_2",
+      "request_fields": {
+        "slot_or_target": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "status": "string"
+      }
+    },
+    "feature_10_1": {
+      "task_id": "10.1",
+      "title": "Negozio Privato a Banchetto (Fagotto) con Prezzi in Yang",
+      "epic": "Epic 10: Mercatini Privati & Commercio",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "ACTION_10_1",
+      "request_fields": {
+        "slot_or_target": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "status": "string"
+      }
+    },
+    "feature_10_2": {
+      "task_id": "10.2",
+      "title": "Scambio Diretto 1v1 tra Giocatori con Conferma a Due Fasi",
+      "epic": "Epic 10: Mercatini Privati & Commercio",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "ACTION_10_2",
+      "request_fields": {
+        "slot_or_target": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "status": "string"
+      }
+    },
+    "feature_11_1": {
+      "task_id": "11.1",
+      "title": "Implementazione del Sistema di Alchimia delle Pietre del Drago",
+      "epic": "Epic 11: Alchimia delle Pietre del Drago & Ruota Alchemica",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "ACTION_11_1",
+      "request_fields": {
+        "slot_or_target": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "status": "string"
+      }
+    },
+    "feature_11_2": {
+      "task_id": "11.2",
+      "title": "Aggiunta della Ruota Alchemica e delle sue funzionalità",
+      "epic": "Epic 11: Alchimia delle Pietre del Drago & Ruota Alchemica",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "EXECUTE_11_2",
+      "request_fields": {
+        "target_id": "integer",
+        "parameter": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "bonus_applied": "integer",
+        "message": "string"
+      }
+    },
+    "feature_11_3": {
+      "task_id": "11.3",
+      "title": "Aggiornamento delle Formule di Danno per includere l'effetto delle Pietre del Drago",
+      "epic": "Epic 11: Alchimia delle Pietre del Drago & Ruota Alchemica",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "ACTION_11_3",
+      "request_fields": {
+        "slot_or_target": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "status": "string"
+      }
+    },
+    "feature_12_1": {
+      "task_id": "12.1",
+      "title": "La Chiamata del Biologo: Incontra il Biologo Chaegirab nel villaggio di Atheria e inizia la tua ricerca botanica.",
+      "epic": "Epic 12: Missioni del Biologo Chaegirab & Ricerca Botanica",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "ACTION_12_1",
+      "request_fields": {
+        "slot_or_target": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "status": "string"
+      }
+    },
+    "feature_12_2": {
+      "task_id": "12.2",
+      "title": "Raccolta di Campioni:  Elimina i mostri indicati da Chaegirab per raccogliere i campioni botanici necessari (es. Fiore di Luna Oscura, Radice di Ghiaccio, Foglia di Fuoco). Ogni campione ha un tasso di drop specifico.",
+      "epic": "Epic 12: Missioni del Biologo Chaegirab & Ricerca Botanica",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "ACTION_12_2",
+      "request_fields": {
+        "slot_or_target": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "status": "string"
+      }
+    },
+    "feature_12_3": {
+      "task_id": "12.3",
+      "title": "La Ricerca Completata: Presenta i campioni raccolti al Biologo Chaegirab per ricevere ricompense permanenti alle statistiche base (Forza, Destrezza, Intelligenza, Vigore) in base al tipo di campione fornito.",
+      "epic": "Epic 12: Missioni del Biologo Chaegirab & Ricerca Botanica",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "EXECUTE_12_3",
+      "request_fields": {
+        "target_id": "integer",
+        "sample_types": [
+          {
+            "type": "string",
+            "description": "Tipo di campione raccolto (es. 'Radice_Argento', 'Fiore_Rosso')"
+          }
+        ]
+      },
+      "response_fields": {
+        "success": "boolean",
+        "bonus_applied": {
+          "strength": "integer",
+          "dexterity": "integer",
+          "intelligence": "integer",
+          "vigor": "integer"
+        },
+        "message": "string"
+      }
+    },
+    "feature_13_1": {
+      "task_id": "13.1",
+      "title": "Progettazione delle Catacombe dell'Aether Oscuro",
+      "epic": "Epic 13: Catacombe dell'Aether Oscuro & Boss Azrael",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "ACTION_13_1",
+      "request_fields": {
+        "slot_or_target": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "status": "string"
+      }
+    },
+    "feature_13_2": {
+      "task_id": "13.2",
+      "title": "Sviluppo del Boss Azrael e delle sue abilità",
+      "epic": "Epic 13: Catacombe dell'Aether Oscuro & Boss Azrael",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "ACTION_13_2",
+      "request_fields": {
+        "slot_or_target": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "status": "string"
+      }
+    },
+    "feature_13_3": {
+      "task_id": "13.3",
+      "title": "Integrazione del Totem della Tortura e meccaniche di Aether Oscuro",
+      "epic": "Epic 13: Catacombe dell'Aether Oscuro & Boss Azrael",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "ACTION_13_3",
+      "request_fields": {
+        "slot_or_target": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "status": "string"
+      }
+    },
+    "feature_14_1": {
+      "task_id": "14.1",
+      "title": "Implementazione del Sistema di Pesca",
+      "epic": "Epic 14: Sistema Pesca, Giacimenti Minerari & Raffinazione",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "ACTION_14_1",
+      "request_fields": {
+        "slot_or_target": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "status": "string"
+      }
+    },
+    "feature_14_2": {
+      "task_id": "14.2",
+      "title": "Creazione di Giacimenti Minerari e Modalità di Estrazione",
+      "epic": "Epic 14: Sistema Pesca, Giacimenti Minerari & Raffinazione",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "EXECUTE_14_2",
+      "request_fields": {
+        "target_id": "integer",
+        "parameter": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "bonus_applied": "integer",
+        "message": "string"
+      }
+    },
+    "feature_14_3": {
+      "task_id": "14.3",
+      "title": "Sviluppo del Sistema di Raffinazione e Materiali Rari",
+      "epic": "Epic 14: Sistema Pesca, Giacimenti Minerari & Raffinazione",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "ACTION_14_3",
+      "request_fields": {
+        "slot_or_target": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "status": "string"
+      }
+    },
+    "feature_15_1": {
+      "task_id": "15.1",
+      "title": "Sviluppo del sistema di evoluzione dei pet",
+      "epic": "Epic 15: Sistema Pet Evolutivi & Cavalcature Eroiche",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "EXECUTE_15_1",
+      "request_fields": {
+        "target_id": "integer",
+        "parameter": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "bonus_applied": "integer",
+        "message": "string"
+      }
+    },
+    "feature_15_2": {
+      "task_id": "15.2",
+      "title": "Definizione delle statistiche, abilità e design dei cuccioli di boss",
+      "epic": "Epic 15: Sistema Pet Evolutivi & Cavalcature Eroiche",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "EXECUTE_15_2",
+      "request_fields": {
+        "target_id": "integer",
+        "parameter": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "bonus_applied": "integer",
+        "message": "string"
+      }
+    },
+    "feature_15_3": {
+      "task_id": "15.3",
+      "title": "Integrazione dei cuccioli di boss nel sistema di combattimento e gestione del personaggio",
+      "epic": "Epic 15: Sistema Pet Evolutivi & Cavalcature Eroiche",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "EXECUTE_15_3",
+      "request_fields": {
+        "target_id": {
+          "type": "integer",
+          "description": "ID del personaggio che esegue l'azione"
+        },
+        "parameter": {
+          "type": "integer",
+          "description": "Parametro specifico per l'azione (es. tipo di cucciolo da integrare)"
+        }
+      },
+      "response_fields": {
+        "success": {
+          "type": "boolean",
+          "description": "Indica se l'azione è stata eseguita correttamente"
+        },
+        "bonus_applied": {
+          "type": "integer",
+          "description": "Bonus applicato al personaggio (es. statistiche modificate)"
+        },
+        "message": {
+          "type": "string",
+          "description": "Messaggio informativo sull'esito dell'azione"
+        }
+      }
+    },
+    "feature_15_4": {
+      "task_id": "15.4",
+      "title": "Sviluppo delle cavalcature eroiche e delle loro abilità speciali",
+      "epic": "Epic 15: Sistema Pet Evolutivi & Cavalcature Eroiche",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "ACTION_15_4",
+      "request_fields": {
+        "slot_or_target": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "status": "string"
+      }
+    },
+    "feature_15_5": {
+      "task_id": "15.5",
+      "title": "Implementazione di eventi e sfide per ottenere cuccioli di boss e cavalcature eroiche",
+      "epic": "Epic 15: Sistema Pet Evolutivi & Cavalcature Eroiche",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "ACTION_15_5",
+      "request_fields": {
+        "slot_or_target": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "status": "string"
+      }
+    },
+    "feature_15_6": {
+      "task_id": "15.6",
+      "title": "Bilanciamento dei cuccioli di boss e cavalcature eroiche per garantire un gameplay equilibrato",
+      "epic": "Epic 15: Sistema Pet Evolutivi & Cavalcature Eroiche",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "EXECUTE_15_6",
+      "request_fields": {
+        "target_id": "integer",
+        "parameter": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "bonus_applied": "integer",
+        "message": "string"
+      }
+    },
+    "feature_16_1": {
+      "task_id": "16.1",
+      "title": "Implementazione dei Santuari di Confine",
+      "epic": "Epic 16: Guerra dei Tre Regni & Assedio al Castello Imperiale",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "ENTER_SANCTUARY",
+      "request_fields": {
+        "character_id": "integer",
+        "sanctuary_id": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "sanctuary_name": "string",
+        "message": "string"
+      }
+    },
+    "feature_16_2": {
+      "task_id": "16.2",
+      "title": "Sviluppo del sistema di bonus regno",
+      "epic": "Epic 16: Guerra dei Tre Regni & Assedio al Castello Imperiale",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "ACTION_16_2",
+      "request_fields": {
+        "slot_or_target": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "status": "string"
+      }
+    },
+    "feature_16_3": {
+      "task_id": "16.3",
+      "title": "Creazione del meccanismo dell'Assedio al Castello Imperiale",
+      "epic": "Epic 16: Guerra dei Tre Regni & Assedio al Castello Imperiale",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "ACTION_16_3",
+      "request_fields": {
+        "slot_or_target": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "status": "string"
+      }
+    },
+    "feature_17_1": {
+      "task_id": "17.1",
+      "title": "Implementazione Sistema Stole del Maestro",
+      "epic": "Epic 17: Sistema Stole del Maestro, Talismani Elementali & Costumi",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "ACTION_17_1",
+      "request_fields": {
+        "slot_or_target": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "status": "string"
+      }
+    },
+    "feature_17_2": {
+      "task_id": "17.2",
+      "title": "Creazione Talismani Elementali",
+      "epic": "Epic 17: Sistema Stole del Maestro, Talismani Elementali & Costumi",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "ACTION_17_2",
+      "request_fields": {
+        "slot_or_target": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "status": "string"
+      }
+    },
+    "feature_17_3": {
+      "task_id": "17.3",
+      "title": "Aggiunta Costumi con Bonus Statistici e Estetici",
+      "epic": "Epic 17: Sistema Stole del Maestro, Talismani Elementali & Costumi",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "ACTION_17_3",
+      "request_fields": {
+        "slot_or_target": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "status": "string"
+      }
+    },
+    "feature_18_1": {
+      "task_id": "18.1",
+      "title": "Implementazione del Sistema delle 8 Dottrine",
+      "epic": "Epic 18: Risveglio delle 8 Dottrine & Abilità Sesto Senso (Lv. 90-120)",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "ACTION_18_1",
+      "request_fields": {
+        "slot_or_target": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "status": "string"
+      }
+    },
+    "feature_18_2": {
+      "task_id": "18.2",
+      "title": "Sviluppo delle Abilità Sesto Senso",
+      "epic": "Epic 18: Risveglio delle 8 Dottrine & Abilità Sesto Senso (Lv. 90-120)",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "ACTION_18_2",
+      "request_fields": {
+        "slot_or_target": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "status": "string"
+      }
+    },
+    "feature_18_3": {
+      "task_id": "18.3",
+      "title": "Aggiornamento del Sistema di Livelli (90-120)",
+      "epic": "Epic 18: Risveglio delle 8 Dottrine & Abilità Sesto Senso (Lv. 90-120)",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "EXECUTE_18_3",
+      "request_fields": {
+        "target_id": "integer",
+        "parameter": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "bonus_applied": "integer",
+        "message": "string"
+      }
+    },
+    "feature_19_1": {
+      "task_id": "19.1",
+      "title": "Sviluppo del sistema di Alchimia delle Pietre del Drago",
+      "epic": "Epic 19: Alchimia delle Pietre del Drago & Ruota Alchemica",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "ACTION_19_1",
+      "request_fields": {
+        "slot_or_target": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "status": "string"
+      }
+    },
+    "feature_19_2": {
+      "task_id": "19.2",
+      "title": "Implementazione della Ruota Alchemica e delle sue meccaniche",
+      "epic": "Epic 19: Alchimia delle Pietre del Drago & Ruota Alchemica",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "ACTION_19_2",
+      "request_fields": {
+        "slot_or_target": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "status": "string"
+      }
+    },
+    "feature_19_3": {
+      "task_id": "19.3",
+      "title": "Bilanciamento e aggiustamento dei bonus elementali passivi",
+      "epic": "Epic 19: Alchimia delle Pietre del Drago & Ruota Alchemica",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "ACTION_19_3",
+      "request_fields": {
+        "slot_or_target": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "status": "string"
+      }
+    },
+    "feature_20_1": {
+      "task_id": "20.1",
+      "title": "Il Chiamata del Biologo",
+      "epic": "Epic 20: Missioni del Biologo Chaegirab & Ricerca Botanica",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "ACTION_20_1",
+      "request_fields": {
+        "slot_or_target": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "status": "string"
+      }
+    },
+    "feature_20_2": {
+      "task_id": "20.2",
+      "title": "Campioni Rari",
+      "epic": "Epic 20: Missioni del Biologo Chaegirab & Ricerca Botanica",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "ACTION_20_2",
+      "request_fields": {
+        "slot_or_target": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "status": "string"
+      }
+    },
+    "feature_20_3": {
+      "task_id": "20.3",
+      "title": "La Ricerca Completata",
+      "epic": "Epic 20: Missioni del Biologo Chaegirab & Ricerca Botanica",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "EXECUTE_20_3",
+      "request_fields": {
+        "target_id": "integer",
+        "parameter": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "bonus_applied": "integer",
+        "message": "string"
+      }
+    },
+    "feature_21_1": {
+      "task_id": "21.1",
+      "title": "Sviluppo del dungeon Catacombe dell'Aether Oscuro (7 livelli)",
+      "epic": "Epic 21: Catacombe dell'Aether Oscuro & Boss Azrael",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "ENTER_CATACOMBE_21_1",
+      "request_fields": {
+        "character_id": "integer",
+        "level": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "level_data": {
+          "enemies": "array",
+          "boss_encounter": "boolean",
+          "rewards": "array"
+        },
+        "message": "string"
+      }
+    },
+    "feature_21_2": {
+      "task_id": "21.2",
+      "title": "Implementazione dei Totem della Tortura con effetti negativi diversi (es. riduzione ATK, Velocità, DEF)",
+      "epic": "Epic 21: Catacombe dell'Aether Oscuro & Boss Azrael",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "ACTION_21_2",
+      "request_fields": {
+        "slot_or_target": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "status": "string"
+      }
+    },
+    "feature_21_3": {
+      "task_id": "21.3",
+      "title": "Definizione e implementazione del boss Azrael, Signore della Morte, con abilità uniche e fasi di combattimento",
+      "epic": "Epic 21: Catacombe dell'Aether Oscuro & Boss Azrael",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "ACTION_21_3",
+      "request_fields": {
+        "slot_or_target": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "status": "string"
+      }
+    },
+    "feature_21_4": {
+      "task_id": "21.4",
+      "title": "Aggiunta di nuove ricompense leggendarie all'Epic 21 (armi, armature, accessori)",
+      "epic": "Epic 21: Catacombe dell'Aether Oscuro & Boss Azrael",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "ACTION_21_4",
+      "request_fields": {
+        "slot_or_target": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "status": "string"
+      }
+    },
+    "feature_21_5": {
+      "task_id": "21.5",
+      "title": "Creazione del titolo 'Cacciatore di Azrael' per i giocatori che sconfiggono Azrael in una determinata quantità di tempo",
+      "epic": "Epic 21: Catacombe dell'Aether Oscuro & Boss Azrael",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "ACTION_21_5",
+      "request_fields": {
+        "slot_or_target": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "status": "string"
+      }
+    },
+    "feature_22_1": {
+      "task_id": "22.1",
+      "title": "Implementazione del sistema di pesca",
+      "epic": "Epic 22: Sistema Pesca, Giacimenti Minerari & Raffinazione",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "EXECUTE_22_1",
+      "request_fields": {
+        "target_id": "integer",
+        "parameter": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "fish_caught": "string",
+        "bonus_applied": "integer",
+        "message": "string"
+      }
+    },
+    "feature_22_2": {
+      "task_id": "22.2",
+      "title": "Implementazione del sistema di estrazione mineraria",
+      "epic": "Epic 22: Sistema Pesca, Giacimenti Minerari & Raffinazione",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "ACTION_22_2",
+      "request_fields": {
+        "slot_or_target": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "status": "string"
+      }
+    },
+    "feature_22_3": {
+      "task_id": "22.3",
+      "title": "Implementazione del sistema di raffinamento",
+      "epic": "Epic 22: Sistema Pesca, Giacimenti Minerari & Raffinazione",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "ACTION_22_3",
+      "request_fields": {
+        "slot_or_target": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "status": "string"
+      }
+    },
+    "feature_23_1": {
+      "task_id": "23.1",
+      "title": "Implementazione del sistema di crescita dei cuccioli di boss",
+      "epic": "Epic 23: Sistema Pet Evolutivi & Cavalcature Eroiche",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "ACTION_23_1",
+      "request_fields": {
+        "slot_or_target": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "status": "string"
+      }
+    },
+    "feature_23_2": {
+      "task_id": "23.2",
+      "title": "Definizione delle abilità passive dei cuccioli di boss per ogni tipo di boss",
+      "epic": "Epic 23: Sistema Pet Evolutivi & Cavalcature Eroiche",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "ACTION_23_2",
+      "request_fields": {
+        "slot_or_target": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "status": "string"
+      }
+    },
+    "feature_23_3": {
+      "task_id": "23.3",
+      "title": "Creazione di nuovi dungeon e eventi per ottenere cuccioli di boss",
+      "epic": "Epic 23: Sistema Pet Evolutivi & Cavalcature Eroiche",
+      "opcode_request": 32,
+      "opcode_response": 33,
+      "action": "ACTION_23_3",
+      "request_fields": {
+        "slot_or_target": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "status": "string"
+      }
+    },
+    "feature_23_4": {
+      "task_id": "23.4",
+      "title": "Implementazione del sistema di fusione per ottenere le Cavalcature Eroiche",
+      "epic": "Epic 23: Sistema Pet Evolutivi & Cavalcature Eroiche",
+      "kind": "mob_pack",
+      "opcode_request": 40,
+      "opcode_response": 41,
+      "action": "EXECUTE_23_4",
+      "gameplay_hook": "Azione autoritativa collegata al loop core",
+      "request_fields": {
+        "target_id": "integer",
+        "amount": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "message": "string"
+      }
+    },
+    "feature_23_5": {
+      "task_id": "23.5",
+      "title": "Definizione delle abilità speciali delle Cavalcature Eroiche",
+      "epic": "Epic 23: Sistema Pet Evolutivi & Cavalcature Eroiche",
+      "kind": "mob_pack",
+      "opcode_request": 42,
+      "opcode_response": 43,
+      "action": "EXECUTE_23_5",
+      "gameplay_hook": "Azione autoritativa collegata al loop core",
+      "request_fields": {
+        "target_id": "integer",
+        "amount": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "message": "string"
+      }
+    },
+    "feature_23_6": {
+      "task_id": "23.6",
+      "title": "Bilanciamento dei bonus statistici di cuccioli di boss e Cavalcature Eroiche",
+      "epic": "Epic 23: Sistema Pet Evolutivi & Cavalcature Eroiche",
+      "kind": "boss_encounter",
+      "opcode_request": 44,
+      "opcode_response": 45,
+      "action": "EXECUTE_23_6",
+      "gameplay_hook": "Azione autoritativa collegata al loop core",
+      "request_fields": {
+        "target_id": "integer",
+        "amount": "integer"
+      },
+      "response_fields": {
+        "success": "boolean",
+        "message": "string"
+      }
+    }
+  }
+}

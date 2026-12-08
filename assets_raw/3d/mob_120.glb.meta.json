@@ -1,0 +1,17 @@
+{
+  "asset_id": 120,
+  "asset_name": "Guardia dell'Aether Oscuro",
+  "category": "monster",
+  "archetype": "humanoid_warrior",
+  "model_file": "mob_120.glb",
+  "client_path": "game_client\\assets\\models\\mob_120.glb",
+  "vertex_count": 240,
+  "triangle_count": 120,
+  "base_color": [
+    0.241,
+    0.206,
+    0.759
+  ],
+  "prompt": "dark oriental fantasy creature with glowing purple eyes, wielding a dark energy blade, wearing dark armor infused with Aether Oscuro",
+  "status": "EXPORTED_GLB_READY"
+}

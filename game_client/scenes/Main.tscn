@@ -1,0 +1,16 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/GameManager.gd" id="1_gm"]
+[ext_resource type="Script" path="res://scripts/NetworkManager.gd" id="2_net"]
+[ext_resource type="PackedScene" path="res://scenes/World.tscn" id="3_world"]
+[ext_resource type="PackedScene" path="res://scenes/UI/HUD.tscn" id="4_hud"]
+
+[node name="Main" type="Node"]
+script = ExtResource("1_gm")
+
+[node name="NetworkManager" type="Node" parent="."]
+script = ExtResource("2_net")
+
+[node name="World" parent="." instance=ExtResource("3_world")]
+
+[node name="HUD" parent="." instance=ExtResource("4_hud")]

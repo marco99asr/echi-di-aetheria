@@ -1,0 +1,17 @@
+{
+  "asset_id": 145,
+  "asset_name": "Guardiano del Fiore Lunare",
+  "category": "monster",
+  "archetype": "humanoid_warrior",
+  "model_file": "mob_145.glb",
+  "client_path": "game_client\\assets\\models\\mob_145.glb",
+  "vertex_count": 240,
+  "triangle_count": 120,
+  "base_color": [
+    0.471,
+    0.706,
+    1.0
+  ],
+  "prompt": "dark oriental fantasy creature with glowing lunar markings, wielding a staff of moonlight, ethereal aura surrounding it",
+  "status": "EXPORTED_GLB_READY"
+}

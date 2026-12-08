@@ -1,0 +1,17 @@
+{
+  "asset_id": 560,
+  "asset_name": "Frammento di bonus statistici di cuccioli di boss e Cavalcat",
+  "category": "weapon",
+  "archetype": "weapon_blade",
+  "model_file": "prop_560.glb",
+  "client_path": "game_client\\assets\\models\\prop_560.glb",
+  "vertex_count": 120,
+  "triangle_count": 60,
+  "base_color": [
+    0.863,
+    0.686,
+    0.216
+  ],
+  "prompt": "dark oriental fantasy icon of a relic named bonus statistici di cuccioli di boss e Cavalcatu, glowing runes, game icon",
+  "status": "EXPORTED_GLB_READY"
+}

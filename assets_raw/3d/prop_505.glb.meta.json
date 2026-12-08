@@ -1,0 +1,17 @@
+{
+  "asset_id": 505,
+  "asset_name": "Reliquia Astrale (7.1)",
+  "category": "consumable",
+  "archetype": "relic_crystal",
+  "model_file": "prop_505.glb",
+  "client_path": "game_client\\assets\\models\\prop_505.glb",
+  "vertex_count": 72,
+  "triangle_count": 36,
+  "base_color": [
+    0.497,
+    0.262,
+    0.832
+  ],
+  "prompt": "dark oriental fantasy magical artifact glowing with aether runes, game icon",
+  "status": "EXPORTED_GLB_READY"
+}

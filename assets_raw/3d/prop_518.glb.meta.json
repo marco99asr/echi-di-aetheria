@@ -1,0 +1,17 @@
+{
+  "asset_id": 518,
+  "asset_name": "Elixir di Chaegirab",
+  "category": "consumable",
+  "archetype": "relic_crystal",
+  "model_file": "prop_518.glb",
+  "client_path": "game_client\\assets\\models\\prop_518.glb",
+  "vertex_count": 72,
+  "triangle_count": 36,
+  "base_color": [
+    0.715,
+    0.626,
+    0.95
+  ],
+  "prompt": "dark oriental fantasy icon of a vial filled with glowing green liquid, surrounded by runes and botanical illustrations",
+  "status": "EXPORTED_GLB_READY"
+}

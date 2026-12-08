@@ -1,0 +1,17 @@
+{
+  "asset_id": 522,
+  "asset_name": "Linea del Drago Celeste",
+  "category": "consumable",
+  "archetype": "relic_crystal",
+  "model_file": "prop_522.glb",
+  "client_path": "game_client\\assets\\models\\prop_522.glb",
+  "vertex_count": 72,
+  "triangle_count": 36,
+  "base_color": [
+    0.488,
+    0.274,
+    0.506
+  ],
+  "prompt": "dark oriental fantasy icon of a fishing rod with glowing runes, game icon",
+  "status": "EXPORTED_GLB_READY"
+}

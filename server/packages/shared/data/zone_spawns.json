@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "spawns": [
+    { "id": "sp_sol_north_boars", "zoneId": "village_solaris_1", "mobDefId": "thorn_boar", "x": -20, "z": -45, "count": 5, "spreadMeters": 6 },
+    { "id": "sp_sol_east_bandits", "zoneId": "village_solaris_1", "mobDefId": "bandit_recruit", "x": 45, "z": -8, "count": 4, "spreadMeters": 5 },
+    { "id": "sp_sol_south_wolves", "zoneId": "village_solaris_1", "mobDefId": "hungry_wolf", "x": -15, "z": 50, "count": 3, "spreadMeters": 7 },
+    { "id": "sp_sol_west_dogs", "zoneId": "village_solaris_1", "mobDefId": "wild_dog", "x": -50, "z": 12, "count": 4, "spreadMeters": 5 },
+    { "id": "sp_sol_stag_field", "zoneId": "village_solaris_1", "mobDefId": "corrupted_stag", "x": 30, "z": 55, "count": 2, "spreadMeters": 8 },
+
+    { "id": "sp_khar_steppe_kestrels", "zoneId": "village_kharun_1", "mobDefId": "steppe_kestrel", "x": -25, "z": -42, "count": 5, "spreadMeters": 6 },
+    { "id": "sp_khar_bandits", "zoneId": "village_kharun_1", "mobDefId": "bandit_recruit", "x": 42, "z": -15, "count": 4, "spreadMeters": 5 },
+    { "id": "sp_khar_boars", "zoneId": "village_kharun_1", "mobDefId": "thorn_boar", "x": 18, "z": 48, "count": 4, "spreadMeters": 6 },
+    { "id": "sp_khar_wolves", "zoneId": "village_kharun_1", "mobDefId": "hungry_wolf", "x": -48, "z": 20, "count": 3, "spreadMeters": 7 },
+
+    { "id": "sp_lun_lake_wisps", "zoneId": "village_lunaris_1", "mobDefId": "lake_wisp", "x": -18, "z": -48, "count": 5, "spreadMeters": 5 },
+    { "id": "sp_lun_shore_dogs", "zoneId": "village_lunaris_1", "mobDefId": "wild_dog", "x": 44, "z": 10, "count": 4, "spreadMeters": 5 },
+    { "id": "sp_lun_bandits", "zoneId": "village_lunaris_1", "mobDefId": "bandit_recruit", "x": -40, "z": 25, "count": 4, "spreadMeters": 5 },
+    { "id": "sp_lun_boars", "zoneId": "village_lunaris_1", "mobDefId": "thorn_boar", "x": 15, "z": 52, "count": 3, "spreadMeters": 6 },
+    { "id": "sp_lun_stags", "zoneId": "village_lunaris_1", "mobDefId": "corrupted_stag", "x": 35, "z": -40, "count": 2, "spreadMeters": 8 },
+    { "id": "sp_sol_monolith_sorrow", "zoneId": "village_solaris_1", "mobDefId": "metin_sorrow", "x": 38, "z": -30, "count": 1, "spreadMeters": 0 },
+    { "id": "sp_sol_monolith_battle", "zoneId": "village_solaris_1", "mobDefId": "metin_battle", "x": 46, "z": 28, "count": 1, "spreadMeters": 0 },
+    { "id": "sp_khar_monolith_sorrow", "zoneId": "village_kharun_1", "mobDefId": "metin_sorrow", "x": 34, "z": -34, "count": 1, "spreadMeters": 0 },
+    { "id": "sp_lun_monolith_sorrow", "zoneId": "village_lunaris_1", "mobDefId": "metin_sorrow", "x": 30, "z": -40, "count": 1, "spreadMeters": 0 },
+
+    { "id": "sp_valley_orcs", "zoneId": "valley_serpents", "mobDefId": "orc_raider", "x": -40, "z": 90, "count": 5, "spreadMeters": 7 },
+    { "id": "sp_valley_boars", "zoneId": "valley_serpents", "mobDefId": "alpha_boar", "x": 30, "z": 60, "count": 4, "spreadMeters": 6 },
+    { "id": "sp_valley_wolves", "zoneId": "valley_serpents", "mobDefId": "hungry_wolf", "x": 70, "z": 100, "count": 4, "spreadMeters": 6 },
+    { "id": "sp_valley_stags", "zoneId": "valley_serpents", "mobDefId": "corrupted_stag", "x": -80, "z": 40, "count": 3, "spreadMeters": 8 },
+    { "id": "sp_valley_monolith", "zoneId": "valley_serpents", "mobDefId": "metin_battle", "x": -90, "z": 10, "count": 1, "spreadMeters": 0 },
+
+    { "id": "sp_desert_orcs", "zoneId": "desert_redsand", "mobDefId": "orc_raider", "x": -60, "z": 120, "count": 5, "spreadMeters": 7 },
+    { "id": "sp_desert_boars", "zoneId": "desert_redsand", "mobDefId": "alpha_boar", "x": 50, "z": 90, "count": 4, "spreadMeters": 7 },
+    { "id": "sp_desert_hounds", "zoneId": "desert_redsand", "mobDefId": "shadow_hound", "x": 90, "z": 140, "count": 3, "spreadMeters": 8 },
+    { "id": "sp_desert_monolith", "zoneId": "desert_redsand", "mobDefId": "metin_battle", "x": -120, "z": -20, "count": 1, "spreadMeters": 0 },
+
+    { "id": "sp_rift_hounds", "zoneId": "rift_corridor", "mobDefId": "shadow_hound", "x": -60, "z": 200, "count": 4, "spreadMeters": 7 },
+    { "id": "sp_rift_wolves", "zoneId": "rift_corridor", "mobDefId": "ember_wolf", "x": 60, "z": 200, "count": 4, "spreadMeters": 7 },
+    { "id": "sp_rift_orcs", "zoneId": "rift_corridor", "mobDefId": "orc_raider", "x": 0, "z": 160, "count": 5, "spreadMeters": 8 },
+    { "id": "sp_rift_monolith", "zoneId": "rift_corridor", "mobDefId": "metin_battle", "x": 0, "z": 0, "count": 1, "spreadMeters": 0 }
+  ]
+}

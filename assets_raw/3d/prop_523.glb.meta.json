@@ -1,0 +1,17 @@
+{
+  "asset_id": 523,
+  "asset_name": "Cristallo di Geomanzia",
+  "category": "consumable",
+  "archetype": "relic_crystal",
+  "model_file": "prop_523.glb",
+  "client_path": "game_client\\assets\\models\\prop_523.glb",
+  "vertex_count": 72,
+  "triangle_count": 36,
+  "base_color": [
+    0.582,
+    0.744,
+    0.8
+  ],
+  "prompt": "dark oriental fantasy icon of a glowing crystal, runes swirling around it, game icon",
+  "status": "EXPORTED_GLB_READY"
+}

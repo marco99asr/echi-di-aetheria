@@ -1,0 +1,1741 @@
+{
+  "assets": [
+    {
+      "task_id": "7.1",
+      "item_id": 506,
+      "item_name": "Reliquia Astrale (7.1)",
+      "icon_file": "icon_506.png",
+      "mob_id": 107,
+      "mob_name": "Guardiano Astrale (7.1)",
+      "mob_model": "mob_107.glb",
+      "art_direction_notes": "## Echi di Aetheria: Technical Art Assets\n\nEcco i prompt e gli script per le richieste specifiche:\n\n**1. Icona 2D: Reliquia Astrale (7.1)**\n\n**ComfyUI Prompt:**\n\n```\nUn reliquia astrale, 7.1,  icon design, stile fantasy orientale scuro, dettagli intricati, linee sottili, colori caldi e viola, sfondo nero, effetto sfocato, 2D, icon.\n```\n\n**2. Modell",
+      "generated_at": "2026-11-16 15:14:56"
+    },
+    {
+      "task_id": "7.1",
+      "item_id": 507,
+      "item_name": "Manufatto di Aetheria (7.1)",
+      "icon_file": "icon_507.png",
+      "mob_id": 108,
+      "mob_name": "Sentinella dell'Aether (7.1)",
+      "mob_model": "mob_108.glb",
+      "art_direction_notes": "## Echi di Aetheria: Technical Art Assets\n\n**1. Icone 2D (ComfyUI / SDXL / Flux):**\n\n**Manufatto di Aetheria (7.1)**\n\n* **Prompt:**  Un manufatto magico di Aetheria, intricato e dettagliato, con elementi geometrici e runici. Metallo scuro, gemme luminescenti, fumo sottile e sfumature di energia magica. Stile iconico, medievale orientale, fantasy os",
+      "generated_at": "2026-11-16 15:19:20"
+    },
+    {
+      "task_id": "7.2",
+      "item_id": 508,
+      "item_name": "Rete del Drago Celeste",
+      "icon_file": "icon_508.png",
+      "mob_id": 109,
+      "mob_name": "Guardiano del Vuoto",
+      "mob_model": "mob_109.glb",
+      "art_direction_notes": "## Echi di Aetheria: Technical Art Assets\n\n**1. ComfyUI (2D Icon) - Rete del Drago Celeste:**\n\n```\n/imagine\nUn'icona 2D di una rete intricata, stilizzata come una rete di drago celeste.\nStile: Dark Oriental Medieval Fantasy, dettagli intricati, colori vibranti, linee sottili.\nElementi: \n* Intrecci di linee dorate e blu scuro che ricordano le squame",
+      "generated_at": "2026-11-16 15:35:34"
+    },
+    {
+      "task_id": "9.1",
+      "item_id": 509,
+      "item_name": "Manufatto di Aetheria (9.1)",
+      "icon_file": "icon_509.png",
+      "mob_id": 110,
+      "mob_name": "Sentinella dell'Aether (9.1)",
+      "mob_model": "mob_110.glb",
+      "art_direction_notes": "## Echi di Aetheria: Technical Art Assets\n\n**1. Prompt ComfyUI (2D Icon) - Manufatto di Aetheria (9.1)**\n\n**Prompt:**\n\nAetherium artifact, intricate design, glowing runes, dark oriental aesthetic, medieval fantasy, detailed, sharp, colorful, icon style, flat design, 256x256 pixels\n\n**Additional Notes:**\n\n* Consider adding specific details about the",
+      "generated_at": "2026-11-16 15:37:12"
+    },
+    {
+      "task_id": "9.2",
+      "item_id": 510,
+      "item_name": "Manufatto di Aetheria (9.2)",
+      "icon_file": "icon_510.png",
+      "mob_id": 111,
+      "mob_name": "Sentinella dell'Aether (9.2)",
+      "mob_model": "mob_111.glb",
+      "art_direction_notes": "## Echi di Aetheria: Technical Art Assets\n\nEcco i prompt e le istruzioni per le icone 2D e i modelli 3D richiesti:\n\n**1. Manufatto di Aetheria (9.2) - Icona 2D (ComfyUI)**\n\n**Prompt:**\n\n* **Base:** \"Icona fantasy, stile orientale medievale, dettagli intricati, colori scuri e metallici, luce soffusa, sfondo nero\"\n* **Dettagli:** \"Un manufatto di met",
+      "generated_at": "2026-11-16 15:38:41"
+    },
+    {
+      "task_id": "10.1",
+      "item_id": 511,
+      "item_name": "Fagotto del Banchetto",
+      "icon_file": "icon_511.png",
+      "mob_id": 112,
+      "mob_name": "Mercante del Banchetto",
+      "mob_model": "mob_112.glb",
+      "art_direction_notes": "## Echi di Aetheria: Prompt Tecnici\n\n**1. ComfyUI / SDXL / Flux (2D Icone)**\n\n**Fagotto del Banchetto:**\n\n* **Prompt:**  \"Un fagotto intarsiato di legno scuro, con motivi dorati e rossi, legato con una corda di juta. Dettagli intricati, stile fantasy orientale medievale, iconico, 2D, alta definizione.\"\n* **Varianti:**\n    * Aggiungere \"illuminazion",
+      "generated_at": "2026-11-16 15:40:07"
+    },
+    {
+      "task_id": "10.2",
+      "item_id": 512,
+      "item_name": "Sigillo del Duellante",
+      "icon_file": "icon_512.png",
+      "mob_id": 113,
+      "mob_name": "Spectro del Mercatino",
+      "mob_model": "mob_113.glb",
+      "art_direction_notes": "## Echi di Aetheria: Technical Art Assets\n\n**1. Icone 2D (ComfyUI / SDXL / Flux):**\n\n**Sigillo del Duellante:**\n\n* **Prompt:** \"Sigillo argenteo, inciso con un drago stilizzato in lotta contro un falco, sfondo di pietra nera, dettagli intricati, stile fantasy medievale orientale, colori scuri e luminosi, alta definizione.\"\n* **Varianti:**\n    * \"Si",
+      "generated_at": "2026-11-16 15:41:27"
+    },
+    {
+      "task_id": "11.1",
+      "item_id": 513,
+      "item_name": "Rosetta Alchemica del Drago",
+      "icon_file": "icon_513.png",
+      "mob_id": 114,
+      "mob_name": "Custode del Drago Alchemico",
+      "mob_model": "mob_114.glb",
+      "art_direction_notes": "## Echi di Aetheria: Technical Art Assets\n\nEcco i prompt e le indicazioni per le icone 2D e i modelli 3D richiesti:\n\n**1. Icone 2D (ComfyUI / SDXL / Flux)**\n\n* **Rosetta Alchemica del Drago:**\n\n```\n**Prompt:**  Rosetta intricata, stile orientale medievale, metallo dorato, gemme rosse e verdi, drago in miniatura incastonato, fumo incandescente, sfon",
+      "generated_at": "2026-11-16 15:43:12"
+    },
+    {
+      "task_id": "11.2",
+      "item_id": 514,
+      "item_name": "Ruota Alchimica del Drago",
+      "icon_file": "icon_514.png",
+      "mob_id": 115,
+      "mob_name": "Guardiano del Fuoco Alchemico",
+      "mob_model": "mob_115.glb",
+      "art_direction_notes": "## Echi di Aetheria: Technical Art Assets\n\nEcco i prompt e le indicazioni per le richieste:\n\n**1. Icona 2D: Ruota Alchimica del Drago (ComfyUI)**\n\n**Prompt:**\n\n```\nUn'icona 2D di una Ruota Alchimica del Drago, stile Dark Oriental Medieval Fantasy. \nDettagli intricati, motivi geometrici, drago stilizzato in metallo dorato, ruote dentate in pietra ne",
+      "generated_at": "2026-11-16 15:44:35"
+    },
+    {
+      "task_id": "11.3",
+      "item_id": 515,
+      "item_name": "Cristallo di Alchimia Drago",
+      "icon_file": "icon_515.png",
+      "mob_id": 116,
+      "mob_name": "Guardiano Alchemico del Drago",
+      "mob_model": "mob_116.glb",
+      "art_direction_notes": "## Echi di Aetheria: Technical Art Assets\n\n**1. Icone 2D (ComfyUI / SDXL / Flux)**\n\n**Cristallo di Alchimia Drago:**\n\n* **Prompt ComfyUI:**  \"Cristallo alchemico, drago, gemma rossa, incandescente, dettagli intricati, stile fantasy orientale, color palette scuro e vibrante, icon design, 2D, alta definizione\"\n\n**2. Mesh 3D (Hunyuan3D / Trellis)**\n\n*",
+      "generated_at": "2026-11-16 15:45:57"
+    },
+    {
+      "task_id": "12.1",
+      "item_id": 516,
+      "item_name": "Forbici di Argento",
+      "icon_file": "icon_516.png",
+      "mob_id": 117,
+      "mob_name": "Fior di Atheria",
+      "mob_model": "mob_117.glb",
+      "art_direction_notes": "## Echi di Aetheria: Technical Art Assets\n\n**1. Icone 2D (ComfyUI / SDXL / Flux)**\n\n**Prompt per \"Forbici di Argento\":**\n\n* **Base:** \"Forbici in stile dark fantasy, argento, dettagli intricati, incisioni floreali, luce soffusa, sfondo nero\"\n* **Varianti:**\n    * \"Forbici di Argento, vista laterale, impugnatura in legno scuro, effetto di luce rifle",
+      "generated_at": "2026-11-16 15:47:38"
+    },
+    {
+      "task_id": "12.2",
+      "item_id": 517,
+      "item_name": "Cofanetto di Erbe Sacre",
+      "icon_file": "icon_517.png",
+      "mob_id": 118,
+      "mob_name": "Spettro di Ghiaccio",
+      "mob_model": "mob_118.glb",
+      "art_direction_notes": "## Echi di Aetheria: Technical Art Assets\n\nEcco i prompt e le istruzioni per i due asset richiesti:\n\n**1. Cofanetto di Erbe Sacre (2D Icon - ComfyUI)**\n\n**Prompt:**\n\n```\nUn cofanetto di legno intarsiato con motivi floreali dorati, aperto per mostrare un'ampia varietà di erbe aromatiche e fiori luminescenti. Stile dark oriental medieval fantasy, det",
+      "generated_at": "2026-11-16 15:49:01"
+    },
+    {
+      "task_id": "12.3",
+      "item_id": 518,
+      "item_name": "Elixir di Chaegirab",
+      "icon_file": "icon_518.png",
+      "mob_id": 119,
+      "mob_name": "Guardia del Giardino Botanico",
+      "mob_model": "mob_119.glb",
+      "art_direction_notes": "## Echi di Aetheria: Technical Art Assets\n\nEcco i prompt per le icone 2D e i modelli 3D, seguendo lo stile \"Dark Oriental Medieval Fantasy\" definito in `docs/STYLE_BIBLE.json`:\n\n**ComfyUI (2D Icon)**\n\n**Elixir di Chaegirab:**\n\n```\nAn ornate vial filled with glowing, emerald green liquid, swirling with ethereal particles.  Intricate silver filigree",
+      "generated_at": "2026-11-16 15:50:18"
+    },
+    {
+      "task_id": "13.1",
+      "item_id": 519,
+      "item_name": "Runa dell'Aether Oscuro",
+      "icon_file": "icon_519.png",
+      "mob_id": 120,
+      "mob_name": "Guardia dell'Aether Oscuro",
+      "mob_model": "mob_120.glb",
+      "art_direction_notes": "## Echi di Aetheria: Technical Art Assets\n\n**1. Icone 2D (ComfyUI / SDXL / Flux)**\n\n**Runa dell'Aether Oscuro:**\n\n* **Prompt ComfyUI:**  \n    \"Runa incantata, stile fantasy orientale, design intricato, linee nere su sfondo blu scuro, dettagli luminosi, effetto di energia oscura, stile iconico, 2D, alta definizione\"\n* **Prompt SDXL / Flux:**\n    \"Ru",
+      "generated_at": "2026-11-16 15:52:01"
+    },
+    {
+      "task_id": "13.2",
+      "item_id": 520,
+      "item_name": "Manufatto di Aetheria (13.2)",
+      "icon_file": "icon_520.png",
+      "mob_id": 121,
+      "mob_name": "Sentinella dell'Aether (13.2)",
+      "mob_model": "mob_121.glb",
+      "art_direction_notes": "## Echi di Aetheria: Technical Art Assets\n\nEcco i prompt e le istruzioni per le icone 2D e le mesh 3D richieste, in linea con lo stile \"Dark Oriental Medieval Fantasy\" definito in `docs/STYLE_BIBLE.json`:\n\n**1. Icone 2D (ComfyUI / SDXL / Flux)**\n\n**Manufatto di Aetheria (13.2)**\n\n* **Prompt:**  \"Icona di un manufatto magico, stile dark fantasy orie",
+      "generated_at": "2026-11-16 15:53:28"
+    },
+    {
+      "task_id": "13.3",
+      "item_id": 521,
+      "item_name": "Corazza dell'Anima Eterna",
+      "icon_file": "icon_521.png",
+      "mob_id": 122,
+      "mob_name": "Guardia dell'Aether Oscuro",
+      "mob_model": "mob_122.glb",
+      "art_direction_notes": "## Echi di Aetheria: Technical Art Assets\n\nEcco i prompt e le istruzioni per le icone 2D e i modelli 3D richiesti:\n\n**1. Icona 2D: Corazza dell'Anima Eterna (ComfyUI)**\n\n```\nAetherian armor, intricate, ornate, dark metal, glowing runes, ethereal light, stylized icon, 2D, fantasy art, detailed, sharp lines, vibrant colors, dark oriental aesthetic.\n`",
+      "generated_at": "2026-11-16 15:54:54"
+    },
+    {
+      "task_id": "14.1",
+      "item_id": 522,
+      "item_name": "Linea del Drago Celeste",
+      "icon_file": "icon_522.png",
+      "mob_id": 123,
+      "mob_name": "Guardiano delle Acque Profonde",
+      "mob_model": "mob_123.glb",
+      "art_direction_notes": "## Echi di Aetheria: Prompt Generati\n\n**1. Icone 2D (ComfyUI / SDXL / Flux)**\n\n**Linea del Drago Celeste:**\n\n* **Prompt:** \"Icona di un drago celeste in stile orientale medievale fantasy, linea sottile, dettagli intricati, colori caldi e luminosi, sfondo nero, effetto di fumo leggero.\"\n* **Varianti:**\n    * \"Linea del Drago Celeste, stile ukiyo-e,",
+      "generated_at": "2026-11-16 15:56:43"
+    },
+    {
+      "task_id": "14.2",
+      "item_id": 523,
+      "item_name": "Cristallo di Geomanzia",
+      "icon_file": "icon_523.png",
+      "mob_id": 124,
+      "mob_name": "Guardiano della Terra",
+      "mob_model": "mob_124.glb",
+      "art_direction_notes": "## Echi di Aetheria: Technical Art Assets\n\n**1. ComfyUI (2D Icon) - Cristallo di Geomanzia**\n\n```\nA glowing crystal, intricate carvings, swirling energy, dark oriental fantasy style, glowing runes, magical aura, detailed, sharp focus, 2D icon, flat design, vibrant colors.\n```\n\n**2. Hunyuan3D/Trellis (3D Mesh < 3500 tris) - Guardiano della Terra**",
+      "generated_at": "2026-11-16 15:58:05"
+    },
+    {
+      "task_id": "14.3",
+      "item_id": 524,
+      "item_name": "Manufatto di Aetheria (14.3)",
+      "icon_file": "icon_524.png",
+      "mob_id": 125,
+      "mob_name": "Sentinella dell'Aether (14.3)",
+      "mob_model": "mob_125.glb",
+      "art_direction_notes": "## Echi di Aetheria: Prompt Tecnici\n\n**1. Icone 2D (ComfyUI / SDXL / Flux)**\n\n**Manufatto di Aetheria (14.3)**\n\n* **Prompt:**  Un manufatto magico di Aetheria, intricato e dettagliato, con elementi metallici argentati, gemme luminescenti e runic incisions. Stile dark fantasy orientale medievale. Illuminazione soft, sfondo nero.\n\n**2. Mesh 3D (Hunyu",
+      "generated_at": "2026-11-16 15:59:32"
+    },
+    {
+      "task_id": "15.1",
+      "item_id": 525,
+      "item_name": "Coda di Drago Eterico",
+      "icon_file": "icon_525.png",
+      "mob_id": 126,
+      "mob_name": "Guardiano del Segreto Antico",
+      "mob_model": "mob_126.glb",
+      "art_direction_notes": "## Echi di Aetheria: Prompt Tecnici\n\n**1. Icone 2D (ComfyUI / SDXL / Flux)**\n\n**Coda di Drago Eterico:**\n\n* **Prompt:** \"Icona fantasy, coda di drago intrecciata, sfumature blu e viola, dettagli scintillanti, stile orientale medievale, alta definizione, 2D, illustrazione, arte fantasy\"\n* **Suggerimenti:**\n    * Aggiungere dettagli specifici come \"s",
+      "generated_at": "2026-11-16 16:01:14"
+    },
+    {
+      "task_id": "15.2",
+      "item_id": 526,
+      "item_name": "Cristallo di Essenza Eterica",
+      "icon_file": "icon_526.png",
+      "mob_id": 127,
+      "mob_name": "Cucciolo di Dragone Oscuro",
+      "mob_model": "mob_127.glb",
+      "art_direction_notes": "## Echi di Aetheria: Technical Art Assets\n\nEcco i prompt per \"Cristallo di Essenza Eterica\" e \"Cucciolo di Dragone Oscuro\" seguendo lo stile di \"Dark Oriental Medieval Fantasy\" definito in `docs/STYLE_BIBLE.json`.\n\n**1. ComfyUI (2D Icon) - Cristallo di Essenza Eterica**\n\n```\nA glowing, ethereal crystal, intricate carvings, swirling energy, dark ori",
+      "generated_at": "2026-11-16 16:02:34"
+    },
+    {
+      "task_id": "15.3",
+      "item_id": 527,
+      "item_name": "Cristallo di Anima Eterica",
+      "icon_file": "icon_527.png",
+      "mob_id": 128,
+      "mob_name": "Cucciolo di Ignisdrago",
+      "mob_model": "mob_128.glb",
+      "art_direction_notes": "## Echi di Aetheria: Technical Art Assets\n\n**1. Icone 2D (ComfyUI/SDXL/Flux):**\n\n**Cristallo di Anima Eterica:**\n\n* **Prompt:**  \"Cristallo trasparente, sfaccettato, con anima e luce blu e viola che si muove al suo interno. Stile fantasy orientale, dettagli intricati, linee sottili, colori vibranti, effetto di magia incandescente.\"\n* **Tag:** crist",
+      "generated_at": "2026-11-16 16:04:06"
+    },
+    {
+      "task_id": "15.4",
+      "item_id": 528,
+      "item_name": "Cristallo di Anima Eterna",
+      "icon_file": "icon_528.png",
+      "mob_id": 129,
+      "mob_name": "Guardiano del Vuoto",
+      "mob_model": "mob_129.glb",
+      "art_direction_notes": "## Echi di Aetheria: Technical Art Assets\n\nEcco i prompt e le istruzioni per i tuoi asset di \"Echi di Aetheria\":\n\n**1. ComfyUI (2D Icon): Cristallo di Anima Eterna**\n\n```\nA glowing, ethereal crystal, shaped like a teardrop. It pulsates with soft, blue light, swirling with wisps of purple energy. Intricate, golden runes are etched onto its surface,",
+      "generated_at": "2026-11-16 16:05:29"
+    },
+    {
+      "task_id": "15.5",
+      "item_id": 529,
+      "item_name": "Cristallo di Evocazione",
+      "icon_file": "icon_529.png",
+      "mob_id": 130,
+      "mob_name": "Guardiano della Sfida",
+      "mob_model": "mob_130.glb",
+      "art_direction_notes": "## Echi di Aetheria: Prompt Tecnici\n\n**1. Icone 2D (ComfyUI / SDXL / Flux):**\n\n* **Cristallo di Evocazione:**\n\n    * **Prompt:** \"Cristallofaceted, glowing, runes, intricate carvings, dark oriental fantasy, medieval, ethereal, magic, summoning, 2D icon, flat design, vibrant colors, high detail\"\n    * **Varianti:**\n        * Aggiungere elementi spec",
+      "generated_at": "2026-11-16 16:07:03"
+    },
+    {
+      "task_id": "15.6",
+      "item_id": 530,
+      "item_name": "Manufatto di Aetheria (15.6)",
+      "icon_file": "icon_530.png",
+      "mob_id": 131,
+      "mob_name": "Sentinella dell'Aether (15.6)",
+      "mob_model": "mob_131.glb",
+      "art_direction_notes": "## Echi di Aetheria: Prompt Generati\n\nEcco i prompt per \"Manufatto di Aetheria (15.6)\" e \"Sentinella dell'Aether (15.6)\", seguendo lo stile Dark Oriental Medieval Fantasy definito in `docs/STYLE_BIBLE.json`:\n\n**Manufatto di Aetheria (15.6) - Icona 2D (ComfyUI)**\n\n* **Prompt base:** \"Icona di manufatto magico, stile dark oriental medieval fantasy, d",
+      "generated_at": "2026-11-16 16:08:33"
+    },
+    {
+      "task_id": "16.1",
+      "item_id": 531,
+      "item_name": "Sigillo del Santuario Oscuro",
+      "icon_file": "icon_531.png",
+      "mob_id": 132,
+      "mob_name": "Guardiano del confine",
+      "mob_model": "mob_132.glb",
+      "art_direction_notes": "## Echi di Aetheria: Prompt Generati\n\n**1. Icone 2D (ComfyUI / SDXL / Flux)**\n\n**Sigillo del Santuario Oscuro:**\n\n* **Prompt:**  \"Sigillo araldico in stile medievale orientale, con un drago nero stilizzato in volo, dettagli dorati, su sfondo di pietra nera. Illuminazione drammatica, stile fantasy oscuro.\"\n* **Tag:** sigillo, drago, nero, oro, pietr",
+      "generated_at": "2026-11-16 16:10:11"
+    },
+    {
+      "task_id": "16.2",
+      "feature_id": "feature_16_2",
+      "item_id": 532,
+      "item_name": "Manufatto di Aetheria (16.2)",
+      "icon_file": "icon_532.png",
+      "item_model": "prop_532.glb",
+      "mob_id": 133,
+      "mob_name": "Sentinella dell'Aether (16.2)",
+      "mob_model": "mob_133.glb",
+      "spec_2d": {
+        "archetype": "seal",
+        "primary_rgb": [
+          120,
+          180,
+          255
+        ],
+        "secondary_rgb": [
+          180,
+          255,
+          120
+        ],
+        "glow_rgb": [
+          255,
+          255,
+          120
+        ]
+      },
+      "spec_3d": {
+        "mob_archetype": "humanoid_warrior",
+        "mob_color_rgb": [
+          100,
+          150,
+          200
+        ],
+        "item_archetype": "relic_crystal",
+        "item_color_rgb": [
+          100,
+          200,
+          100
+        ]
+      },
+      "integrator_summary": "## Verifica Integrazione End-to-End per `feature_16_2` in \"Echi di Aetheria\"\n\nCome Lead System Integrator, ho verificato l'integrazione end-to-end per `feature_16_2` (Sviluppo del sistema di bonus regno) in \"Echi di Aetheria\". \n\n**Ecco i passaggi seg",
+      "integrated_at": "2026-11-16 16:37:08"
+    },
+    {
+      "task_id": "16.3",
+      "feature_id": "feature_16_3",
+      "item_id": 533,
+      "item_name": "Runestone di Assedio Imperiale",
+      "icon_file": "icon_533.png",
+      "item_model": "prop_533.glb",
+      "mob_id": 134,
+      "mob_name": "Guardiano dell'Impero",
+      "mob_model": "mob_134.glb",
+      "spec_2d": {
+        "archetype": "seal",
+        "primary_rgb": [
+          130,
+          0,
+          130
+        ],
+        "secondary_rgb": [
+          255,
+          180,
+          0
+        ],
+        "glow_rgb": [
+          255,
+          100,
+          200
+        ]
+      },
+      "spec_3d": {
+        "mob_archetype": "humanoid_warrior",
+        "mob_color_rgb": [
+          130,
+          100,
+          80
+        ],
+        "item_archetype": "relic_crystal",
+        "item_color_rgb": [
+          200,
+          150,
+          50
+        ],
+        "runestone_of_imperial_siege_glb": "game_client/assets/models/items/runestone_of_imperial_siege.glb",
+        "runestone_of_imperial_siege_material": {
+          "base_color": [
+            150,
+            100,
+            50
+          ],
+          "emission": [
+            10,
+            10,
+            10
+          ],
+          "metallic": 0.3,
+          "roughness": 0.8,
+          "scale": 1.0
+        },
+        "guardian_of_the_empire_glb": "game_client/assets/models/mobs/guardian_of_the_empire.glb",
+        "guardian_of_the_empire_material": {
+          "base_color": [
+            130,
+            100,
+            80
+          ],
+          "emission": [
+            5,
+            5,
+            5
+          ],
+          "metallic": 0.1,
+          "roughness": 0.6,
+          "scale": 1.0
+        }
+      },
+      "integrator_summary": "## Verifica Integrazione End-to-End per \"Assedio al Castello Imperiale\" (feature_16_3)\n\nCome Lead System Integrator di \"Echi di Aetheria\", ho verificato l'integrazione end-to-end per la feature_16_3 \"Assedio al Castello Imperiale\". \n\nEcco i risultati",
+      "integrated_at": "2026-11-16 16:42:23"
+    },
+    {
+      "task_id": "17.1",
+      "feature_id": "feature_17_1",
+      "item_id": 534,
+      "item_name": "Talismano dell'Anima Incandescente",
+      "icon_file": "icon_534.png",
+      "item_model": "prop_534.glb",
+      "mob_id": 135,
+      "mob_name": "Guardiano del Fuoco Eterno",
+      "mob_model": "mob_135.glb",
+      "spec_2d": {
+        "archetype": "seal",
+        "primary_rgb": [
+          255,
+          165,
+          0
+        ],
+        "secondary_rgb": [
+          150,
+          80,
+          20
+        ],
+        "glow_rgb": [
+          255,
+          200,
+          100
+        ]
+      },
+      "spec_3d": {
+        "mob_archetype": "humanoid_warrior",
+        "mob_color_rgb": [
+          200,
+          120,
+          50
+        ],
+        "item_archetype": "relic_crystal",
+        "item_color_rgb": [
+          240,
+          180,
+          100
+        ],
+        "talisman_emission": [
+          100,
+          100,
+          100
+        ],
+        "talisman_metallic": 0.1,
+        "talisman_roughness": 0.8
+      },
+      "integrator_summary": "## Verifica Integrazione End-to-End per \"Echi di Aetheria\" - Feature 17.1\n\nCome Lead System Integrator di \"Echi di Aetheria\", ho eseguito la verifica end-to-end per la feature 17.1 - Implementazione Sistema Stole del Maestro.\n\n**1. Verifica Server-Si",
+      "integrated_at": "2026-11-16 16:44:29"
+    },
+    {
+      "task_id": "17.2",
+      "feature_id": "feature_17_2",
+      "item_id": 535,
+      "item_name": "Talismano di Fuoco Ardente",
+      "icon_file": "icon_535.png",
+      "item_model": "prop_535.glb",
+      "mob_id": 136,
+      "mob_name": "Guardiano del Runo Elementale",
+      "mob_model": "mob_136.glb",
+      "spec_2d": {
+        "archetype": "seal",
+        "primary_rgb": [
+          255,
+          120,
+          0
+        ],
+        "secondary_rgb": [
+          200,
+          200,
+          20
+        ],
+        "glow_rgb": [
+          255,
+          180,
+          0
+        ]
+      },
+      "spec_3d": {
+        "mob_archetype": "humanoid_warrior",
+        "mob_color_rgb": [
+          100,
+          150,
+          255
+        ],
+        "item_archetype": "relic_crystal",
+        "item_color_rgb": [
+          255,
+          128,
+          0
+        ],
+        "talisman_of_fiery_fire_gltf": {
+          "color_rgb": [
+            255,
+            100,
+            0
+          ],
+          "metallic": 0.8,
+          "roughness": 0.1,
+          "emission": [
+            100,
+            50,
+            0
+          ]
+        }
+      },
+      "integrator_summary": "## Verifica Integrazione End-to-End per \"Echi di Aetheria\" - Feature 17.2\n\nCome Lead System Integrator, la mia responsabilità è garantire che tutte le componenti di \"Echi di Aetheria\" funzionino insieme in modo armonico. \n\nEcco la verifica dell'integ",
+      "integrated_at": "2026-11-16 16:46:17"
+    },
+    {
+      "task_id": "17.3",
+      "feature_id": "feature_17_3",
+      "item_id": 536,
+      "item_name": "Robe del Maestro Stola",
+      "icon_file": "icon_536.png",
+      "item_model": "prop_536.glb",
+      "mob_id": 137,
+      "mob_name": "Guardiano del Talismano",
+      "mob_model": "mob_137.glb",
+      "spec_2d": {
+        "archetype": "scroll",
+        "primary_rgb": [
+          100,
+          150,
+          255
+        ],
+        "secondary_rgb": [
+          200,
+          220,
+          255
+        ],
+        "glow_rgb": [
+          170,
+          200,
+          255
+        ]
+      },
+      "spec_3d": {
+        "mob_archetype": "humanoid_warrior",
+        "mob_color_rgb": [
+          100,
+          150,
+          200
+        ],
+        "item_archetype": "relic_crystal",
+        "item_color_rgb": [
+          255,
+          180,
+          0
+        ]
+      },
+      "integrator_summary": "## Verifica Integrazione End-to-End per \"Echi di Aetheria\" - Feature 17.3\n\nCome Lead System Integrator, ho completato la verifica dell'integrazione end-to-end per la feature 17.3 \"Aggiunta Costumi con Bonus Statistici e Estetici\". \n\nEcco i risultati",
+      "integrated_at": "2026-11-16 16:47:52"
+    },
+    {
+      "task_id": "18.1",
+      "feature_id": "feature_18_1",
+      "item_id": 537,
+      "item_name": "Manufatto di Aetheria (18.1)",
+      "icon_file": "icon_537.png",
+      "item_model": "prop_537.glb",
+      "mob_id": 138,
+      "mob_name": "Sentinella dell'Aether (18.1)",
+      "mob_model": "mob_138.glb",
+      "spec_2d": {
+        "archetype": "seal",
+        "primary_rgb": [
+          150,
+          100,
+          200
+        ],
+        "secondary_rgb": [
+          255,
+          180,
+          0
+        ],
+        "glow_rgb": [
+          255,
+          100,
+          50
+        ]
+      },
+      "spec_3d": {
+        "mob_archetype": "humanoid_warrior",
+        "mob_color_rgb": [
+          100,
+          150,
+          200
+        ],
+        "item_archetype": "relic_crystal",
+        "item_color_rgb": [
+          255,
+          180,
+          0
+        ]
+      },
+      "integrator_summary": "## Verifica Integrazione End-to-End per `feature_18_1` in \"Echi di Aetheria\"\n\nCome Lead System Integrator, ho verificato l'integrazione end-to-end per `feature_18_1` (Implementazione del Sistema delle 8 Dottrine) in \"Echi di Aetheria\". \n\nEcco i risul",
+      "integrated_at": "2026-11-16 16:49:51"
+    },
+    {
+      "task_id": "18.2",
+      "feature_id": "feature_18_2",
+      "item_id": 538,
+      "item_name": "Manufatto di Aetheria (18.2)",
+      "icon_file": "icon_538.png",
+      "item_model": "prop_538.glb",
+      "mob_id": 139,
+      "mob_name": "Sentinella dell'Aether (18.2)",
+      "mob_model": "mob_139.glb",
+      "spec_2d": {
+        "archetype": "seal",
+        "primary_rgb": [
+          150,
+          100,
+          220
+        ],
+        "secondary_rgb": [
+          200,
+          150,
+          255
+        ],
+        "glow_rgb": [
+          255,
+          180,
+          255
+        ]
+      },
+      "spec_3d": {
+        "mob_archetype": "humanoid_warrior",
+        "mob_color_rgb": [
+          150,
+          100,
+          120
+        ],
+        "item_archetype": "relic_crystal",
+        "item_color_rgb": [
+          230,
+          180,
+          100
+        ]
+      },
+      "integrator_summary": "## Verifica Integrazione End-to-End \"Echi di Aetheria\" - Feature 18.2 (Sesto Senso)\n\nCome Lead System Integrator di \"Echi di Aetheria\", ho eseguito la verifica end-to-end per la feature 18.2 \"Sviluppo delle Abilità Sesto Senso\". \n\nEcco i risultati:",
+      "integrated_at": "2026-11-16 16:51:41"
+    },
+    {
+      "task_id": "18.3",
+      "feature_id": "feature_18_3",
+      "item_id": 539,
+      "item_name": "Cristallo di Risveglio Dottrinale",
+      "icon_file": "icon_539.png",
+      "item_model": "prop_539.glb",
+      "mob_id": 140,
+      "mob_name": "Guardiano dell'Ottava Dottrina",
+      "mob_model": "mob_140.glb",
+      "spec_2d": {
+        "archetype": "gem",
+        "primary_rgb": [
+          255,
+          200,
+          100
+        ],
+        "secondary_rgb": [
+          150,
+          100,
+          50
+        ],
+        "glow_rgb": [
+          255,
+          220,
+          150
+        ]
+      },
+      "spec_3d": {
+        "mob_archetype": "crystal_monolith",
+        "mob_color_rgb": [
+          150,
+          180,
+          200
+        ],
+        "item_archetype": "relic_crystal",
+        "item_color_rgb": [
+          255,
+          200,
+          100
+        ]
+      },
+      "integrator_summary": "## Verifica Integrazione End-to-End per \"Echi di Aetheria\" - Feature 18.3\n\nCome Lead System Integrator, ho verificato l'integrazione end-to-end per la feature 18.3 (Aggiornamento del Sistema di Livelli 90-120) di \"Echi di Aetheria\".\n\n**Ecco i risulta",
+      "integrated_at": "2026-11-16 16:53:26"
+    },
+    {
+      "task_id": "19.1",
+      "feature_id": "feature_19_1",
+      "item_id": 540,
+      "item_name": "Manufatto di Aetheria (19.1)",
+      "icon_file": "icon_540.png",
+      "item_model": "prop_540.glb",
+      "mob_id": 141,
+      "mob_name": "Sentinella dell'Aether (19.1)",
+      "mob_model": "mob_141.glb",
+      "spec_2d": {
+        "archetype": "seal",
+        "primary_rgb": [
+          180,
+          120,
+          20
+        ],
+        "secondary_rgb": [
+          240,
+          200,
+          100
+        ],
+        "glow_rgb": [
+          255,
+          180,
+          60
+        ]
+      },
+      "spec_3d": {
+        "mob_archetype": "humanoid_warrior",
+        "mob_color_rgb": [
+          180,
+          50,
+          60
+        ],
+        "item_archetype": "relic_crystal",
+        "item_color_rgb": [
+          220,
+          175,
+          55
+        ]
+      },
+      "integrator_summary": "## Verifica Integrazione End-to-End per \"Echi di Aetheria\" - Feature 19.1\n\nCome Lead System Integrator, ho completato la verifica dell'integrazione end-to-end per la feature 19.1: \"Sviluppo del sistema di Alchimia delle Pietre del Drago\".\n\n**Ecco i r",
+      "integrated_at": "2026-11-16 16:55:37"
+    },
+    {
+      "task_id": "19.2",
+      "feature_id": "feature_19_2",
+      "item_id": 541,
+      "item_name": "Ruota Alchemica del Drago",
+      "icon_file": "icon_541.png",
+      "item_model": "prop_541.glb",
+      "mob_id": 142,
+      "mob_name": "Custode della Ruota Alchemica",
+      "mob_model": "mob_142.glb",
+      "spec_2d": {
+        "archetype": "seal",
+        "primary_rgb": [
+          100,
+          180,
+          255
+        ],
+        "secondary_rgb": [
+          255,
+          150,
+          0
+        ],
+        "glow_rgb": [
+          255,
+          200,
+          100
+        ]
+      },
+      "spec_3d": {
+        "mob_archetype": "humanoid_warrior",
+        "mob_color_rgb": [
+          150,
+          100,
+          50
+        ],
+        "item_archetype": "relic_crystal",
+        "item_color_rgb": [
+          255,
+          200,
+          100
+        ],
+        "item_metallic": 0.8,
+        "item_roughness": 0.2
+      },
+      "integrator_summary": "## Verifica Integrazione End-to-End \"Echi di Aetheria\" - Feature 19.2\n\nCome Lead System Integrator, ho completato la verifica dell'integrazione end-to-end per la feature 19.2: \"Implementazione della Ruota Alchemica e delle sue meccaniche\".\n\n**Ecco i",
+      "integrated_at": "2026-11-16 16:57:27"
+    },
+    {
+      "task_id": "19.3",
+      "feature_id": "feature_19_3",
+      "item_id": 542,
+      "item_name": "Manufatto di Aetheria (19.3)",
+      "icon_file": "icon_542.png",
+      "item_model": "prop_542.glb",
+      "mob_id": 143,
+      "mob_name": "Sentinella dell'Aether (19.3)",
+      "mob_model": "mob_143.glb",
+      "spec_2d": {
+        "archetype": "seal",
+        "primary_rgb": [
+          120,
+          180,
+          255
+        ],
+        "secondary_rgb": [
+          200,
+          100,
+          20
+        ],
+        "glow_rgb": [
+          255,
+          180,
+          100
+        ]
+      },
+      "spec_3d": {
+        "mob_archetype": "humanoid_warrior",
+        "mob_color_rgb": [
+          150,
+          120,
+          100
+        ],
+        "item_archetype": "relic_crystal",
+        "item_color_rgb": [
+          200,
+          150,
+          50
+        ]
+      },
+      "integrator_summary": "## Verifica Integrazione End-to-End per \"Echi di Aetheria\" - Feature 19.3\n\nCome Lead System Integrator, ho completato la verifica dell'integrazione end-to-end per la feature 19.3 (Bilanciamento e aggiustamento dei bonus elementali passivi) in \"Echi d",
+      "integrated_at": "2026-11-16 16:59:01"
+    },
+    {
+      "task_id": "20.1",
+      "feature_id": "feature_20_1",
+      "item_id": 543,
+      "item_name": "Manufatto di Aetheria (20.1)",
+      "icon_file": "icon_543.png",
+      "item_model": "prop_543.glb",
+      "mob_id": 144,
+      "mob_name": "Sentinella dell'Aether (20.1)",
+      "mob_model": "mob_144.glb",
+      "spec_2d": {
+        "archetype": "scroll",
+        "primary_rgb": [
+          100,
+          150,
+          255
+        ],
+        "secondary_rgb": [
+          180,
+          210,
+          255
+        ],
+        "glow_rgb": [
+          255,
+          230,
+          200
+        ]
+      },
+      "spec_3d": {
+        "mob_archetype": "humanoid_warrior",
+        "mob_color_rgb": [
+          120,
+          180,
+          100
+        ],
+        "item_archetype": "relic_crystal",
+        "item_color_rgb": [
+          200,
+          100,
+          200
+        ]
+      },
+      "integrator_summary": "## Verifica Integrazione End-to-End \"Echi di Aetheria\" - Feature 20.1 \"Il Chiamata del Biologo\"\n\nCome Lead System Integrator, ho verificato l'integrazione end-to-end della feature 20.1 \"Il Chiamata del Biologo\" seguendo i passi descritti:\n\n**1. Verif",
+      "integrated_at": "2026-11-16 17:00:58"
+    },
+    {
+      "task_id": "20.2",
+      "feature_id": "feature_20_2",
+      "item_id": 544,
+      "item_name": "Frammento di Anima Eterica",
+      "icon_file": "icon_544.png",
+      "item_model": "prop_544.glb",
+      "mob_id": 145,
+      "mob_name": "Guardiano del Fiore Lunare",
+      "mob_model": "mob_145.glb",
+      "spec_2d": {
+        "archetype": "gem",
+        "primary_rgb": [
+          180,
+          120,
+          255
+        ],
+        "secondary_rgb": [
+          120,
+          180,
+          255
+        ],
+        "glow_rgb": [
+          255,
+          200,
+          255
+        ]
+      },
+      "spec_3d": {
+        "mob_archetype": "humanoid_warrior",
+        "mob_color_rgb": [
+          120,
+          180,
+          255
+        ],
+        "item_archetype": "relic_crystal",
+        "item_color_rgb": [
+          255,
+          200,
+          100
+        ]
+      },
+      "integrator_summary": "Ecco un piano dettagliato per verificare l'integrazione end-to-end di `feature_20_2` in \"Echi di Aetheria\", focalizzandomi sul ruolo di Lead System Integrator:\n\n**1. Verifica del Modulo Backend (Server):**\n\n* **`game_server/src/features/feature_20_2.",
+      "integrated_at": "2026-11-16 17:02:44"
+    },
+    {
+      "task_id": "20.3",
+      "feature_id": "feature_20_3",
+      "item_id": 545,
+      "item_name": "Vaso di Aetheria",
+      "icon_file": "icon_545.png",
+      "item_model": "prop_545.glb",
+      "mob_id": 146,
+      "mob_name": "Guardiano del Giardino Lunare",
+      "mob_model": "mob_146.glb",
+      "spec_2d": {
+        "archetype": "potion",
+        "primary_rgb": [
+          120,
+          220,
+          180
+        ],
+        "secondary_rgb": [
+          180,
+          255,
+          120
+        ],
+        "glow_rgb": [
+          180,
+          255,
+          180
+        ]
+      },
+      "spec_3d": {
+        "mob_archetype": "crystal_monolith",
+        "mob_color_rgb": [
+          200,
+          200,
+          255
+        ],
+        "item_archetype": "treasure_chest",
+        "item_color_rgb": [
+          150,
+          100,
+          50
+        ]
+      },
+      "integrator_summary": "## Verifica Integrazione End-to-End per \"La Ricerca Completata\" (feature_20_3)\n\nCome Lead System Integrator di \"Echi di Aetheria\", la mia responsabilità è garantire che tutti i componenti del gioco funzionino insieme in modo armonico. \n\nEcco la mia p",
+      "integrated_at": "2026-11-16 17:04:18"
+    },
+    {
+      "task_id": "21.1",
+      "feature_id": "feature_21_1",
+      "item_id": 546,
+      "item_name": "Manufatto di Aetheria (21.1)",
+      "icon_file": "icon_546.png",
+      "item_model": "prop_546.glb",
+      "mob_id": 147,
+      "mob_name": "Sentinella dell'Aether (21.1)",
+      "mob_model": "mob_147.glb",
+      "spec_2d": {
+        "archetype": "scroll",
+        "primary_rgb": [
+          100,
+          160,
+          255
+        ],
+        "secondary_rgb": [
+          170,
+          220,
+          255
+        ],
+        "glow_rgb": [
+          255,
+          255,
+          255
+        ]
+      },
+      "spec_3d": {
+        "mob_archetype": "humanoid_warrior",
+        "mob_color_rgb": [
+          150,
+          120,
+          100
+        ],
+        "item_archetype": "relic_crystal",
+        "item_color_rgb": [
+          200,
+          150,
+          50
+        ]
+      },
+      "integrator_summary": "## Verifica Integrazione End-to-End per \"Echi di Aetheria\" - Feature 21.1\n\nCome Lead System Integrator, ho verificato l'integrazione end-to-end per la feature 21.1: \"Sviluppo del dungeon Catacombe dell'Aether Oscuro (7 livelli)\".\n\n**Ecco i risultati:",
+      "integrated_at": "2026-11-16 17:06:16"
+    },
+    {
+      "task_id": "21.2",
+      "feature_id": "feature_21_2",
+      "item_id": 547,
+      "item_name": "Cristallo di Tormento Aetherico",
+      "icon_file": "icon_547.png",
+      "item_model": "prop_547.glb",
+      "mob_id": 148,
+      "mob_name": "Guardiano del Silenzio",
+      "mob_model": "mob_148.glb",
+      "spec_2d": {
+        "archetype": "gem",
+        "primary_rgb": [
+          150,
+          50,
+          150
+        ],
+        "secondary_rgb": [
+          200,
+          100,
+          200
+        ],
+        "glow_rgb": [
+          255,
+          150,
+          255
+        ]
+      },
+      "spec_3d": {
+        "mob_archetype": "crystal_monolith",
+        "mob_color_rgb": [
+          100,
+          150,
+          255
+        ],
+        "item_archetype": "relic_crystal",
+        "item_color_rgb": [
+          180,
+          100,
+          20
+        ]
+      },
+      "integrator_summary": "## Verifica Integrazione End-to-End per \"Echi di Aetheria\" - Feature 21.2\n\n**Ruolo:** Lead System Integrator\n\n**Obiettivo:** Verificare l'integrazione end-to-end della feature \"21.2 - Implementazione dei Totem della Tortura con effetti negativi diver",
+      "integrated_at": "2026-11-16 17:07:59"
+    },
+    {
+      "task_id": "21.3",
+      "feature_id": "feature_21_3",
+      "item_id": 548,
+      "item_name": "Manufatto di Aetheria (21.3)",
+      "icon_file": "icon_548.png",
+      "item_model": "prop_548.glb",
+      "mob_id": 149,
+      "mob_name": "Sentinella dell'Aether (21.3)",
+      "mob_model": "mob_149.glb",
+      "spec_2d": {
+        "archetype": "seal",
+        "primary_rgb": [
+          150,
+          100,
+          200
+        ],
+        "secondary_rgb": [
+          200,
+          150,
+          50
+        ],
+        "glow_rgb": [
+          255,
+          180,
+          120
+        ]
+      },
+      "spec_3d": {
+        "mob_archetype": "humanoid_warrior",
+        "mob_color_rgb": [
+          150,
+          120,
+          80
+        ],
+        "item_archetype": "relic_crystal",
+        "item_color_rgb": [
+          200,
+          150,
+          100
+        ]
+      },
+      "integrator_summary": "## Verifica Integrazione End-to-End per `feature_21_3` - Azrael, Signore della Morte\n\nCome Lead System Integrator di \"Echi di Aetheria\", ho condotto una verifica end-to-end per `feature_21_3`, che implementa il boss Azrael, Signore della Morte. \n\n**V",
+      "integrated_at": "2026-11-16 17:09:46"
+    },
+    {
+      "task_id": "21.4",
+      "feature_id": "feature_21_4",
+      "item_id": 549,
+      "item_name": "Bracciale dell'Anima Eterna",
+      "icon_file": "icon_549.png",
+      "item_model": "prop_549.glb",
+      "mob_id": 150,
+      "mob_name": "Guardiano dell'Aether Oscuro",
+      "mob_model": "mob_150.glb",
+      "spec_2d": {
+        "archetype": "ring",
+        "primary_rgb": [
+          100,
+          150,
+          255
+        ],
+        "secondary_rgb": [
+          50,
+          100,
+          200
+        ],
+        "glow_rgb": [
+          150,
+          200,
+          255
+        ]
+      },
+      "spec_3d": {
+        "mob_archetype": "humanoid_warrior",
+        "mob_color_rgb": [
+          100,
+          100,
+          150
+        ],
+        "item_archetype": "relic_crystal",
+        "item_color_rgb": [
+          255,
+          150,
+          0
+        ],
+        "bracciale_anima_eterna_glb": "game_client/assets/models/items/bracciale_anima_eterna.glb",
+        "guardiano_aether_oscuro_glb": "game_client/assets/models/mobs/guardiano_aether_oscuro.glb"
+      },
+      "integrator_summary": "## Verifica Integrazione End-to-End per \"Echi di Aetheria\" - Feature 21.4\n\nCome Lead System Integrator, ho verificato l'integrazione end-to-end per la feature 21.4: \"Aggiunta di nuove ricompense leggendarie all'Epic 21 (armi, armature, accessori)\".",
+      "integrated_at": "2026-11-16 17:11:31"
+    },
+    {
+      "task_id": "21.5",
+      "feature_id": "feature_21_5",
+      "item_id": 550,
+      "item_name": "Aegis dell'Eroe Oscuro",
+      "icon_file": "icon_550.png",
+      "item_model": "prop_550.glb",
+      "mob_id": 151,
+      "mob_name": "Guardiano dell'Aether Oscuro",
+      "mob_model": "mob_151.glb",
+      "spec_2d": {
+        "archetype": "seal",
+        "primary_rgb": [
+          100,
+          50,
+          150
+        ],
+        "secondary_rgb": [
+          200,
+          150,
+          50
+        ],
+        "glow_rgb": [
+          255,
+          150,
+          100
+        ]
+      },
+      "spec_3d": {
+        "mob_archetype": "humanoid_warrior",
+        "mob_color_rgb": [
+          100,
+          50,
+          100
+        ],
+        "item_archetype": "relic_crystal",
+        "item_color_rgb": [
+          150,
+          100,
+          200
+        ]
+      },
+      "integrator_summary": "## Verifica Integrazione End-to-End per \"Cacciatore di Azrael\" (Feature 21.5)\n\nCome Lead System Integrator di \"Echi di Aetheria\", ho verificato l'integrazione end-to-end per la feature 21.5 \"Cacciatore di Azrael\". \n\n**Ecco i risultati della verifica:",
+      "integrated_at": "2026-11-16 17:13:04"
+    },
+    {
+      "task_id": "21.5",
+      "feature_id": "feature_21_5",
+      "item_id": 551,
+      "item_name": "Aegis di Azrael",
+      "icon_file": "icon_551.png",
+      "item_model": "prop_551.glb",
+      "mob_id": 152,
+      "mob_name": "Guardiano del Silenzio",
+      "mob_model": "mob_152.glb",
+      "spec_2d": {
+        "archetype": "seal",
+        "primary_rgb": [
+          40,
+          120,
+          255
+        ],
+        "secondary_rgb": [
+          180,
+          120,
+          40
+        ],
+        "glow_rgb": [
+          255,
+          200,
+          100
+        ]
+      },
+      "spec_3d": {
+        "mob_archetype": "humanoid_warrior",
+        "mob_color_rgb": [
+          120,
+          100,
+          180
+        ],
+        "item_archetype": "relic_crystal",
+        "item_color_rgb": [
+          255,
+          200,
+          100
+        ]
+      },
+      "integrator_summary": "## Verifica Integrazione End-to-End \"Cacciatore di Azrael\" (Feature 21.5)\n\nCome Lead System Integrator di \"Echi di Aetheria\", ho verificato l'integrazione end-to-end della feature \"Cacciatore di Azrael\" (21.5) seguendo i passi descritti:\n\n**1. Verifi",
+      "integrated_at": "2026-11-16 17:14:27"
+    },
+    {
+      "task_id": "22.1",
+      "feature_id": "feature_22_1",
+      "item_id": 552,
+      "item_name": "Rete di Aetheria",
+      "icon_file": "icon_552.png",
+      "item_model": "prop_552.glb",
+      "mob_id": 153,
+      "mob_name": "Guardiano delle Correnti",
+      "mob_model": "mob_153.glb",
+      "spec_2d": {
+        "archetype": "seal",
+        "primary_rgb": [
+          120,
+          180,
+          255
+        ],
+        "secondary_rgb": [
+          150,
+          210,
+          255
+        ],
+        "glow_rgb": [
+          180,
+          240,
+          255
+        ]
+      },
+      "spec_3d": {
+        "mob_archetype": "crystal_monolith",
+        "mob_color_rgb": [
+          150,
+          180,
+          200
+        ],
+        "item_archetype": "relic_crystal",
+        "item_color_rgb": [
+          255,
+          180,
+          0
+        ],
+        "Rete_di_Aetheria": {
+          "glTF_file": "Rete_di_Aetheria.glb",
+          "description": "Una complessa rete di cristalli luminosi che fluttuano nell'aria, collegando le diverse zone di Aetheria. Emette una luce bluastra intensa.",
+          "material_pbr": {
+            "base_color": [
+              0.1,
+              0.15,
+              0.2
+            ],
+            "emission": [
+              0.5,
+              0.6,
+              0.8
+            ],
+            "metallic": 0.2,
+            "roughness": 0.8,
+            "scale": 1.0
+          }
+        },
+        "Guardiano_delle_Correnti": {
+          "glTF_file": "Guardiano_delle_Correnti.glb",
+          "description": "Una creatura alta e slanciata composta da cristalli blu e verdi, con occhi luminosi che irradiano energia. Si muove con grazia e velocità, controllando le correnti di Aetheria.",
+          "material_pbr": {
+            "base_color": [
+              0.2,
+              0.4,
+              0.6
+            ],
+            "emission": [
+              0.3,
+              0.5,
+              0.7
+            ],
+            "metallic": 0.1,
+            "roughness": 0.6,
+            "scale": 1.2
+          }
+        }
+      },
+      "integrator_summary": "## Verifica Integrazione End-to-End per \"Echi di Aetheria\" - Feature 22.1 (Sistema di Pesca)\n\nCome Lead System Integrator, ho verificato l'integrazione end-to-end per la feature 22.1 (Sistema di Pesca) in \"Echi di Aetheria\". \n\n**Ecco i risultati dell",
+      "integrated_at": "2026-11-16 17:16:30"
+    },
+    {
+      "task_id": "22.2",
+      "feature_id": "feature_22_2",
+      "item_id": 553,
+      "item_name": "Manufatto di Aetheria (22.2)",
+      "icon_file": "icon_553.png",
+      "item_model": "prop_553.glb",
+      "mob_id": 154,
+      "mob_name": "Sentinella dell'Aether (22.2)",
+      "mob_model": "mob_154.glb",
+      "spec_2d": {
+        "archetype": "scroll",
+        "primary_rgb": [
+          120,
+          180,
+          255
+        ],
+        "secondary_rgb": [
+          180,
+          255,
+          120
+        ],
+        "glow_rgb": [
+          255,
+          200,
+          120
+        ]
+      },
+      "spec_3d": {
+        "mob_archetype": "humanoid_warrior",
+        "mob_color_rgb": [
+          120,
+          100,
+          180
+        ],
+        "item_archetype": "relic_crystal",
+        "item_color_rgb": [
+          255,
+          180,
+          0
+        ]
+      },
+      "integrator_summary": "## Verifica Integrazione End-to-End per \"Echi di Aetheria\" - Feature 22.2 (Estrazione Mineraria)\n\nCome Lead System Integrator, ho verificato l'integrazione end-to-end per la feature 22.2 (Estrazione Mineraria) seguendo i passi descritti:\n\n**1. Verifi",
+      "integrated_at": "2026-11-16 17:18:10"
+    },
+    {
+      "task_id": "22.3",
+      "feature_id": "feature_22_3",
+      "item_id": 554,
+      "item_name": "Cristallo di Aetheria Incandescente",
+      "icon_file": "icon_554.png",
+      "item_model": "prop_554.glb",
+      "mob_id": 155,
+      "mob_name": "Spirito del Forgiatore",
+      "mob_model": "mob_155.glb",
+      "spec_2d": {
+        "archetype": "gem",
+        "primary_rgb": [
+          255,
+          220,
+          100
+        ],
+        "secondary_rgb": [
+          170,
+          100,
+          40
+        ],
+        "glow_rgb": [
+          255,
+          200,
+          100
+        ]
+      },
+      "spec_3d": {
+        "mob_archetype": "crystal_monolith",
+        "mob_color_rgb": [
+          255,
+          255,
+          255
+        ],
+        "item_archetype": "relic_crystal",
+        "item_color_rgb": [
+          255,
+          180,
+          0
+        ],
+        "crystal_incandescent_color_rgb": [
+          255,
+          200,
+          0
+        ],
+        "crystal_incandescent_emission": 1.0
+      },
+      "integrator_summary": "## Verifica Integrazione End-to-End \"Echi di Aetheria\" - Feature 22.3\n\nCome Lead System Integrator, la mia responsabilità è garantire che tutte le componenti di \"Echi di Aetheria\" funzionino in armonia. \n\nEcco la mia procedura per verificare l'integr",
+      "integrated_at": "2026-11-16 17:19:52"
+    },
+    {
+      "task_id": "23.1",
+      "feature_id": "feature_23_1",
+      "assigned_zone": "EAST_FOREST_LV11_24",
+      "item_id": 555,
+      "item_name": "Manufatto di Aetheria (23.1)",
+      "icon_file": "icon_555.png",
+      "item_model": "prop_555.glb",
+      "mob_id": 156,
+      "mob_name": "Sentinella dell'Aether (23.1)",
+      "mob_model": "mob_156.glb",
+      "spec_2d": {
+        "archetype": "seal",
+        "primary_rgb": [
+          150,
+          80,
+          180
+        ],
+        "secondary_rgb": [
+          200,
+          120,
+          255
+        ],
+        "glow_rgb": [
+          255,
+          180,
+          200
+        ]
+      },
+      "spec_3d": {
+        "mob_archetype": "humanoid_warrior",
+        "mob_color_rgb": [
+          180,
+          50,
+          60
+        ],
+        "item_archetype": "relic_crystal",
+        "item_color_rgb": [
+          220,
+          175,
+          55
+        ]
+      },
+      "ux_summary": "## Echi di Aetheria: Implementazione Sentinella dell'Aether (23.1)\n\n**Obiettivo:** Integrare l'entità \"Sentinella dell'Aether (23.1)\" (Lv. 20) nella zona \"EAST_FOREST_LV11_24\" con un'esperienza UX coe",
+      "integrator_summary": "## Verifica Integrazione End-to-End per \"Echi di Aetheria\" - Feature 23.1\n\nCome Lead System Integrator, ho verificato l'integrazione end-to-end per la feature 23.1: \"Implementazione del sistema di cre",
+      "integrated_at": "2026-11-16 17:22:11"
+    },
+    {
+      "task_id": "23.2",
+      "feature_id": "feature_23_2",
+      "assigned_zone": "WEST_VALLEY_LV25_35",
+      "item_id": 556,
+      "item_name": "Osso di Evocazione Ancestrale",
+      "icon_file": "icon_556.png",
+      "item_model": "prop_556.glb",
+      "mob_id": 157,
+      "mob_name": "Guardiano del Cuore Oscuro",
+      "mob_model": "mob_157.glb",
+      "spec_2d": {
+        "archetype": "seal",
+        "primary_rgb": [
+          120,
+          80,
+          180
+        ],
+        "secondary_rgb": [
+          200,
+          150,
+          50
+        ],
+        "glow_rgb": [
+          255,
+          180,
+          120
+        ]
+      },
+      "spec_3d": {
+        "mob_archetype": "humanoid_warrior",
+        "mob_color_rgb": [
+          100,
+          50,
+          150
+        ],
+        "item_archetype": "relic_crystal",
+        "item_color_rgb": [
+          200,
+          100,
+          20
+        ]
+      },
+      "ux_summary": "## Echi di Aetheria: Definizione Guardiano del Cuore Oscuro\n\n**Zona:** `WEST_VALLEY_LV25_35`\n\n**Livello:** 25\n\n**Descrizione:** Il Guardiano del Cuore Oscuro è un potente guerriero corazzato che prote",
+      "integrator_summary": "## Verifica Integrazione End-to-End per \"Echi di Aetheria\" - Feature 23.2\n\nCome Lead System Integrator, ho verificato l'integrazione end-to-end per la feature 23.2: \"Definizione delle abilità passive",
+      "integrated_at": "2026-11-16 17:24:16"
+    },
+    {
+      "task_id": "23.3",
+      "feature_id": "feature_23_3",
+      "assigned_zone": "WEST_VALLEY_LV25_35",
+      "item_id": 557,
+      "item_name": "Soffitto di Ombra Eterica",
+      "icon_file": "icon_557.png",
+      "item_model": "prop_557.glb",
+      "mob_id": 158,
+      "mob_name": "Spirito del Drago Celeste",
+      "mob_model": "mob_158.glb",
+      "spec_2d": {
+        "archetype": "seal",
+        "primary_rgb": [
+          100,
+          50,
+          150
+        ],
+        "secondary_rgb": [
+          200,
+          150,
+          20
+        ],
+        "glow_rgb": [
+          255,
+          180,
+          0
+        ]
+      },
+      "spec_3d": {
+        "mob_archetype": "crystal_monolith",
+        "mob_color_rgb": [
+          100,
+          150,
+          255
+        ],
+        "item_archetype": "relic_crystal",
+        "item_color_rgb": [
+          255,
+          180,
+          100
+        ],
+        "Soffitto_di_Ombra_Eterica": {
+          "geometry": "Complex, with intricate geometric patterns and flowing edges",
+          "material": {
+            "base_color": [
+              0.1,
+              0.1,
+              0.1
+            ],
+            "emission": [
+              0.5,
+              0.5,
+              0.5
+            ],
+            "metallic": 0.2,
+            "roughness": 0.8,
+            "scale": 1.0
+          }
+        },
+        "Spirito_del_Drago_Celeste": {
+          "geometry": "Ethereal, translucent with shimmering wings and flowing energy",
+          "material": {
+            "base_color": [
+              0.8,
+              0.8,
+              0.8
+            ],
+            "emission": [
+              1.0,
+              0.8,
+              0.6
+            ],
+            "metallic": 0.0,
+            "roughness": 0.5,
+            "scale": 1.2
+          }
+        }
+      },
+      "ux_summary": "## Echi di Aetheria: World Layout & UX/UI Design\n\nEcco il mio piano per organizzare il mondo di \"Echi di Aetheria\" e integrare l'entità \"Spirito del Drago Celeste\" nell'esperienza di gioco:\n\n**1. Worl",
+      "integrator_summary": "## Verifica Integrazione End-to-End per \"Echi di Aetheria\" - Feature 23.3\n\nCome Lead System Integrator, ho verificato l'integrazione end-to-end per la feature 23.3: \"Creazione di nuovi dungeon e event",
+      "integrated_at": "2026-11-16 17:26:39"
+    },
+    {
+      "task_id": "23.4",
+      "feature_id": "feature_23_4",
+      "kind": "mob_pack",
+      "assigned_zone": "EAST_FOREST_LV11_24",
+      "item_id": 558,
+      "item_name": "Frammento di sistema di fusione per ottenere le Cavalcature",
+      "icon_file": "icon_558.png",
+      "item_model": "prop_558.glb",
+      "mob_id": 159,
+      "mob_name": "Guardiano di sistema di fusione per ottenere le Cavalcature",
+      "mob_model": "mob_159.glb",
+      "spec_2d": {
+        "archetype": "shard",
+        "primary_rgb": [
+          190,
+          60,
+          45
+        ],
+        "secondary_rgb": [
+          240,
+          195,
+          80
+        ],
+        "glow_rgb": [
+          255,
+          120,
+          90
+        ]
+      },
+      "spec_3d": {
+        "mob_archetype": "quadruped_beast",
+        "mob_color_rgb": [
+          120,
+          90,
+          70
+        ],
+        "item_archetype": "relic_crystal",
+        "item_color_rgb": [
+          220,
+          175,
+          55
+        ]
+      },
+      "integrated_at": "2026-12-01 18:47:32"
+    },
+    {
+      "task_id": "23.5",
+      "feature_id": "feature_23_5",
+      "kind": "mob_pack",
+      "assigned_zone": "EAST_FOREST_LV11_24",
+      "item_id": 559,
+      "item_name": "Frammento di le abilità speciali delle Cavalcature Eroiche",
+      "icon_file": "icon_559.png",
+      "item_model": "prop_559.glb",
+      "mob_id": 160,
+      "mob_name": "Guardiano di le abilità speciali delle Cavalcature Eroiche",
+      "mob_model": "mob_160.glb",
+      "spec_2d": {
+        "archetype": "shard",
+        "primary_rgb": [
+          190,
+          60,
+          45
+        ],
+        "secondary_rgb": [
+          240,
+          195,
+          80
+        ],
+        "glow_rgb": [
+          255,
+          120,
+          90
+        ]
+      },
+      "spec_3d": {
+        "mob_archetype": "quadruped_beast",
+        "mob_color_rgb": [
+          120,
+          90,
+          70
+        ],
+        "item_archetype": "relic_crystal",
+        "item_color_rgb": [
+          220,
+          175,
+          55
+        ]
+      },
+      "integrated_at": "2026-12-01 19:01:22"
+    },
+    {
+      "task_id": "23.6",
+      "feature_id": "feature_23_6",
+      "kind": "boss_encounter",
+      "assigned_zone": "WEST_VALLEY_LV25_35",
+      "item_id": 560,
+      "item_name": "Frammento di bonus statistici di cuccioli di boss e Cavalcat",
+      "icon_file": "icon_560.png",
+      "item_model": "prop_560.glb",
+      "mob_id": 161,
+      "mob_name": "Guardiano di bonus statistici di cuccioli di boss e Cavalcat",
+      "mob_model": "mob_161.glb",
+      "spec_2d": {
+        "archetype": "sword",
+        "primary_rgb": [
+          190,
+          60,
+          45
+        ],
+        "secondary_rgb": [
+          240,
+          195,
+          80
+        ],
+        "glow_rgb": [
+          255,
+          120,
+          90
+        ]
+      },
+      "spec_3d": {
+        "mob_archetype": "humanoid_warrior",
+        "mob_color_rgb": [
+          170,
+          55,
+          65
+        ],
+        "item_archetype": "weapon_blade",
+        "item_color_rgb": [
+          220,
+          175,
+          55
+        ]
+      },
+      "integrated_at": "2026-12-01 19:01:32"
+    }
+  ]
+}

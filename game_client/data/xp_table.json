@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "maxLevel": 150,
+  "fastCapLevel": 50,
+  "anchors": [
+    {
+      "level": 1,
+      "ttlMinutes": 2,
+      "kpm": 7
+    },
+    {
+      "level": 10,
+      "ttlMinutes": 6,
+      "kpm": 7.5
+    },
+    {
+      "level": 20,
+      "ttlMinutes": 11,
+      "kpm": 7.5
+    },
+    {
+      "level": 35,
+      "ttlMinutes": 16,
+      "kpm": 7
+    },
+    {
+      "level": 50,
+      "ttlMinutes": 22,
+      "kpm": 6.5
+    },
+    {
+      "level": 75,
+      "ttlMinutes": 45,
+      "kpm": 6
+    },
+    {
+      "level": 100,
+      "ttlMinutes": 80,
+      "kpm": 5.5
+    },
+    {
+      "level": 125,
+      "ttlMinutes": 125,
+      "kpm": 5
+    },
+    {
+      "level": 149,
+      "ttlMinutes": 180,
+      "kpm": 4.5
+    }
+  ]
+}

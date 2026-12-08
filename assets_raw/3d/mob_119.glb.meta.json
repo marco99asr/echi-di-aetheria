@@ -1,0 +1,17 @@
+{
+  "asset_id": 119,
+  "asset_name": "Guardia del Giardino Botanico",
+  "category": "monster",
+  "archetype": "humanoid_warrior",
+  "model_file": "mob_119.glb",
+  "client_path": "game_client\\assets\\models\\mob_119.glb",
+  "vertex_count": 240,
+  "triangle_count": 120,
+  "base_color": [
+    0.738,
+    0.582,
+    0.221
+  ],
+  "prompt": "dark oriental fantasy creature with plant-like features, wearing armor made of vines and leaves, wielding a staff adorned with glowing flowers",
+  "status": "EXPORTED_GLB_READY"
+}

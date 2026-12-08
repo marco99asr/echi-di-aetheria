@@ -1,0 +1,17 @@
+{
+  "asset_id": 153,
+  "asset_name": "Guardiano delle Correnti",
+  "category": "monster",
+  "archetype": "crystal_monolith",
+  "model_file": "mob_153.glb",
+  "client_path": "game_client\\assets\\models\\mob_153.glb",
+  "vertex_count": 168,
+  "triangle_count": 84,
+  "base_color": [
+    0.588,
+    0.706,
+    0.784
+  ],
+  "prompt": "dark oriental fantasy creature, a giant fish with glowing scales, tentacles, and glowing eyes",
+  "status": "EXPORTED_GLB_READY"
+}

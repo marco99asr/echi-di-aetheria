@@ -1,0 +1,14 @@
+# Normalize text files to LF in the repository; check them out with the
+# platform default line endings.
+* text=auto
+
+# Binary assets (never diff/merge/convert them).
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.glb binary
+*.gltf binary
+*.ctex binary
+*.res binary
+*.db binary
+*.bin binary

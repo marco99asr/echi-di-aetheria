@@ -1,0 +1,17 @@
+{
+  "asset_id": 102,
+  "asset_name": "Lupo delle Braci",
+  "category": "monster",
+  "archetype": "quadruped_beast",
+  "model_file": "mob_alpha_wolf.glb",
+  "client_path": "game_client\\assets\\models\\mob_alpha_wolf.glb",
+  "vertex_count": 240,
+  "triangle_count": 120,
+  "base_color": [
+    0.621,
+    0.747,
+    0.632
+  ],
+  "prompt": "large muscular wolf with fiery ember markings along its fur, snarling predator",
+  "status": "EXPORTED_GLB_READY"
+}

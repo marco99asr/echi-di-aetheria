@@ -1,0 +1,685 @@
+[
+  {
+    "id": 1,
+    "name": "Moneta Aether (Yang)",
+    "type": "currency",
+    "prompt_visual": "pile of glowing oriental bronze and gold coins engraved with arcane sun symbols, sparkling currency icon",
+    "icon_file": "icon_1.png",
+    "model_file": "yang_pile.glb",
+    "sell_value": 1
+  },
+  {
+    "id": 10,
+    "name": "Elisir di Vitalita (P)",
+    "type": "consumable",
+    "prompt_visual": "glass vial with glowing crimson red restorative elixir, dark brass stopper, health potion icon",
+    "icon_file": "icon_10.png",
+    "model_file": "red_potion.glb",
+    "health_restore": 300,
+    "sell_value": 60
+  },
+  {
+    "id": 20,
+    "name": "Elisir di Spirito (P)",
+    "type": "consumable",
+    "prompt_visual": "ornate flask filled with luminous azure sapphire spiritual liquid, mana potion icon",
+    "icon_file": "icon_20.png",
+    "model_file": "blue_potion.glb",
+    "mana_restore": 150,
+    "sell_value": 120
+  },
+  {
+    "id": 101,
+    "name": "Lama del Recluta +0",
+    "type": "weapon",
+    "slot_type": "weapon",
+    "prompt_visual": "solid steel straight broadsword, leather wrapped hilt, bronze crossguard, starter warrior sword icon",
+    "icon_file": "icon_101.png",
+    "model_file": "sword_base.glb",
+    "min_attack": 18,
+    "max_attack": 25,
+    "max_sockets": 2,
+    "sell_value": 250
+  },
+  {
+    "id": 105,
+    "name": "Lama Mezzaluna d'Argento +0",
+    "type": "weapon",
+    "slot_type": "weapon",
+    "prompt_visual": "masterpiece curved silver scimitar blade with glowing runic lunar inscriptions, legendary oriental broadsword icon",
+    "icon_file": "icon_105.png",
+    "model_file": "weapon_105.glb",
+    "min_attack": 90,
+    "max_attack": 118,
+    "max_sockets": 3,
+    "sell_value": 7500
+  },
+  {
+    "id": 201,
+    "name": "Forziere della Calamita",
+    "type": "container",
+    "prompt_visual": "heavy iron treasure chest bound in dark glowing cosmic crystal chains, ancient relic container icon",
+    "icon_file": "icon_201.png",
+    "model_file": "chest_metin.glb",
+    "sell_value": 5000
+  },
+  {
+    "id": 301,
+    "name": "Pietra del Colpo Mortale +3",
+    "type": "spirit_stone",
+    "target_slot": "weapon",
+    "prompt_visual": "jagged blood-red uncut diamond pulsing with lethal critical surge, spirit stone icon",
+    "icon_file": "icon_301.png",
+    "bonus": {
+      "crit_rate": 0.15
+    },
+    "sell_value": 15000
+  },
+  {
+    "id": 302,
+    "name": "Pietra della Perforazione +3",
+    "type": "spirit_stone",
+    "target_slot": "weapon",
+    "prompt_visual": "sharp azure quartz gem surrounded by piercing sonic needles, spirit stone icon",
+    "icon_file": "icon_302.png",
+    "bonus": {
+      "pierce_rate": 0.15
+    },
+    "sell_value": 15000
+  },
+  {
+    "id": 303,
+    "name": "Pietra della Frettolosita +3",
+    "type": "spirit_stone",
+    "target_slot": "armor",
+    "prompt_visual": "emerald wind jewel with swirling tempest streaks inside, spirit stone icon",
+    "icon_file": "icon_303.png",
+    "bonus": {
+      "speed_bonus": 1.5
+    },
+    "sell_value": 20000
+  },
+  {
+    "id": 304,
+    "name": "Pietra della Difesa +3",
+    "type": "spirit_stone",
+    "target_slot": "armor",
+    "prompt_visual": "dark granite hexagonal rune stone coated in diamond hardness shield runes, spirit stone icon",
+    "icon_file": "icon_304.png",
+    "bonus": {
+      "defense_bonus": 35
+    },
+    "sell_value": 18000
+  },
+  {
+    "id": 399,
+    "name": "Scheggia di Pietra",
+    "type": "broken_shard",
+    "prompt_visual": "cracked smoky stone fragment emitting gray soot, ruined socket filler icon",
+    "icon_file": "icon_399.png",
+    "bonus": {},
+    "sell_value": 10
+  },
+  {
+    "id": 401,
+    "name": "Papiro Consacrato",
+    "type": "consumable",
+    "prompt_visual": "golden parchment with glowing wax seal, protects item from destruction during blacksmith forging",
+    "icon_file": "icon_401.png",
+    "sell_value": 50000
+  },
+  {
+    "id": 402,
+    "name": "Papiro Spettrale",
+    "type": "consumable",
+    "prompt_visual": "ethereal blue parchment scroll that purges all broken stone shards from item sockets",
+    "icon_file": "icon_402.png",
+    "sell_value": 25000
+  },
+  {
+    "id": 501,
+    "name": "Corazza di Ferro +0",
+    "type": "armor",
+    "slot_type": "armor",
+    "prompt_visual": "heavy wrought iron breastplate with lion head engraving, oriental warrior cuirass icon",
+    "icon_file": "icon_501.png",
+    "defense": 32,
+    "max_sockets": 2,
+    "sell_value": 1200
+  },
+  {
+    "id": 502,
+    "name": "Elmo Tradizionale +0",
+    "type": "armor",
+    "slot_type": "helmet",
+    "prompt_visual": "horned iron kabuto helmet with crimson tassels, oriental protector helm icon",
+    "icon_file": "icon_502.png",
+    "defense": 15,
+    "sell_value": 800
+  },
+  {
+    "id": 503,
+    "name": "Scudo da Battaglia +0",
+    "type": "armor",
+    "slot_type": "shield",
+    "prompt_visual": "circular reinforced steel buckler with dragon motif, battle shield icon",
+    "icon_file": "icon_503.png",
+    "defense": 22,
+    "sell_value": 1000
+  },
+  {
+    "id": 504,
+    "name": "Stivali di Cuoio +0",
+    "type": "armor",
+    "slot_type": "shoes",
+    "prompt_visual": "hardened leather combat greaves with wind runes, swift leather boots icon",
+    "icon_file": "icon_504.png",
+    "defense": 8,
+    "speed_bonus": 0.8,
+    "sell_value": 600
+  },
+  {
+    "id": 505,
+    "name": "Reliquia Astrale (7.1)",
+    "type": "consumable",
+    "prompt_visual": "dark oriental fantasy magical artifact glowing with aether runes, game icon",
+    "icon_file": "icon_505.png",
+    "model_file": "prop_505.glb",
+    "sell_value": 3500
+  },
+  {
+    "id": 506,
+    "name": "Reliquia Astrale (7.1) II",
+    "type": "consumable",
+    "prompt_visual": "dark oriental fantasy magical artifact glowing with aether runes, game icon",
+    "icon_file": "icon_506.png",
+    "model_file": "prop_506.glb",
+    "sell_value": 3500
+  },
+  {
+    "id": 507,
+    "name": "Manufatto di Aetheria (7.1)",
+    "type": "consumable",
+    "prompt_visual": "mystical oriental fantasy relic icon, dark medieval style",
+    "icon_file": "icon_507.png",
+    "model_file": "prop_507.glb",
+    "sell_value": 2500
+  },
+  {
+    "id": 508,
+    "name": "Rete del Drago Celeste",
+    "type": "consumable",
+    "prompt_visual": "dark oriental fantasy icon of a glowing net with celestial runes, game icon",
+    "icon_file": "icon_508.png",
+    "model_file": "prop_508.glb",
+    "sell_value": 3500
+  },
+  {
+    "id": 509,
+    "name": "Manufatto di Aetheria (9.1)",
+    "type": "consumable",
+    "prompt_visual": "mystical oriental fantasy relic icon, dark medieval style",
+    "icon_file": "icon_509.png",
+    "model_file": "prop_509.glb",
+    "sell_value": 2500
+  },
+  {
+    "id": 510,
+    "name": "Manufatto di Aetheria (9.2)",
+    "type": "consumable",
+    "prompt_visual": "mystical oriental fantasy relic icon, dark medieval style",
+    "icon_file": "icon_510.png",
+    "model_file": "prop_510.glb",
+    "sell_value": 2500
+  },
+  {
+    "id": 511,
+    "name": "Fagotto del Banchetto",
+    "type": "consumable",
+    "prompt_visual": "dark oriental fantasy icon of a wrapped bundle with glowing runes, game icon",
+    "icon_file": "icon_511.png",
+    "model_file": "prop_511.glb",
+    "sell_value": 3500
+  },
+  {
+    "id": 512,
+    "name": "Sigillo del Duellante",
+    "type": "consumable",
+    "prompt_visual": "dark oriental fantasy icon of a seal with glowing runes, game icon",
+    "icon_file": "icon_512.png",
+    "model_file": "prop_512.glb",
+    "sell_value": 3500
+  },
+  {
+    "id": 513,
+    "name": "Rosetta Alchemica del Drago",
+    "type": "consumable",
+    "prompt_visual": "dark oriental fantasy icon of a glowing alchemical wheel with dragon runes, game icon",
+    "icon_file": "icon_513.png",
+    "model_file": "prop_513.glb",
+    "sell_value": 3500
+  },
+  {
+    "id": 514,
+    "name": "Ruota Alchimica del Drago",
+    "type": "consumable",
+    "prompt_visual": "dark oriental fantasy icon of a spinning wheel with glowing runes, a dragon scale in the center, game icon",
+    "icon_file": "icon_514.png",
+    "model_file": "prop_514.glb",
+    "sell_value": 3500
+  },
+  {
+    "id": 515,
+    "name": "Cristallo di Alchimia Drago",
+    "type": "consumable",
+    "prompt_visual": "dark oriental fantasy icon of a glowing crystal, with runes of fire, ice, earth and wind swirling around it",
+    "icon_file": "icon_515.png",
+    "model_file": "prop_515.glb",
+    "sell_value": 3500
+  },
+  {
+    "id": 516,
+    "name": "Forbici di Argento",
+    "type": "tool",
+    "prompt_visual": "dark oriental fantasy icon of silver scissors, glowing runes, game icon",
+    "icon_file": "icon_516.png",
+    "model_file": "prop_516.glb",
+    "sell_value": 1500
+  },
+  {
+    "id": 517,
+    "name": "Cofanetto di Erbe Sacre",
+    "type": "consumable",
+    "prompt_visual": "dark oriental fantasy icon of a wooden box with glowing runes, containing various herbs and flowers",
+    "icon_file": "icon_517.png",
+    "model_file": "prop_517.glb",
+    "sell_value": 3500
+  },
+  {
+    "id": 518,
+    "name": "Elixir di Chaegirab",
+    "type": "consumable",
+    "prompt_visual": "dark oriental fantasy icon of a vial filled with glowing green liquid, surrounded by runes and botanical illustrations",
+    "icon_file": "icon_518.png",
+    "model_file": "prop_518.glb",
+    "sell_value": 3500
+  },
+  {
+    "id": 519,
+    "name": "Runa dell'Aether Oscuro",
+    "type": "consumable",
+    "prompt_visual": "dark oriental fantasy icon of a glowing rune, pulsating with dark energy, game icon",
+    "icon_file": "icon_519.png",
+    "model_file": "prop_519.glb",
+    "sell_value": 3500
+  },
+  {
+    "id": 520,
+    "name": "Manufatto di Aetheria (13.2)",
+    "type": "consumable",
+    "prompt_visual": "mystical oriental fantasy relic icon, dark medieval style",
+    "icon_file": "icon_520.png",
+    "model_file": "prop_520.glb",
+    "sell_value": 2500
+  },
+  {
+    "id": 521,
+    "name": "Corazza dell'Anima Eterna",
+    "type": "armor",
+    "prompt_visual": "dark oriental fantasy armor, glowing runes, ethereal energy",
+    "icon_file": "icon_521.png",
+    "model_file": "prop_521.glb",
+    "sell_value": 15000
+  },
+  {
+    "id": 522,
+    "name": "Linea del Drago Celeste",
+    "type": "consumable",
+    "prompt_visual": "dark oriental fantasy icon of a fishing rod with glowing runes, game icon",
+    "icon_file": "icon_522.png",
+    "model_file": "prop_522.glb",
+    "sell_value": 3500
+  },
+  {
+    "id": 523,
+    "name": "Cristallo di Geomanzia",
+    "type": "consumable",
+    "prompt_visual": "dark oriental fantasy icon of a glowing crystal, runes swirling around it, game icon",
+    "icon_file": "icon_523.png",
+    "model_file": "prop_523.glb",
+    "sell_value": 3500
+  },
+  {
+    "id": 524,
+    "name": "Manufatto di Aetheria (14.3)",
+    "type": "consumable",
+    "prompt_visual": "mystical oriental fantasy relic icon, dark medieval style",
+    "icon_file": "icon_524.png",
+    "model_file": "prop_524.glb",
+    "sell_value": 2500
+  },
+  {
+    "id": 525,
+    "name": "Coda di Drago Eterico",
+    "type": "consumable",
+    "prompt_visual": "dark oriental fantasy icon of a glowing dragon tail, swirling energy, game icon",
+    "icon_file": "icon_525.png",
+    "model_file": "prop_525.glb",
+    "sell_value": 3500
+  },
+  {
+    "id": 526,
+    "name": "Cristallo di Essenza Eterica",
+    "type": "consumable",
+    "prompt_visual": "dark oriental fantasy icon of the item, glowing runes, game icon",
+    "icon_file": "icon_526.png",
+    "model_file": "prop_526.glb",
+    "sell_value": 3500
+  },
+  {
+    "id": 527,
+    "name": "Cristallo di Anima Eterica",
+    "type": "consumable",
+    "prompt_visual": "dark oriental fantasy icon of a glowing crystal, runes swirling around it, game icon",
+    "icon_file": "icon_527.png",
+    "model_file": "prop_527.glb",
+    "sell_value": 3500
+  },
+  {
+    "id": 528,
+    "name": "Cristallo di Anima Eterna",
+    "type": "consumable",
+    "prompt_visual": "dark oriental fantasy icon of a glowing crystal, runes swirling around it, game icon",
+    "icon_file": "icon_528.png",
+    "model_file": "prop_528.glb",
+    "sell_value": 3500
+  },
+  {
+    "id": 529,
+    "name": "Cristallo di Evocazione",
+    "type": "consumable",
+    "prompt_visual": "dark oriental fantasy icon of a crystal with glowing runes, game icon",
+    "icon_file": "icon_529.png",
+    "model_file": "prop_529.glb",
+    "sell_value": 15000
+  },
+  {
+    "id": 530,
+    "name": "Manufatto di Aetheria (15.6)",
+    "type": "consumable",
+    "prompt_visual": "mystical oriental fantasy relic icon, dark medieval style",
+    "icon_file": "icon_530.png",
+    "model_file": "prop_530.glb",
+    "sell_value": 2500
+  },
+  {
+    "id": 531,
+    "name": "Sigillo del Santuario Oscuro",
+    "type": "consumable",
+    "prompt_visual": "dark oriental fantasy icon of a glowing sigil with runes, game icon",
+    "icon_file": "icon_531.png",
+    "model_file": "prop_531.glb",
+    "sell_value": 3500
+  },
+  {
+    "id": 532,
+    "name": "Manufatto di Aetheria (16.2)",
+    "type": "consumable",
+    "prompt_visual": "mystical oriental fantasy relic icon, dark medieval style",
+    "icon_file": "icon_532.png",
+    "model_file": "prop_532.glb",
+    "sell_value": 2500
+  },
+  {
+    "id": 533,
+    "name": "Runestone di Assedio Imperiale",
+    "type": "consumable",
+    "prompt_visual": "dark oriental fantasy icon of a glowing runestone, inscribed with ancient symbols of war and siege",
+    "icon_file": "icon_533.png",
+    "model_file": "prop_533.glb",
+    "sell_value": 3500
+  },
+  {
+    "id": 534,
+    "name": "Talismano dell'Anima Incandescente",
+    "type": "consumable",
+    "prompt_visual": "dark oriental fantasy icon of a glowing rune, surrounded by swirling flames, game icon",
+    "icon_file": "icon_534.png",
+    "model_file": "prop_534.glb",
+    "sell_value": 3500
+  },
+  {
+    "id": 535,
+    "name": "Talismano di Fuoco Ardente",
+    "type": "consumable",
+    "prompt_visual": "dark oriental fantasy icon of a glowing talisman with fiery runes, game icon",
+    "icon_file": "icon_535.png",
+    "model_file": "prop_535.glb",
+    "sell_value": 3500
+  },
+  {
+    "id": 536,
+    "name": "Robe del Maestro Stola",
+    "type": "consumable",
+    "prompt_visual": "dark oriental fantasy icon of a flowing robe with glowing runes, game icon",
+    "icon_file": "icon_536.png",
+    "model_file": "prop_536.glb",
+    "sell_value": 3500
+  },
+  {
+    "id": 537,
+    "name": "Manufatto di Aetheria (18.1)",
+    "type": "consumable",
+    "prompt_visual": "mystical oriental fantasy relic icon, dark medieval style",
+    "icon_file": "icon_537.png",
+    "model_file": "prop_537.glb",
+    "sell_value": 2500
+  },
+  {
+    "id": 538,
+    "name": "Manufatto di Aetheria (18.2)",
+    "type": "consumable",
+    "prompt_visual": "mystical oriental fantasy relic icon, dark medieval style",
+    "icon_file": "icon_538.png",
+    "model_file": "prop_538.glb",
+    "sell_value": 2500
+  },
+  {
+    "id": 539,
+    "name": "Cristallo di Risveglio Dottrinale",
+    "type": "consumable",
+    "prompt_visual": "dark oriental fantasy icon of a glowing crystal with runes, emanating a soft light, game icon",
+    "icon_file": "icon_539.png",
+    "model_file": "prop_539.glb",
+    "sell_value": 3500
+  },
+  {
+    "id": 540,
+    "name": "Manufatto di Aetheria (19.1)",
+    "type": "consumable",
+    "prompt_visual": "mystical oriental fantasy relic icon, dark medieval style",
+    "icon_file": "icon_540.png",
+    "model_file": "prop_540.glb",
+    "sell_value": 2500
+  },
+  {
+    "id": 541,
+    "name": "Ruota Alchemica del Drago",
+    "type": "consumable",
+    "prompt_visual": "dark oriental fantasy icon of a spinning wheel with glowing runes, surrounded by swirling energy",
+    "icon_file": "icon_541.png",
+    "model_file": "prop_541.glb",
+    "sell_value": 3500
+  },
+  {
+    "id": 542,
+    "name": "Manufatto di Aetheria (19.3)",
+    "type": "consumable",
+    "prompt_visual": "mystical oriental fantasy relic icon, dark medieval style",
+    "icon_file": "icon_542.png",
+    "model_file": "prop_542.glb",
+    "sell_value": 2500
+  },
+  {
+    "id": 543,
+    "name": "Manufatto di Aetheria (20.1)",
+    "type": "consumable",
+    "prompt_visual": "mystical oriental fantasy relic icon, dark medieval style",
+    "icon_file": "icon_543.png",
+    "model_file": "prop_543.glb",
+    "sell_value": 2500
+  },
+  {
+    "id": 544,
+    "name": "Frammento di Anima Eterica",
+    "type": "consumable",
+    "prompt_visual": "dark oriental fantasy icon of a glowing, ethereal fragment, runes swirling around it, game icon",
+    "icon_file": "icon_544.png",
+    "model_file": "prop_544.glb",
+    "sell_value": 3500
+  },
+  {
+    "id": 545,
+    "name": "Vaso di Aetheria",
+    "type": "consumable",
+    "prompt_visual": "dark oriental fantasy icon of a glowing vase with swirling runes, game icon",
+    "icon_file": "icon_545.png",
+    "model_file": "prop_545.glb",
+    "sell_value": 3500
+  },
+  {
+    "id": 546,
+    "name": "Manufatto di Aetheria (21.1)",
+    "type": "consumable",
+    "prompt_visual": "mystical oriental fantasy relic icon, dark medieval style",
+    "icon_file": "icon_546.png",
+    "model_file": "prop_546.glb",
+    "sell_value": 2500
+  },
+  {
+    "id": 547,
+    "name": "Cristallo di Tormento Aetherico",
+    "type": "consumable",
+    "prompt_visual": "dark oriental fantasy icon of a glowing crystal with runes, game icon",
+    "icon_file": "icon_547.png",
+    "model_file": "prop_547.glb",
+    "sell_value": 3500
+  },
+  {
+    "id": 548,
+    "name": "Manufatto di Aetheria (21.3)",
+    "type": "consumable",
+    "prompt_visual": "mystical oriental fantasy relic icon, dark medieval style",
+    "icon_file": "icon_548.png",
+    "model_file": "prop_548.glb",
+    "sell_value": 2500
+  },
+  {
+    "id": 549,
+    "name": "Bracciale dell'Anima Eterna",
+    "type": "accessory",
+    "prompt_visual": "dark oriental fantasy icon of a glowing braccialet with runes, game icon",
+    "icon_file": "icon_549.png",
+    "model_file": "prop_549.glb",
+    "sell_value": 5000
+  },
+  {
+    "id": 550,
+    "name": "Aegis dell'Eroe Oscuro",
+    "type": "consumable",
+    "prompt_visual": "dark oriental fantasy icon of a glowing, obsidian shield with runes, game icon",
+    "icon_file": "icon_550.png",
+    "model_file": "prop_550.glb",
+    "sell_value": 3500
+  },
+  {
+    "id": 551,
+    "name": "Aegis di Azrael",
+    "type": "consumable",
+    "prompt_visual": "dark oriental fantasy icon of a glowing azrael's eye encased in a black shield, game icon",
+    "icon_file": "icon_551.png",
+    "model_file": "prop_551.glb",
+    "sell_value": 3500
+  },
+  {
+    "id": 552,
+    "name": "Rete di Aetheria",
+    "type": "consumable",
+    "prompt_visual": "dark oriental fantasy icon of a shimmering net, glowing runes, game icon",
+    "icon_file": "icon_552.png",
+    "model_file": "prop_552.glb",
+    "sell_value": 3500
+  },
+  {
+    "id": 553,
+    "name": "Manufatto di Aetheria (22.2)",
+    "type": "consumable",
+    "prompt_visual": "mystical oriental fantasy relic icon, dark medieval style",
+    "icon_file": "icon_553.png",
+    "model_file": "prop_553.glb",
+    "sell_value": 2500
+  },
+  {
+    "id": 554,
+    "name": "Cristallo di Aetheria Incandescente",
+    "type": "consumable",
+    "prompt_visual": "dark oriental fantasy icon of a glowing crystal with runes, game icon",
+    "icon_file": "icon_554.png",
+    "model_file": "prop_554.glb",
+    "sell_value": 3500
+  },
+  {
+    "id": 555,
+    "name": "Manufatto di Aetheria (23.1)",
+    "type": "consumable",
+    "prompt_visual": "mystical oriental fantasy relic icon, dark medieval style",
+    "icon_file": "icon_555.png",
+    "model_file": "prop_555.glb",
+    "sell_value": 2500
+  },
+  {
+    "id": 556,
+    "name": "Osso di Evocazione Ancestrale",
+    "type": "consumable",
+    "prompt_visual": "dark oriental fantasy icon of a glowing bone, runes swirling around it, game icon",
+    "icon_file": "icon_556.png",
+    "model_file": "prop_556.glb",
+    "sell_value": 3500
+  },
+  {
+    "id": 557,
+    "name": "Soffitto di Ombra Eterica",
+    "type": "consumable",
+    "prompt_visual": "dark oriental fantasy icon of a glowing, ethereal roof, runes swirling within, game icon",
+    "icon_file": "icon_557.png",
+    "model_file": "prop_557.glb",
+    "sell_value": 3500
+  },
+  {
+    "id": 558,
+    "name": "Frammento di sistema di fusione per ottenere le Cavalcature",
+    "type": "material",
+    "prompt_visual": "dark oriental fantasy icon of a relic named sistema di fusione per ottenere le Cavalcature E, glowing runes, game icon",
+    "icon_file": "icon_558.png",
+    "model_file": "prop_558.glb",
+    "sell_value": 5340
+  },
+  {
+    "id": 559,
+    "name": "Frammento di le abilità speciali delle Cavalcature Eroiche",
+    "type": "material",
+    "prompt_visual": "dark oriental fantasy icon of a relic named le abilità speciali delle Cavalcature Eroiche, glowing runes, game icon",
+    "icon_file": "icon_559.png",
+    "model_file": "prop_559.glb",
+    "sell_value": 5520
+  },
+  {
+    "id": 560,
+    "name": "Frammento di bonus statistici di cuccioli di boss e Cavalcat",
+    "type": "weapon",
+    "prompt_visual": "dark oriental fantasy icon of a relic named bonus statistici di cuccioli di boss e Cavalcatu, glowing runes, game icon",
+    "icon_file": "icon_560.png",
+    "model_file": "prop_560.glb",
+    "sell_value": 5700
+  }
+]

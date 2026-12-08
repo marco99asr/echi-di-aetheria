@@ -1,0 +1,55 @@
+[
+  {
+    "id": 1,
+    "name": "Taglio a Tre Vie",
+    "class": "WARRIOR_BODY",
+    "type": "attack_combo",
+    "mp_cost": 45,
+    "cooldown_sec": 12.0,
+    "hits": 3,
+    "damage_multiplier": 1.45,
+    "aoe_radius": 2.5,
+    "description": "Una sequenza fulminea di tre fendenti consecutivi che sventrano il bersaglio principale.",
+    "icon_file": "skill_three_way_cut.png"
+  },
+  {
+    "id": 2,
+    "name": "Vortice della Spada",
+    "class": "WARRIOR_BODY",
+    "type": "attack_aoe",
+    "mp_cost": 65,
+    "cooldown_sec": 15.0,
+    "hits": 1,
+    "damage_multiplier": 2.20,
+    "aoe_radius": 5.0,
+    "knockback_force": 4.0,
+    "description": "Una rotazione devastante a 360 gradi che scaglia lontano tutti i mostri circostanti.",
+    "icon_file": "skill_sword_vortex.png"
+  },
+  {
+    "id": 3,
+    "name": "Aura della Spada",
+    "class": "WARRIOR_BODY",
+    "type": "buff_self",
+    "mp_cost": 90,
+    "cooldown_sec": 60.0,
+    "duration_sec": 60.0,
+    "bonus_attack_flat": 75,
+    "bonus_attack_str_ratio": 1.5,
+    "description": "Avvolge la lama in un'aura fiammeggiante cremisi, incrementando enormemente il potere d'attacco.",
+    "icon_file": "skill_aura_sword.png"
+  },
+  {
+    "id": 4,
+    "name": "Corpo Forte",
+    "class": "WARRIOR_MENTAL",
+    "type": "buff_self",
+    "mp_cost": 85,
+    "cooldown_sec": 60.0,
+    "duration_sec": 60.0,
+    "bonus_defense_flat": 85,
+    "immunity_knockback": true,
+    "description": "Irrobustisce la muscolatura come ferro grezzo, aumentando la difesa e rendendo immuni a cadute.",
+    "icon_file": "skill_strong_body.png"
+  }
+]

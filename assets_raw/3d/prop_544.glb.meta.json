@@ -1,0 +1,17 @@
+{
+  "asset_id": 544,
+  "asset_name": "Frammento di Anima Eterica",
+  "category": "consumable",
+  "archetype": "relic_crystal",
+  "model_file": "prop_544.glb",
+  "client_path": "game_client\\assets\\models\\prop_544.glb",
+  "vertex_count": 72,
+  "triangle_count": 36,
+  "base_color": [
+    1.0,
+    0.784,
+    0.392
+  ],
+  "prompt": "dark oriental fantasy icon of a glowing, ethereal fragment, runes swirling around it, game icon",
+  "status": "EXPORTED_GLB_READY"
+}

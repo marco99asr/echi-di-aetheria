@@ -1,0 +1,17 @@
+{
+  "asset_id": 115,
+  "asset_name": "Guardiano del Fuoco Alchemico",
+  "category": "monster",
+  "archetype": "humanoid_warrior",
+  "model_file": "mob_115.glb",
+  "client_path": "game_client\\assets\\models\\mob_115.glb",
+  "vertex_count": 240,
+  "triangle_count": 120,
+  "base_color": [
+    0.594,
+    0.847,
+    0.624
+  ],
+  "prompt": "dark oriental fantasy creature with glowing runes, wielding a flaming alchemical staff, game icon",
+  "status": "EXPORTED_GLB_READY"
+}

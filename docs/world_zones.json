@@ -1,0 +1,235 @@
+{
+  "world_name": "Continente di Aetheria - Regione Imperiale di Solaris",
+  "map_size": {
+    "width": 200,
+    "depth": 200
+  },
+  "zones": [
+    {
+      "id": "SAFE_VILLAGE_SOLARIS",
+      "name": "Piazza Imperiale di Solaris [Zona Sicura]",
+      "sector": "CENTER",
+      "center": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -2.0
+      },
+      "bounds": {
+        "min_x": -12.0,
+        "max_x": 12.0,
+        "min_z": -14.0,
+        "max_z": 8.0
+      },
+      "min_level": 0,
+      "max_level": 0,
+      "is_safe_zone": true,
+      "ground_color": [
+        0.58,
+        0.52,
+        0.4
+      ],
+      "npcs": [
+        {
+          "name": "Mastro Forgiatore",
+          "role": "Fabbro (+0..+9)",
+          "x": 8.0,
+          "z": -5.0
+        },
+        {
+          "name": "Biologo Chaegirab",
+          "role": "Ricerca Botanica",
+          "x": -8.0,
+          "z": -5.0
+        },
+        {
+          "name": "Custode del Portale",
+          "role": "Teletrasporto & Torre",
+          "x": 0.0,
+          "z": -10.0
+        }
+      ],
+      "assigned_mobs": []
+    },
+    {
+      "id": "SOUTH_PLAINS_LV1_10",
+      "name": "Prateria dei Segugi [Lv. 1-10]",
+      "sector": "SOUTH",
+      "center": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 24.0
+      },
+      "bounds": {
+        "min_x": -24.0,
+        "max_x": 24.0,
+        "min_z": 12.0,
+        "max_z": 48.0
+      },
+      "min_level": 1,
+      "max_level": 10,
+      "is_safe_zone": false,
+      "monolith_tier": 1,
+      "monolith_pos": {
+        "x": 0.0,
+        "z": 15.0
+      },
+      "ground_color": [
+        0.24,
+        0.42,
+        0.22
+      ],
+      "assigned_mobs": [
+        101,
+        102
+      ]
+    },
+    {
+      "id": "EAST_FOREST_LV11_24",
+      "name": "Bosco Cremisi delle Fiere [Lv. 11-24]",
+      "sector": "EAST",
+      "center": {
+        "x": 52.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "bounds": {
+        "min_x": 28.0,
+        "max_x": 82.0,
+        "min_z": -30.0,
+        "max_z": 30.0
+      },
+      "min_level": 11,
+      "max_level": 24,
+      "is_safe_zone": false,
+      "monolith_tier": 2,
+      "monolith_pos": {
+        "x": 52.0,
+        "z": 0.0
+      },
+      "ground_color": [
+        0.42,
+        0.26,
+        0.18
+      ],
+      "assigned_mobs": [
+        156,
+        103,
+        104,
+        108,
+        110,
+        111,
+        121,
+        125,
+        131,
+        133,
+        138,
+        139,
+        141,
+        143,
+        144,
+        147,
+        149,
+        154,
+        159,
+        160
+      ]
+    },
+    {
+      "id": "WEST_VALLEY_LV25_35",
+      "name": "Valle degli Orchi & Santuari [Lv. 25-35]",
+      "sector": "WEST",
+      "center": {
+        "x": -52.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "bounds": {
+        "min_x": -82.0,
+        "max_x": -28.0,
+        "min_z": -30.0,
+        "max_z": 30.0
+      },
+      "min_level": 25,
+      "max_level": 35,
+      "is_safe_zone": false,
+      "monolith_tier": 3,
+      "monolith_pos": {
+        "x": -52.0,
+        "z": 0.0
+      },
+      "ground_color": [
+        0.45,
+        0.38,
+        0.25
+      ],
+      "assigned_mobs": [
+        157,
+        158,
+        105,
+        106,
+        107,
+        109,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        122,
+        123,
+        124,
+        126,
+        127,
+        128,
+        129,
+        130,
+        132,
+        134,
+        135,
+        136,
+        137,
+        142,
+        145,
+        146,
+        148,
+        150,
+        151,
+        152,
+        153,
+        155,
+        161
+      ]
+    },
+    {
+      "id": "NORTH_ABYSS_LV36_99",
+      "name": "Terre Oscure dell'Aether & Catacombe [Lv. 36+]",
+      "sector": "NORTH",
+      "center": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -52.0
+      },
+      "bounds": {
+        "min_x": -34.0,
+        "max_x": 34.0,
+        "min_z": -84.0,
+        "max_z": -26.0
+      },
+      "min_level": 36,
+      "max_level": 120,
+      "is_safe_zone": false,
+      "ground_color": [
+        0.22,
+        0.16,
+        0.28
+      ],
+      "assigned_mobs": [
+        9001,
+        140
+      ]
+    }
+  ]
+}

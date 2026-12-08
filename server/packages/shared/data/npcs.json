@@ -1,0 +1,309 @@
+{
+  "version": 1,
+  "npcs": [
+    {
+      "id": "npc_solaris_blacksmith",
+      "name": "Hakon dell'Anima di Ferro",
+      "role": "blacksmith",
+      "zoneId": "village_solaris_1",
+      "pos": { "x": 8, "y": 0, "z": 2 },
+      "description": "Un uomo massiccio dalla pelle segnata dalla fuliggine e da un martello che brucia di calore interno.",
+      "baseStats": { "hp": 1000, "mp": 50, "defense": 200 },
+      "interactable": true,
+      "dialogueNodes": [
+        {
+          "id": "d1",
+          "text": "Benvenuto nella forgia di Solaris. Cerchi una lama templata nel cuore del sole?",
+          "options": [{ "label": "Mostrami le tue merci", "nextId": "d2" }]
+        },
+        {
+          "id": "d2",
+          "text": "Ho lame per ogni eroe. Dalla 'Taglia-Sole' all'umile 'Porta-d'Alba'.",
+          "options": [{ "label": "Parlami della Taglia-Sole", "nextId": "d3" }]
+        },
+        {
+          "id": "d3",
+          "text": "Fu temperata nella Grande Caldera. Solo i più forti ne reggono il peso.",
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": "npc_solaris_alchemist",
+      "name": "Elora della Fiamma",
+      "role": "alchemist",
+      "zoneId": "village_solaris_1",
+      "pos": { "x": -6, "y": 0, "z": 5 },
+      "description": "Una donna slanciata dagli occhi come fiamme danzanti. Profuma di zolfo e rosmarino.",
+      "baseStats": { "hp": 600, "mp": 200, "defense": 50 },
+      "interactable": true,
+      "dialogueNodes": [
+        {
+          "id": "d1",
+          "text": "Il fuoco brucia più forte oggi. Cerchi un elisir per resistere al calore?",
+          "options": [{ "label": "Che elisir hai?", "nextId": "d2" }]
+        },
+        {
+          "id": "d2",
+          "text": "Ho l'Elisir di Vitalità e l'Essenza di Spirito. Scegli con saggezza.",
+          "options": [{ "label": "Prendo l'Elisir di Vitalità", "nextId": "d3" }]
+        },
+        {
+          "id": "d3",
+          "text": "Scelta pratica. Bevilo prima che il sole tocchi il suo zenit.",
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": "npc_solaris_instructor",
+      "name": "Maestro Kaelen",
+      "role": "instructor",
+      "zoneId": "village_solaris_1",
+      "pos": { "x": 0, "y": 0, "z": -8 },
+      "description": "Un anziano dal volto cicatrizzato e dalla voce che porta il peso di mille battaglie.",
+      "baseStats": { "hp": 800, "mp": 400, "defense": 150 },
+      "interactable": true,
+      "dialogueNodes": [
+        {
+          "id": "d1",
+          "text": "La forza nulla senza disciplina. Sei pronto a imparare la via di Solaris?",
+          "options": [{ "label": "Sono pronto", "nextId": "d2" }]
+        },
+        {
+          "id": "d2",
+          "text": "Bene. La prima lezione è il Cleave: colpisci con il cuore, non con le mani.",
+          "options": [{ "label": "Cos'è il Cleave?", "nextId": "d3" }]
+        },
+        {
+          "id": "d3",
+          "text": "È la firma del nostro regno: un'ampia rotazione che spezza gli scudi di molti nemici.",
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": "npc_solaris_guard",
+      "name": "Capitano Valerio",
+      "role": "guard",
+      "zoneId": "village_solaris_1",
+      "pos": { "x": 0, "y": 0, "z": -20 },
+      "description": "Un severo soldato in lucente armatura cremisi, alto e rigido presso la porta.",
+      "baseStats": { "hp": 1500, "mp": 0, "defense": 400 },
+      "interactable": true,
+      "dialogueNodes": [
+        {
+          "id": "d1",
+          "text": "Dichiara i tuoi affari a Solaris, viaggiatore.",
+          "options": [{ "label": "Sono qui per addestrarmi", "nextId": "d2" }]
+        },
+        {
+          "id": "d2",
+          "text": "Allora sei il benvenuto. Tieni la lama nel fodero, salvo che giunga la Calamità.",
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": "npc_kharun_blacksmith",
+      "name": "Batzul il Bronzo",
+      "role": "blacksmith",
+      "zoneId": "village_kharun_1",
+      "pos": { "x": 7, "y": 0, "z": 3 },
+      "description": "Un fabbro tozzo e largo come un barrile, con braccia coperte di cicatrici da scintilla.",
+      "baseStats": { "hp": 1200, "mp": 30, "defense": 280 },
+      "interactable": true,
+      "dialogueNodes": [
+        {
+          "id": "d1",
+          "text": "Il bronzo di Kharun non si spezza: si piega e ritorna. Che forgiamo?",
+          "options": [{ "label": "Voglio un'armatura", "nextId": "d2" }]
+        },
+        {
+          "id": "d2",
+          "text": "Scogliera di Bronzo: placche d'ocra saldate con resina di steppa. Regge come la tenda del Khan.",
+          "options": [{ "label": "Parlami della Scogliera di Bronzo", "nextId": "d3" }]
+        },
+        {
+          "id": "d3",
+          "text": "Ogni placca è piegata a mano sotto la luna. Porta la benedizione delle greggi.",
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": "npc_kharun_alchemist",
+      "name": "Airin Sciamana delle Steppe",
+      "role": "alchemist",
+      "zoneId": "village_kharun_1",
+      "pos": { "x": -5, "y": 0, "z": 6 },
+      "description": "Una donna anziana avvolta in pelli e amuleti; i suoi barattoli contengono polveri d'ocra fumante.",
+      "baseStats": { "hp": 650, "mp": 230, "defense": 60 },
+      "interactable": true,
+      "dialogueNodes": [
+        {
+          "id": "d1",
+          "text": "Le steppe donano erbe forti. Bevi il Latte di Giada, o la Tisana del Vento?",
+          "options": [{ "label": "Il Latte di Giada", "nextId": "d2" }]
+        },
+        {
+          "id": "d2",
+          "text": "Buona scelta. Fortifica le ossa come le tende del Khan: il vento non le piega.",
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": "npc_kharun_instructor",
+      "name": "Maestro Temuun",
+      "role": "instructor",
+      "zoneId": "village_kharun_1",
+      "pos": { "x": 0, "y": 0, "z": -9 },
+      "description": "Un uomo magro dagli occhi a fessura, che si muove come il vento tra le erbe alte.",
+      "baseStats": { "hp": 850, "mp": 380, "defense": 140 },
+      "interactable": true,
+      "dialogueNodes": [
+        {
+          "id": "d1",
+          "text": "La forza dei cavalli non è nei muscoli, ma nel respiro. Impara il ritmo della steppe.",
+          "options": [{ "label": "Insegnami", "nextId": "d2" }]
+        },
+        {
+          "id": "d2",
+          "text": "Il passo del Grifone: tre colpi, un respiro. Il nemico crolla prima di accorgersi.",
+          "options": [{ "label": "Il passo del Grifone?", "nextId": "d3" }]
+        },
+        {
+          "id": "d3",
+          "text": "È l'antica arte dei Khan. Velocità che nessuno guida, forza che nessuno vede arrivare.",
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": "npc_kharun_guard",
+      "name": "Sentinella Jagai",
+      "role": "guard",
+      "zoneId": "village_kharun_1",
+      "pos": { "x": 0, "y": 0, "z": -21 },
+      "description": "Una guardia in corazza di cuoio borchiato, coperta di fiocchi di feltro ocra.",
+      "baseStats": { "hp": 1250, "mp": 0, "defense": 320 },
+      "interactable": true,
+      "dialogueNodes": [
+        {
+          "id": "d1",
+          "text": "Fermati. Le steppe non perdonano gli intrusi.",
+          "options": [{ "label": "Vengo in pace", "nextId": "d2" }]
+        },
+        {
+          "id": "d2",
+          "text": "Procedi con prudenza. Il Bastione di Giada veglia su chi rispetta le leggi del Khan.",
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": "npc_lunaris_blacksmith",
+      "name": "Silas del Gelo",
+      "role": "blacksmith",
+      "zoneId": "village_lunaris_1",
+      "pos": { "x": 6, "y": 0, "z": 4 },
+      "description": "Un uomo pallido dai capelli come la luce di luna. La sua forgia brucia di fiamma azzurra.",
+      "baseStats": { "hp": 800, "mp": 100, "defense": 150 },
+      "interactable": true,
+      "dialogueNodes": [
+        {
+          "id": "d1",
+          "text": "La precisione è l'anima della lama. Cerchi un'arma di luce lunare?",
+          "options": [{ "label": "Mostrami il tuo lavoro", "nextId": "d2" }]
+        },
+        {
+          "id": "d2",
+          "text": "Forgo aghi d'acciaio. Colpiscono alla velocità della brezza invernale.",
+          "options": [{ "label": "Il Pungiluna?", "nextId": "d3" }]
+        },
+        {
+          "id": "d3",
+          "text": "Uno stocco di grazia incomparabile. Trova le lacune dell'armatura prima che il nemico batta le palpebre.",
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": "npc_lunaris_alchemist",
+      "name": "Mira la Tessitrice",
+      "role": "alchemist",
+      "zoneId": "village_lunaris_1",
+      "pos": { "x": -7, "y": 0, "z": 3 },
+      "description": "Tesse essenze in liquidi. Il suo negozio è pieno di barattoli di fluidi scintillanti.",
+      "baseStats": { "hp": 600, "mp": 250, "defense": 50 },
+      "interactable": true,
+      "dialogueNodes": [
+        {
+          "id": "d1",
+          "text": "La luna rivela ciò che il sole nasconde. Cerchi la chiarezza dello Spirito?",
+          "options": [{ "label": "Cosa offri?", "nextId": "d2" }]
+        },
+        {
+          "id": "d2",
+          "text": "La Chiarezza di Spirito e la Bibita della Velocità.",
+          "options": [{ "label": "Prendo la Bibita della Velocità", "nextId": "d3" }]
+        },
+        {
+          "id": "d3",
+          "text": "Scelta rapida per un popolo rapido.",
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": "npc_lunaris_instructor",
+      "name": "Maestra Selene",
+      "role": "instructor",
+      "zoneId": "village_lunaris_1",
+      "pos": { "x": 0, "y": 0, "z": -7 },
+      "description": "Una donna elegante che si muove con una fluidità quasi soprannaturale.",
+      "baseStats": { "hp": 700, "mp": 500, "defense": 120 },
+      "interactable": true,
+      "dialogueNodes": [
+        {
+          "id": "d1",
+          "text": "La vera potenza non è nel colpo, ma nel momento prima.",
+          "options": [{ "label": "Insegnami", "nextId": "d2" }]
+        },
+        {
+          "id": "d2",
+          "text": "Concentrati sul respiro. La via della Luna è ritmo e flusso.",
+          "options": [{ "label": "Lo stile di Lunaris?", "nextId": "d3" }]
+        },
+        {
+          "id": "d3",
+          "text": "È la danza dell'ombra. Muoviti come acqua, colpisci come brina.",
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": "npc_lunaris_guard",
+      "name": "Sentinella Vane",
+      "role": "guard",
+      "zoneId": "village_lunaris_1",
+      "pos": { "x": 0, "y": 0, "z": -19 },
+      "description": "Una guardia in piastre d'argento, gli occhi che scandiscono costantemente l'orizzonte.",
+      "baseStats": { "hp": 1200, "mp": 0, "defense": 300 },
+      "interactable": true,
+      "dialogueNodes": [
+        {
+          "id": "d1",
+          "text": "La luna osserva. Hai il permesso di entrare?",
+          "options": [{ "label": "Sono un viaggiatore", "nextId": "d2" }]
+        },
+        {
+          "id": "d2",
+          "text": "Sii silenzioso e vigile. La pace di Lunaris è sacra.",
+          "options": []
+        }
+      ]
+    }
+  ]
+}

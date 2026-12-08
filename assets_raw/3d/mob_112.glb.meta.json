@@ -1,0 +1,17 @@
+{
+  "asset_id": 112,
+  "asset_name": "Mercante del Banchetto",
+  "category": "monster",
+  "archetype": "humanoid_warrior",
+  "model_file": "mob_112.glb",
+  "client_path": "game_client\\assets\\models\\mob_112.glb",
+  "vertex_count": 240,
+  "triangle_count": 120,
+  "base_color": [
+    0.865,
+    0.259,
+    0.744
+  ],
+  "prompt": "dark oriental fantasy creature with a merchant's stall, adorned with lanterns and exotic goods",
+  "status": "EXPORTED_GLB_READY"
+}

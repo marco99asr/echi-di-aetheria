@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "tables": [
+    {
+      "id": "lt_village_beasts",
+      "yang": { "min": 18, "max": 70 },
+      "guaranteed": [],
+      "groups": [
+        {
+          "rolls": 1,
+          "chance": 0.45,
+          "entries": [
+            { "item": "potion_red_s", "weight": 55, "qty": [1, 3] },
+            { "item": "mat_iron_shard", "weight": 25, "qty": [1, 2] },
+            { "item": "mat_wolf_fur_plus", "weight": 15, "qty": [1, 1] },
+            { "item": "sword_broad", "weight": 5, "qty": [1, 1] }
+          ]
+        }
+      ],
+      "rare": []
+    },
+    {
+      "id": "lt_monolith_sorrow",
+      "yang": { "min": 400, "max": 750 },
+      "guaranteed": ["potion_red_l"],
+      "groups": [
+        {
+          "rolls": 2,
+          "chance": 0.85,
+          "entries": [
+            { "item": "book_sword_aura", "weight": 35, "qty": [1, 1] },
+            { "item": "stone_deathblow_3", "weight": 25, "qty": [1, 1] },
+            { "item": "sword_broad", "weight": 20, "qty": [1, 1] },
+            { "item": "mat_white_pearl", "weight": 12, "qty": [1, 1] },
+            { "item": "scroll_blessed", "weight": 8, "qty": [1, 1] }
+          ]
+        }
+      ],
+      "rare": [
+        {
+          "item": "scroll_blessed",
+          "chance": 0.08,
+          "pityKey": "monolith_sorrow_scroll",
+          "pityStep": 0.04,
+          "hardPityKills": 25
+        }
+      ]
+    },
+    {
+      "id": "lt_monolith_battle",
+      "yang": { "min": 900, "max": 1600 },
+      "guaranteed": ["book_sword_aura"],
+      "groups": [
+        {
+          "rolls": 2,
+          "chance": 0.9,
+          "entries": [
+            { "item": "stone_deathblow_3", "weight": 30, "qty": [1, 1] },
+            { "item": "mat_blue_pearl", "weight": 25, "qty": [1, 1] },
+            { "item": "scroll_blessed", "weight": 20, "qty": [1, 1] },
+            { "item": "greatsword_crescent", "weight": 15, "qty": [1, 1] },
+            { "item": "armor_black_steel", "weight": 10, "qty": [1, 1] }
+          ]
+        }
+      ],
+      "rare": [
+        {
+          "item": "armor_black_steel",
+          "chance": 0.05,
+          "pityKey": "monolith_battle_armor",
+          "pityStep": 0.02,
+          "hardPityKills": 40
+        },
+        {
+          "item": "mat_red_pearl",
+          "chance": 0.04,
+          "pityKey": "monolith_battle_red_pearl",
+          "pityStep": 0.02,
+          "hardPityKills": 50
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "asset_id": 118,
+  "asset_name": "Spettro di Ghiaccio",
+  "category": "monster",
+  "archetype": "humanoid_warrior",
+  "model_file": "mob_118.glb",
+  "client_path": "game_client\\assets\\models\\mob_118.glb",
+  "vertex_count": 240,
+  "triangle_count": 120,
+  "base_color": [
+    0.824,
+    0.915,
+    0.694
+  ],
+  "prompt": "dark oriental fantasy creature, a translucent humanoid figure made of ice with glowing blue eyes",
+  "status": "EXPORTED_GLB_READY"
+}

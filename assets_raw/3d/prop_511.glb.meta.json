@@ -1,0 +1,17 @@
+{
+  "asset_id": 511,
+  "asset_name": "Fagotto del Banchetto",
+  "category": "consumable",
+  "archetype": "relic_crystal",
+  "model_file": "prop_511.glb",
+  "client_path": "game_client\\assets\\models\\prop_511.glb",
+  "vertex_count": 72,
+  "triangle_count": 36,
+  "base_color": [
+    0.547,
+    0.615,
+    0.238
+  ],
+  "prompt": "dark oriental fantasy icon of a wrapped bundle with glowing runes, game icon",
+  "status": "EXPORTED_GLB_READY"
+}

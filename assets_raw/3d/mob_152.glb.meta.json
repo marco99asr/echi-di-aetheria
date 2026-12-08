@@ -1,0 +1,17 @@
+{
+  "asset_id": 152,
+  "asset_name": "Guardiano del Silenzio",
+  "category": "monster",
+  "archetype": "humanoid_warrior",
+  "model_file": "mob_152.glb",
+  "client_path": "game_client\\assets\\models\\mob_152.glb",
+  "vertex_count": 240,
+  "triangle_count": 120,
+  "base_color": [
+    0.471,
+    0.392,
+    0.706
+  ],
+  "prompt": "dark oriental fantasy creature with ethereal wings and glowing runes, resembling a spectral guardian",
+  "status": "EXPORTED_GLB_READY"
+}

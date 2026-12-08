@@ -1,0 +1,17 @@
+{
+  "asset_id": 105,
+  "asset_name": "Orco Guerriero d'Elite",
+  "category": "monster",
+  "archetype": "humanoid_warrior",
+  "model_file": "mob_orc_warrior.glb",
+  "client_path": "game_client\\assets\\models\\mob_orc_warrior.glb",
+  "vertex_count": 240,
+  "triangle_count": 120,
+  "base_color": [
+    0.95,
+    0.362,
+    0.512
+  ],
+  "prompt": "armored orc warlord wielding two-handed notched battleaxe, spiky bronze armor",
+  "status": "EXPORTED_GLB_READY"
+}

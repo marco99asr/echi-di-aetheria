@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "events": [
+    {
+      "id": "evt_monolith_rain",
+      "name": "Pioggia di Monoliti",
+      "cadence": "hourly",
+      "zones": ["village_solaris_1", "village_kharun_1", "village_lunaris_1", "valley_serpents"],
+      "durationMinutes": 25,
+      "modifiers": { "monolith_spawn_rate_mult": 2.0, "drop_rate_mult": 1.25 },
+      "enabled": true
+    },
+    {
+      "id": "evt_treasure_hour",
+      "name": "Ora del Tesoro",
+      "cadence": "daily",
+      "zones": ["valley_serpents", "desert_redsand"],
+      "durationMinutes": 60,
+      "modifiers": { "yang_drop_mult": 1.5, "xp_mult": 1.25 },
+      "enabled": true
+    },
+    {
+      "id": "evt_rift_rush_war",
+      "name": "Assalto alla Fenditura (Corsa ai Bastioni)",
+      "cadence": "daily",
+      "zones": ["rift_corridor"],
+      "durationMinutes": 45,
+      "modifiers": { "pvp_honor_mult": 1.5 },
+      "enabled": true
+    },
+    {
+      "id": "evt_crimson_eclipse",
+      "name": "Eclissi Cremisi di Aetheria",
+      "cadence": "weekly",
+      "zones": ["desert_redsand", "rift_corridor"],
+      "durationMinutes": 90,
+      "modifiers": { "boss_drop_mult": 1.35, "monolith_spawn_rate_mult": 1.5 },
+      "enabled": true
+    }
+  ]
+}

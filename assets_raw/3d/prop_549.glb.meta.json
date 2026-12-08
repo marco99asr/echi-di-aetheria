@@ -1,0 +1,17 @@
+{
+  "asset_id": 549,
+  "asset_name": "Bracciale dell'Anima Eterna",
+  "category": "accessory",
+  "archetype": "relic_crystal",
+  "model_file": "prop_549.glb",
+  "client_path": "game_client\\assets\\models\\prop_549.glb",
+  "vertex_count": 72,
+  "triangle_count": 36,
+  "base_color": [
+    1.0,
+    0.588,
+    0.1
+  ],
+  "prompt": "dark oriental fantasy icon of a glowing braccialet with runes, game icon",
+  "status": "EXPORTED_GLB_READY"
+}

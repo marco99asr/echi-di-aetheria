@@ -1,0 +1,17 @@
+{
+  "asset_id": 140,
+  "asset_name": "Guardiano dell'Ottava Dottrina",
+  "category": "monster",
+  "archetype": "crystal_monolith",
+  "model_file": "mob_140.glb",
+  "client_path": "game_client\\assets\\models\\mob_140.glb",
+  "vertex_count": 168,
+  "triangle_count": 84,
+  "base_color": [
+    0.588,
+    0.706,
+    0.784
+  ],
+  "prompt": "dark oriental fantasy creature with eight glowing eyes, wielding a staff of celestial energy, game icon",
+  "status": "EXPORTED_GLB_READY"
+}

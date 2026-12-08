@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "max_level": 9,
+  "blessed_scroll_id": "scroll_blessed",
+  "rules": [
+    {
+      "from_level": 0,
+      "to_level": 1,
+      "success_rate": 0.95,
+      "yang_cost": 200,
+      "materials": [],
+      "destroy_on_fail": false,
+      "aura_tier": 0
+    },
+    {
+      "from_level": 1,
+      "to_level": 2,
+      "success_rate": 0.9,
+      "yang_cost": 400,
+      "materials": [],
+      "destroy_on_fail": false,
+      "aura_tier": 0
+    },
+    {
+      "from_level": 2,
+      "to_level": 3,
+      "success_rate": 0.85,
+      "yang_cost": 800,
+      "materials": [],
+      "destroy_on_fail": false,
+      "aura_tier": 0
+    },
+    {
+      "from_level": 3,
+      "to_level": 4,
+      "success_rate": 0.75,
+      "yang_cost": 1500,
+      "materials": [
+        {
+          "item_id": "mat_iron_shard",
+          "qty": 1
+        }
+      ],
+      "destroy_on_fail": true,
+      "aura_tier": 0
+    },
+    {
+      "from_level": 4,
+      "to_level": 5,
+      "success_rate": 0.65,
+      "yang_cost": 3000,
+      "materials": [
+        {
+          "item_id": "mat_iron_shard",
+          "qty": 2
+        }
+      ],
+      "destroy_on_fail": true,
+      "aura_tier": 0
+    },
+    {
+      "from_level": 5,
+      "to_level": 6,
+      "success_rate": 0.55,
+      "yang_cost": 6000,
+      "materials": [
+        {
+          "item_id": "mat_wolf_fur_plus",
+          "qty": 1
+        }
+      ],
+      "destroy_on_fail": true,
+      "aura_tier": 0
+    },
+    {
+      "from_level": 6,
+      "to_level": 7,
+      "success_rate": 0.45,
+      "yang_cost": 12000,
+      "materials": [
+        {
+          "item_id": "mat_white_pearl",
+          "qty": 1
+        }
+      ],
+      "destroy_on_fail": true,
+      "aura_tier": 7
+    },
+    {
+      "from_level": 7,
+      "to_level": 8,
+      "success_rate": 0.35,
+      "yang_cost": 25000,
+      "materials": [
+        {
+          "item_id": "mat_blue_pearl",
+          "qty": 1
+        }
+      ],
+      "destroy_on_fail": true,
+      "aura_tier": 8
+    },
+    {
+      "from_level": 8,
+      "to_level": 9,
+      "success_rate": 0.25,
+      "yang_cost": 50000,
+      "materials": [
+        {
+          "item_id": "mat_red_pearl",
+          "qty": 1
+        }
+      ],
+      "destroy_on_fail": true,
+      "aura_tier": 9
+    }
+  ]
+}

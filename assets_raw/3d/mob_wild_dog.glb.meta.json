@@ -1,0 +1,17 @@
+{
+  "asset_id": 101,
+  "asset_name": "Segugio d'Ombra",
+  "category": "monster",
+  "archetype": "quadruped_beast",
+  "model_file": "mob_wild_dog.glb",
+  "client_path": "game_client\\assets\\models\\mob_wild_dog.glb",
+  "vertex_count": 240,
+  "triangle_count": 120,
+  "base_color": [
+    0.324,
+    0.918,
+    0.7
+  ],
+  "prompt": "feral shadowy hound with glowing violet eyes, predatory stance, oriental fantasy beast",
+  "status": "EXPORTED_GLB_READY"
+}

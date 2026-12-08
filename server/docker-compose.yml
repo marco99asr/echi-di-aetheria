@@ -1,0 +1,34 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: aetheria_postgres
+    environment:
+      POSTGRES_USER: aetheria
+      POSTGRES_PASSWORD: aetheria_dev_password
+      POSTGRES_DB: aetheria
+    ports:
+      - "5432:5432"
+    volumes:
+      - aetheria_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U aetheria -d aetheria"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    container_name: aetheria_redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - aetheria_redisdata:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  aetheria_pgdata:
+  aetheria_redisdata:

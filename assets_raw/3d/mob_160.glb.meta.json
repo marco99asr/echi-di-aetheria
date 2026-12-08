@@ -1,0 +1,17 @@
+{
+  "asset_id": 160,
+  "asset_name": "Guardiano di le abilità speciali delle Cavalcature Eroiche",
+  "category": "monster",
+  "archetype": "quadruped_beast",
+  "model_file": "mob_160.glb",
+  "client_path": "game_client\\assets\\models\\mob_160.glb",
+  "vertex_count": 240,
+  "triangle_count": 120,
+  "base_color": [
+    0.471,
+    0.353,
+    0.275
+  ],
+  "prompt": "dark oriental fantasy guardian of le abilità speciali delle Cavalcature Eroiche, game model",
+  "status": "EXPORTED_GLB_READY"
+}

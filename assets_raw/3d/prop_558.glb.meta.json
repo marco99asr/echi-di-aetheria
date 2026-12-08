@@ -1,0 +1,17 @@
+{
+  "asset_id": 558,
+  "asset_name": "Frammento di sistema di fusione per ottenere le Cavalcature",
+  "category": "material",
+  "archetype": "relic_crystal",
+  "model_file": "prop_558.glb",
+  "client_path": "game_client\\assets\\models\\prop_558.glb",
+  "vertex_count": 72,
+  "triangle_count": 36,
+  "base_color": [
+    0.863,
+    0.686,
+    0.216
+  ],
+  "prompt": "dark oriental fantasy icon of a relic named sistema di fusione per ottenere le Cavalcature E, glowing runes, game icon",
+  "status": "EXPORTED_GLB_READY"
+}

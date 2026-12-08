@@ -1,0 +1,17 @@
+{
+  "asset_id": 142,
+  "asset_name": "Custode della Ruota Alchemica",
+  "category": "monster",
+  "archetype": "humanoid_warrior",
+  "model_file": "mob_142.glb",
+  "client_path": "game_client\\assets\\models\\mob_142.glb",
+  "vertex_count": 240,
+  "triangle_count": 120,
+  "base_color": [
+    0.588,
+    0.392,
+    0.196
+  ],
+  "prompt": "dark oriental fantasy creature with glowing runes, wielding a staff and surrounded by swirling energy",
+  "status": "EXPORTED_GLB_READY"
+}

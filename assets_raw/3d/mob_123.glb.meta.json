@@ -1,0 +1,17 @@
+{
+  "asset_id": 123,
+  "asset_name": "Guardiano delle Acque Profonde",
+  "category": "monster",
+  "archetype": "humanoid_warrior",
+  "model_file": "mob_123.glb",
+  "client_path": "game_client\\assets\\models\\mob_123.glb",
+  "vertex_count": 240,
+  "triangle_count": 120,
+  "base_color": [
+    0.641,
+    0.388,
+    0.432
+  ],
+  "prompt": "dark oriental fantasy creature with scales and fins, guarding a deep pool of water",
+  "status": "EXPORTED_GLB_READY"
+}

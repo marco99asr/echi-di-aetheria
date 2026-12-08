@@ -1,0 +1,17 @@
+{
+  "asset_id": 103,
+  "asset_name": "Orso Bruno Furente",
+  "category": "monster",
+  "archetype": "quadruped_beast",
+  "model_file": "mob_grizzly_bear.glb",
+  "client_path": "game_client\\assets\\models\\mob_grizzly_bear.glb",
+  "vertex_count": 240,
+  "triangle_count": 120,
+  "base_color": [
+    0.682,
+    0.412,
+    0.515
+  ],
+  "prompt": "massive enraged brown bear with scar tissue and razor claws, towering oriental beast",
+  "status": "EXPORTED_GLB_READY"
+}

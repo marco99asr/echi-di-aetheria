@@ -1,0 +1,17 @@
+{
+  "asset_id": 513,
+  "asset_name": "Rosetta Alchemica del Drago",
+  "category": "consumable",
+  "archetype": "relic_crystal",
+  "model_file": "prop_513.glb",
+  "client_path": "game_client\\assets\\models\\prop_513.glb",
+  "vertex_count": 72,
+  "triangle_count": 36,
+  "base_color": [
+    0.756,
+    0.324,
+    0.538
+  ],
+  "prompt": "dark oriental fantasy icon of a glowing alchemical wheel with dragon runes, game icon",
+  "status": "EXPORTED_GLB_READY"
+}

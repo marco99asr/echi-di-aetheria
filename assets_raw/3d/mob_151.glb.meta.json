@@ -1,0 +1,17 @@
+{
+  "asset_id": 151,
+  "asset_name": "Guardiano dell'Aether Oscuro",
+  "category": "monster",
+  "archetype": "humanoid_warrior",
+  "model_file": "mob_151.glb",
+  "client_path": "game_client\\assets\\models\\mob_151.glb",
+  "vertex_count": 240,
+  "triangle_count": 120,
+  "base_color": [
+    0.392,
+    0.196,
+    0.392
+  ],
+  "prompt": "dark oriental fantasy creature resembling a spectral warrior wielding a dark blade, glowing runes around its body",
+  "status": "EXPORTED_GLB_READY"
+}

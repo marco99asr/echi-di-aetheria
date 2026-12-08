@@ -1,0 +1,17 @@
+{
+  "asset_id": 402,
+  "asset_name": "Papiro Spettrale",
+  "category": "consumable",
+  "archetype": "relic_crystal",
+  "model_file": "prop_402.glb",
+  "client_path": "game_client\\assets\\models\\prop_402.glb",
+  "vertex_count": 72,
+  "triangle_count": 36,
+  "base_color": [
+    0.8,
+    0.265,
+    0.947
+  ],
+  "prompt": "ethereal blue parchment scroll that purges all broken stone shards from item sockets",
+  "status": "EXPORTED_GLB_READY"
+}

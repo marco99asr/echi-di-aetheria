@@ -1,0 +1,17 @@
+{
+  "asset_id": 155,
+  "asset_name": "Spirito del Forgiatore",
+  "category": "monster",
+  "archetype": "crystal_monolith",
+  "model_file": "mob_155.glb",
+  "client_path": "game_client\\assets\\models\\mob_155.glb",
+  "vertex_count": 168,
+  "triangle_count": 84,
+  "base_color": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "prompt": "dark oriental fantasy creature with glowing runes, wielding a hammer",
+  "status": "EXPORTED_GLB_READY"
+}

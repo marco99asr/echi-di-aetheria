@@ -1,0 +1,17 @@
+{
+  "asset_id": 201,
+  "asset_name": "Forziere della Calamita",
+  "category": "container",
+  "archetype": "humanoid_warrior",
+  "model_file": "chest_metin.glb",
+  "client_path": "game_client\\assets\\models\\chest_metin.glb",
+  "vertex_count": 240,
+  "triangle_count": 120,
+  "base_color": [
+    0.95,
+    0.871,
+    0.459
+  ],
+  "prompt": "heavy iron treasure chest bound in dark glowing cosmic crystal chains, ancient relic container icon",
+  "status": "EXPORTED_GLB_READY"
+}

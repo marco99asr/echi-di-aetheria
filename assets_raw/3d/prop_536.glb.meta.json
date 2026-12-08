@@ -1,0 +1,17 @@
+{
+  "asset_id": 536,
+  "asset_name": "Robe del Maestro Stola",
+  "category": "consumable",
+  "archetype": "relic_crystal",
+  "model_file": "prop_536.glb",
+  "client_path": "game_client\\assets\\models\\prop_536.glb",
+  "vertex_count": 72,
+  "triangle_count": 36,
+  "base_color": [
+    1.0,
+    0.706,
+    0.1
+  ],
+  "prompt": "dark oriental fantasy icon of a flowing robe with glowing runes, game icon",
+  "status": "EXPORTED_GLB_READY"
+}

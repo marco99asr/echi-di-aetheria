@@ -1,0 +1,17 @@
+{
+  "asset_id": 9001,
+  "asset_name": "Re Demone della Torre",
+  "category": "boss",
+  "archetype": "humanoid_warrior",
+  "model_file": "boss_demon_king.glb",
+  "client_path": "game_client\\assets\\models\\boss_demon_king.glb",
+  "vertex_count": 240,
+  "triangle_count": 120,
+  "base_color": [
+    0.274,
+    0.509,
+    0.394
+  ],
+  "prompt": "colossal winged demonic king in black spiked plate armor with a flaming zweihander, glowing red crown of horns",
+  "status": "EXPORTED_GLB_READY"
+}

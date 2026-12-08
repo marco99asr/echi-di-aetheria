@@ -1,0 +1,17 @@
+{
+  "asset_id": 515,
+  "asset_name": "Cristallo di Alchimia Drago",
+  "category": "consumable",
+  "archetype": "relic_crystal",
+  "model_file": "prop_515.glb",
+  "client_path": "game_client\\assets\\models\\prop_515.glb",
+  "vertex_count": 72,
+  "triangle_count": 36,
+  "base_color": [
+    0.626,
+    0.741,
+    0.362
+  ],
+  "prompt": "dark oriental fantasy icon of a glowing crystal, with runes of fire, ice, earth and wind swirling around it",
+  "status": "EXPORTED_GLB_READY"
+}

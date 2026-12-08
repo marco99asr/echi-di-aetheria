@@ -1,0 +1,17 @@
+{
+  "asset_id": 535,
+  "asset_name": "Talismano di Fuoco Ardente",
+  "category": "consumable",
+  "archetype": "relic_crystal",
+  "model_file": "prop_535.glb",
+  "client_path": "game_client\\assets\\models\\prop_535.glb",
+  "vertex_count": 72,
+  "triangle_count": 36,
+  "base_color": [
+    1.0,
+    0.502,
+    0.1
+  ],
+  "prompt": "dark oriental fantasy icon of a glowing talisman with fiery runes, game icon",
+  "status": "EXPORTED_GLB_READY"
+}

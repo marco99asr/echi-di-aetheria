@@ -1,0 +1,17 @@
+{
+  "asset_id": 159,
+  "asset_name": "Guardiano di sistema di fusione per ottenere le Cavalcature",
+  "category": "monster",
+  "archetype": "quadruped_beast",
+  "model_file": "mob_159.glb",
+  "client_path": "game_client\\assets\\models\\mob_159.glb",
+  "vertex_count": 240,
+  "triangle_count": 120,
+  "base_color": [
+    0.471,
+    0.353,
+    0.275
+  ],
+  "prompt": "dark oriental fantasy guardian of sistema di fusione per ottenere le Cavalcature E, game model",
+  "status": "EXPORTED_GLB_READY"
+}

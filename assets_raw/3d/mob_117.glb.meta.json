@@ -1,0 +1,17 @@
+{
+  "asset_id": 117,
+  "asset_name": "Fior di Atheria",
+  "category": "monster",
+  "archetype": "humanoid_warrior",
+  "model_file": "mob_117.glb",
+  "client_path": "game_client\\assets\\models\\mob_117.glb",
+  "vertex_count": 240,
+  "triangle_count": 120,
+  "base_color": [
+    0.85,
+    0.682,
+    0.735
+  ],
+  "prompt": "dark oriental fantasy glowing flower with delicate petals and runes",
+  "status": "EXPORTED_GLB_READY"
+}

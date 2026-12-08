@@ -1,0 +1,17 @@
+{
+  "asset_id": 556,
+  "asset_name": "Osso di Evocazione Ancestrale",
+  "category": "consumable",
+  "archetype": "relic_crystal",
+  "model_file": "prop_556.glb",
+  "client_path": "game_client\\assets\\models\\prop_556.glb",
+  "vertex_count": 72,
+  "triangle_count": 36,
+  "base_color": [
+    0.784,
+    0.392,
+    0.1
+  ],
+  "prompt": "dark oriental fantasy icon of a glowing bone, runes swirling around it, game icon",
+  "status": "EXPORTED_GLB_READY"
+}

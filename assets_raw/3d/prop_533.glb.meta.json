@@ -1,0 +1,17 @@
+{
+  "asset_id": 533,
+  "asset_name": "Runestone di Assedio Imperiale",
+  "category": "consumable",
+  "archetype": "relic_crystal",
+  "model_file": "prop_533.glb",
+  "client_path": "game_client\\assets\\models\\prop_533.glb",
+  "vertex_count": 72,
+  "triangle_count": 36,
+  "base_color": [
+    0.784,
+    0.588,
+    0.196
+  ],
+  "prompt": "dark oriental fantasy icon of a glowing runestone, inscribed with ancient symbols of war and siege",
+  "status": "EXPORTED_GLB_READY"
+}

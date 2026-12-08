@@ -1,0 +1,17 @@
+{
+  "asset_id": 158,
+  "asset_name": "Spirito del Drago Celeste",
+  "category": "monster",
+  "archetype": "crystal_monolith",
+  "model_file": "mob_158.glb",
+  "client_path": "game_client\\assets\\models\\mob_158.glb",
+  "vertex_count": 168,
+  "triangle_count": 84,
+  "base_color": [
+    0.392,
+    0.588,
+    1.0
+  ],
+  "prompt": "dark oriental fantasy creature, a majestic, spectral dragon with glowing celestial markings",
+  "status": "EXPORTED_GLB_READY"
+}

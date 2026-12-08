@@ -1,0 +1,17 @@
+{
+  "asset_id": 539,
+  "asset_name": "Cristallo di Risveglio Dottrinale",
+  "category": "consumable",
+  "archetype": "relic_crystal",
+  "model_file": "prop_539.glb",
+  "client_path": "game_client\\assets\\models\\prop_539.glb",
+  "vertex_count": 72,
+  "triangle_count": 36,
+  "base_color": [
+    1.0,
+    0.784,
+    0.392
+  ],
+  "prompt": "dark oriental fantasy icon of a glowing crystal with runes, emanating a soft light, game icon",
+  "status": "EXPORTED_GLB_READY"
+}

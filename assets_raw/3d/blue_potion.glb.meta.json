@@ -1,0 +1,17 @@
+{
+  "asset_id": 20,
+  "asset_name": "Elisir di Spirito (P)",
+  "category": "consumable",
+  "archetype": "humanoid_warrior",
+  "model_file": "blue_potion.glb",
+  "client_path": "game_client\\assets\\models\\blue_potion.glb",
+  "vertex_count": 240,
+  "triangle_count": 120,
+  "base_color": [
+    0.797,
+    0.724,
+    0.615
+  ],
+  "prompt": "ornate flask filled with luminous azure sapphire spiritual liquid, mana potion icon",
+  "status": "EXPORTED_GLB_READY"
+}

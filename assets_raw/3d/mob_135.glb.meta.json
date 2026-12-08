@@ -1,0 +1,17 @@
+{
+  "asset_id": 135,
+  "asset_name": "Guardiano del Fuoco Eterno",
+  "category": "monster",
+  "archetype": "humanoid_warrior",
+  "model_file": "mob_135.glb",
+  "client_path": "game_client\\assets\\models\\mob_135.glb",
+  "vertex_count": 240,
+  "triangle_count": 120,
+  "base_color": [
+    0.784,
+    0.471,
+    0.196
+  ],
+  "prompt": "dark oriental fantasy creature with fiery wings and glowing eyes, wielding a flaming sword",
+  "status": "EXPORTED_GLB_READY"
+}
